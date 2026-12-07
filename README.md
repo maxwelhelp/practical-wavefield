@@ -4,6 +4,21 @@
 
 Practical Wavefield is a research codebase for numerical wave-field computing. It covers spatial wave networks with local plasticity, Hamiltonian echo gradients on CUDA, coherent phase receivers, and recurrent associative memory. The repository includes source code, trained checkpoints, benchmark outputs, and experiment reports. The results are from numerical simulations and dataset experiments.
 
+## Field architecture
+
+The [original spatial lattice](field/wave_network.py) implements the four elements in one evolving medium. A cell holds complex wave amplitudes whose magnitudes and phases determine the interactions. A resonator launches a wave into the lattice. The wave travels to a mixing junction, where it interacts with a local reference wave. The converted wave continues along the lattice and can excite another resonator.
+
+| Element | What it is in the wave model |
+| --- | --- |
+| **Neuron** | A localized, pumped bistable resonator. A small disturbance decays. A strong enough disturbance starts a sustained oscillation, and nonlinear saturation bounds its amplitude. The state is the resonator amplitude. |
+| **Axon** | A waveguide represented by a line of cells. A wave advances one cell per simulation tick, so a signal reaches downstream sites only after traversing the intervening cells. |
+| **Dendrite** | A local three-wave mixing junction. An incoming amplitude `a` and a reference amplitude `p` drive an output band through the product `a·p`. Their phases determine how the new wave interferes with a wave already in that band. |
+| **Synapse** | A local coupling coefficient `g` that controls how strongly waves interact or enter a resonator. A slow trace of transmitted power strengthens the coupling during activity. In quiet periods it relaxes toward its baseline. The resulting change affects later waves. |
+
+In the [speech network](practical_wave/wavefield_release/wavefield/spatial.py), input resonators drive the three-wave mixer, the resulting wave travels down guides, and plastic couplings feed ten output resonators. The classifier reads the accumulated squared amplitudes of those resonators directly. [Implementation details and ablations](practical_wave/wavefield_release/README.md#spatial-field-architecture)
+
+These four elements are implemented together in the original lattice and the speech network. The phase receiver and MQAR memory are separate experiments that use subsets of the field mechanisms. The repository models wave propagation numerically.
+
 ## Quick start
 
 From the repository root, with Python 3.10 or newer:

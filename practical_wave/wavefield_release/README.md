@@ -4,6 +4,21 @@
 
 This Python package reproduces the recent experiments in wave-based computation. It includes a spatial lattice with three-wave mixing and local plasticity, a coherent phase receiver, and matrix-state associative memory.
 
+## Spatial field architecture
+
+The [spatial lattice](../../field/wave_network.py) simulates traveling complex amplitudes and localized resonators. Its junction couples three modes. If `a` is the incident wave, `p` is the reference wave, and `b` is the converted wave, the local source for `b` is proportional to `−i g a p`. Reciprocal terms update the incident and reference waves as part of the same interaction.
+
+| Element | Operator in the spatial network |
+| --- | --- |
+| **Neuron** | [`oscillator`](wavefield/lattice.py#L71) updates the local amplitude. Small perturbations decay. Pumping and saturation sustain a bounded oscillation after a sufficiently strong pulse. |
+| **Axon** | [`advance`](wavefield/lattice.py#L105) moves the wave one cell per tick. The speech model uses two cells per output guide by default. |
+| **Dendrite** | [`plan` and `launch`](wavefield/spatial.py#L53) set up the incident and reference modes for three-wave mixing. The mixer sends one output quadrature into each guide. |
+| **Synapse** | [`flux_update`](wavefield/lattice.py#L95) tracks the local transmitted power and updates the coupling conductance for the next tick. With no sustained input, the conductance relaxes toward its baseline. |
+
+The [speech model](wavefield/spatial.py#L120) runs a bank of input resonators, three-wave mixing, finite-delay guides, plastic conductances, and bistable output resonators in order. Each of the ten output detectors integrates the square of its resonator amplitude. The largest detector reading gives the predicted digit. The model has no learned classification head. [Integration tests](tests/test_spatial_field.py) check delayed arrival, threshold behavior, changes in conductance, and the loss of output when mixing is disabled.
+
+Supervised training adjusts the three-wave mixing coefficients. CUDA echo computes their gradients within the conservative mixer. Discrete backpropagation handles the downstream dynamics. The conductances at the output resonators also adapt during inference using the local power trace.
+
 ## Install and test
 
 Run from this directory:
