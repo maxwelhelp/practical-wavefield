@@ -1,0 +1,41 @@
+{
+  "source": "DPA_200MHz",
+  "target": "APA_200MHz",
+  "seed": 11,
+  "new_training_samples": 4070,
+  "adjusted": "complex mixing conductances only",
+  "thresholds": {
+    "retention": 0.02,
+    "min_gain": 0.05
+  },
+  "results": {
+    "guarded": {
+      "accepted": false,
+      "shift_gain_confirmed": 0.0,
+      "old_validation_damage": 0.0,
+      "relative_update": 0.0,
+      "source": {
+        "before": -30.934084946664953,
+        "after": -30.934084946664953
+      },
+      "target": {
+        "before": -19.1437792821012,
+        "after": -19.1437792821012
+      }
+    },
+    "without_retention": {
+      "accepted": true,
+      "shift_gain_confirmed": 0.8589288587191881,
+      "old_validation_damage": 12.270917331096305,
+      "relative_update": 0.01854813696848105,
+      "source": {
+        "before": -30.934084946664953,
+        "after": -19.200889429140556
+      },
+      "target": {
+        "before": -19.1437792821012,
+        "after": -27.825708940172895
+      }
+    }
+  }
+}

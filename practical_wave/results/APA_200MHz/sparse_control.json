@@ -1,0 +1,29 @@
+{
+  "library": [
+    16,
+    4,
+    3
+  ],
+  "candidate_terms": 416,
+  "original_terms": 416,
+  "field_nmse_db": -32.134072154011584,
+  "field_effective": 64,
+  "results": {
+    "64": {
+      "active_real": 60,
+      "val_db": -33.49211637026305,
+      "test_db": -33.45615716373248,
+      "seconds": 0.008599922497523949,
+      "field_seconds": 0.004126996002014494,
+      "speedup_field": 1.7925244315713096
+    },
+    "124": {
+      "active_real": 122,
+      "val_db": -33.6613280986504,
+      "test_db": -33.6207158660775,
+      "seconds": 0.01274731199737289,
+      "field_seconds": 0.0040550579979026224,
+      "speedup_field": 3.162013332328848
+    }
+  }
+}

@@ -1,0 +1,6017 @@
+{
+  "selected_on_validation": "echo_pump",
+  "system": {
+    "key_width": 32,
+    "ports": 32,
+    "memory": {
+      "probe": "full",
+      "reader": "resonant",
+      "competition": "none",
+      "inhibition_gain": 0.24,
+      "protect": true,
+      "retention": 0.9995,
+      "gain": 0.8,
+      "defer_samples": 192,
+      "confidence_score": 0.48,
+      "confidence_margin": 0.16,
+      "hold_score": 0.24,
+      "conditioned_write": true,
+      "ridge": 0.02
+    },
+    "pump": {
+      "dynamics": {
+        "injection": 0.34,
+        "saturation": 0.4,
+        "steps": 96,
+        "dt": 0.2
+      },
+      "relative": 0.25,
+      "absolute": 0.008
+    },
+    "margin": null,
+    "probe": "hamiltonian_echo"
+  },
+  "cheaper_system": {
+    "key_width": 32,
+    "ports": 32,
+    "memory": {
+      "probe": "full",
+      "reader": "resonant",
+      "competition": "none",
+      "inhibition_gain": 0.24,
+      "protect": true,
+      "retention": 0.9995,
+      "gain": 0.8,
+      "defer_samples": 192,
+      "confidence_score": 0.48,
+      "confidence_margin": 0.16,
+      "hold_score": 0.24,
+      "conditioned_write": true,
+      "ridge": 0.02
+    },
+    "pump": null,
+    "margin": null,
+    "probe": "matched_wave"
+  },
+  "echo_seed": 11,
+  "echo_cuda_source_sha256": "f7382469659a72bbd75e37efbca73a264d7d7ddbb0f01ccbb745ea7aefd8db20",
+  "validation_count": 8,
+  "test_count": 18,
+  "validation": {
+    "64_overlap": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5128205128205128,
+          "updated": 0.7890625,
+          "untouched": 0.7447916666666666
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 10,
+        "committed_writes": 623,
+        "seconds": 16.632753087999845,
+        "routing_accuracy": 0.9056603773584906,
+        "mean_active_banks": 1.1706316652994257,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1182176,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 2099200,
+          "synapse_updates": 637952,
+          "decay_scales": 683616,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 84,
+          "confirmed": 60,
+          "dropped": 24,
+          "confirmation_sample_wait": 1440,
+          "ambiguous_reads": 208,
+          "second_bank_reads": 208,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5312,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 15408
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5128205128205128,
+          "updated": 0.7734375,
+          "untouched": 0.9270833333333334
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 12,
+        "committed_writes": 625,
+        "seconds": 0.26049567199970625,
+        "routing_accuracy": 0.977850697292863,
+        "mean_active_banks": 1.0057424118129614,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1184288,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 1895424,
+          "synapse_updates": 640000,
+          "decay_scales": 679232,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 82,
+          "confirmed": 58,
+          "dropped": 24,
+          "confirmation_sample_wait": 1392,
+          "ambiguous_reads": 204,
+          "second_bank_reads": 7,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5056,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5282051282051282,
+          "updated": 0.7734375,
+          "untouched": 0.7447916666666666
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 18,
+        "committed_writes": 634,
+        "seconds": 0.020673207998697762,
+        "routing_accuracy": 0.9056603773584906,
+        "mean_active_banks": 1.1484823625922889,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1193792,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 2082816,
+          "synapse_updates": 649216,
+          "decay_scales": 694016,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 73,
+          "confirmed": 53,
+          "dropped": 20,
+          "confirmation_sample_wait": 1272,
+          "ambiguous_reads": 181,
+          "second_bank_reads": 181,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5696,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5128205128205128,
+          "updated": 0.765625,
+          "untouched": 0.9348958333333334
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 12,
+        "committed_writes": 625,
+        "seconds": 0.15092230100071902,
+        "routing_accuracy": 0.9819524200164069,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1184288,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 1888256,
+          "synapse_updates": 640000,
+          "decay_scales": 679008,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 82,
+          "confirmed": 58,
+          "dropped": 24,
+          "confirmation_sample_wait": 1392,
+          "ambiguous_reads": 202,
+          "second_bank_reads": 0,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5056,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5128205128205128,
+          "updated": 0.7890625,
+          "untouched": 0.71875
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 10,
+        "committed_writes": 623,
+        "seconds": 0.014581394000288128,
+        "routing_accuracy": 0.9056603773584906,
+        "mean_active_banks": 1.1706316652994257,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 2099200,
+          "synapse_updates": 637952,
+          "decay_scales": 683616,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 84,
+          "confirmed": 60,
+          "dropped": 24,
+          "confirmation_sample_wait": 1440,
+          "ambiguous_reads": 208,
+          "second_bank_reads": 208,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5312,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 15408
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5128205128205128,
+          "updated": 0.78125,
+          "untouched": 0.734375
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 12,
+        "committed_writes": 625,
+        "seconds": 0.12367494399995849,
+        "routing_accuracy": 0.8949958982772764,
+        "mean_active_banks": 1.1657095980311731,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1184288,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 2095104,
+          "synapse_updates": 640000,
+          "decay_scales": 685472,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 82,
+          "confirmed": 58,
+          "dropped": 24,
+          "confirmation_sample_wait": 1392,
+          "ambiguous_reads": 202,
+          "second_bank_reads": 202,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5056,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 15408
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.6564102564102564,
+          "updated": 0.7421875,
+          "untouched": 0.7265625
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 46,
+        "committed_writes": 691,
+        "seconds": 1.347458966999966,
+        "routing_accuracy": 0.9269893355209188,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 739584,
+          "pump_energy": 12572.927999999984,
+          "passed_pump_ports": 1853,
+          "covariance_mac": 1253984,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 1955840,
+          "synapse_updates": 707584,
+          "decay_scales": 746592,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 16,
+          "confirmed": 13,
+          "dropped": 3,
+          "confirmation_sample_wait": 312,
+          "ambiguous_reads": 57,
+          "second_bank_reads": 0,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 2240,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5128205128205128,
+          "updated": 0.765625,
+          "untouched": 0.9453125
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 10,
+        "committed_writes": 623,
+        "seconds": 0.15619849299991984,
+        "routing_accuracy": 0.9835931091058244,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 739584,
+          "pump_energy": 12572.927999999984,
+          "passed_pump_ports": 1635,
+          "covariance_mac": 1182176,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 1886208,
+          "synapse_updates": 637952,
+          "decay_scales": 676960,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 84,
+          "confirmed": 60,
+          "dropped": 24,
+          "confirmation_sample_wait": 1440,
+          "ambiguous_reads": 207,
+          "second_bank_reads": 0,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5184,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      }
+    },
+    "64_quiet": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5128205128205128,
+          "updated": 0.7578125,
+          "untouched": 0.7916666666666666
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 10,
+        "committed_writes": 623,
+        "seconds": 0.020404312999744434,
+        "routing_accuracy": 0.9245283018867925,
+        "mean_active_banks": 1.0935192780968006,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1182176,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 2002944,
+          "synapse_updates": 637952,
+          "decay_scales": 680608,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 84,
+          "confirmed": 60,
+          "dropped": 24,
+          "confirmation_sample_wait": 1440,
+          "ambiguous_reads": 370,
+          "second_bank_reads": 114,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5312,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 15408
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5128205128205128,
+          "updated": 0.65625,
+          "untouched": 0.7838541666666666
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 12,
+        "committed_writes": 625,
+        "seconds": 0.1113624619993061,
+        "routing_accuracy": 0.9171452009844134,
+        "mean_active_banks": 1.0041017227235438,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1184288,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 1893376,
+          "synapse_updates": 640000,
+          "decay_scales": 679168,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 82,
+          "confirmed": 58,
+          "dropped": 24,
+          "confirmation_sample_wait": 1392,
+          "ambiguous_reads": 365,
+          "second_bank_reads": 5,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5056,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5282051282051282,
+          "updated": 0.75,
+          "untouched": 0.8046875
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 18,
+        "committed_writes": 634,
+        "seconds": 0.020212247000472416,
+        "routing_accuracy": 0.9327317473338802,
+        "mean_active_banks": 1.0820344544708778,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1193792,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 1999872,
+          "synapse_updates": 649216,
+          "decay_scales": 691424,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 73,
+          "confirmed": 53,
+          "dropped": 20,
+          "confirmation_sample_wait": 1272,
+          "ambiguous_reads": 356,
+          "second_bank_reads": 100,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5696,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5128205128205128,
+          "updated": 0.640625,
+          "untouched": 0.7838541666666666
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 12,
+        "committed_writes": 625,
+        "seconds": 0.13314176700032476,
+        "routing_accuracy": 0.9171452009844134,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1184288,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 1888256,
+          "synapse_updates": 640000,
+          "decay_scales": 679008,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 82,
+          "confirmed": 58,
+          "dropped": 24,
+          "confirmation_sample_wait": 1392,
+          "ambiguous_reads": 364,
+          "second_bank_reads": 0,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5056,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5128205128205128,
+          "updated": 0.7578125,
+          "untouched": 0.7760416666666666
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 10,
+        "committed_writes": 623,
+        "seconds": 0.013727428000493092,
+        "routing_accuracy": 0.9245283018867925,
+        "mean_active_banks": 1.0935192780968006,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 2002944,
+          "synapse_updates": 637952,
+          "decay_scales": 680608,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 84,
+          "confirmed": 60,
+          "dropped": 24,
+          "confirmation_sample_wait": 1440,
+          "ambiguous_reads": 370,
+          "second_bank_reads": 114,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5312,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 15408
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5128205128205128,
+          "updated": 0.7109375,
+          "untouched": 0.7604166666666666
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 12,
+        "committed_writes": 625,
+        "seconds": 0.13468500500039227,
+        "routing_accuracy": 0.8941755537325676,
+        "mean_active_banks": 1.088597210828548,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1184288,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 1998848,
+          "synapse_updates": 640000,
+          "decay_scales": 682464,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 82,
+          "confirmed": 58,
+          "dropped": 24,
+          "confirmation_sample_wait": 1392,
+          "ambiguous_reads": 364,
+          "second_bank_reads": 108,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5056,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 15408
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.6564102564102564,
+          "updated": 0.7265625,
+          "untouched": 0.7109375
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 46,
+        "committed_writes": 691,
+        "seconds": 0.036354413999561075,
+        "routing_accuracy": 0.9146841673502871,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 739584,
+          "pump_energy": 12572.927999999984,
+          "passed_pump_ports": 1628,
+          "covariance_mac": 1253984,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 1955840,
+          "synapse_updates": 707584,
+          "decay_scales": 746592,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 16,
+          "confirmed": 13,
+          "dropped": 3,
+          "confirmation_sample_wait": 312,
+          "ambiguous_reads": 282,
+          "second_bank_reads": 0,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 2240,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5128205128205128,
+          "updated": 0.65625,
+          "untouched": 0.796875
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 10,
+        "committed_writes": 623,
+        "seconds": 0.15498818900005062,
+        "routing_accuracy": 0.9220672682526662,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 739584,
+          "pump_energy": 12572.927999999984,
+          "passed_pump_ports": 1474,
+          "covariance_mac": 1182176,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 1886208,
+          "synapse_updates": 637952,
+          "decay_scales": 676960,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 84,
+          "confirmed": 60,
+          "dropped": 24,
+          "confirmation_sample_wait": 1440,
+          "ambiguous_reads": 368,
+          "second_bank_reads": 0,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5184,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      }
+    },
+    "64_unannounced": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5282051282051282,
+          "updated": 0.6171875,
+          "untouched": 0.5625
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 18,
+        "committed_writes": 634,
+        "seconds": 0.020227891000558884,
+        "routing_accuracy": 0.8318293683347006,
+        "mean_active_banks": 1.1214109926168991,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1193792,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 2049024,
+          "synapse_updates": 649216,
+          "decay_scales": 692960,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 73,
+          "confirmed": 53,
+          "dropped": 20,
+          "confirmation_sample_wait": 1272,
+          "ambiguous_reads": 276,
+          "second_bank_reads": 148,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5696,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 15408
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5230769230769231,
+          "updated": 0.5546875,
+          "untouched": 0.6354166666666666
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 18,
+        "committed_writes": 633,
+        "seconds": 0.12170147500046369,
+        "routing_accuracy": 0.8589007383100903,
+        "mean_active_banks": 1.0041017227235438,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1192736,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 1901568,
+          "synapse_updates": 648192,
+          "decay_scales": 687360,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 74,
+          "confirmed": 52,
+          "dropped": 22,
+          "confirmation_sample_wait": 1248,
+          "ambiguous_reads": 264,
+          "second_bank_reads": 5,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5248,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.558974358974359,
+          "updated": 0.5625,
+          "untouched": 0.5677083333333334
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 24,
+        "committed_writes": 646,
+        "seconds": 0.020160633000159578,
+        "routing_accuracy": 0.8318293683347006,
+        "mean_active_banks": 1.0902378999179656,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1206464,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 2022400,
+          "synapse_updates": 661504,
+          "decay_scales": 704032,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 61,
+          "confirmed": 44,
+          "dropped": 17,
+          "confirmation_sample_wait": 1056,
+          "ambiguous_reads": 238,
+          "second_bank_reads": 110,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5376,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5230769230769231,
+          "updated": 0.5625,
+          "untouched": 0.6432291666666666
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 19,
+        "committed_writes": 634,
+        "seconds": 0.14937375099998462,
+        "routing_accuracy": 0.8621821164889254,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1193792,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 1897472,
+          "synapse_updates": 649216,
+          "decay_scales": 688224,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 73,
+          "confirmed": 51,
+          "dropped": 22,
+          "confirmation_sample_wait": 1224,
+          "ambiguous_reads": 264,
+          "second_bank_reads": 0,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5312,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5282051282051282,
+          "updated": 0.6171875,
+          "untouched": 0.5260416666666666
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 18,
+        "committed_writes": 634,
+        "seconds": 0.014065469000343,
+        "routing_accuracy": 0.8318293683347006,
+        "mean_active_banks": 1.1214109926168991,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 2049024,
+          "synapse_updates": 649216,
+          "decay_scales": 692960,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 73,
+          "confirmed": 53,
+          "dropped": 20,
+          "confirmation_sample_wait": 1272,
+          "ambiguous_reads": 276,
+          "second_bank_reads": 148,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5696,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 15408
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5230769230769231,
+          "updated": 0.59375,
+          "untouched": 0.5546875
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 19,
+        "committed_writes": 634,
+        "seconds": 0.11444831700055147,
+        "routing_accuracy": 0.8252666119770303,
+        "mean_active_banks": 1.1115668580803937,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1193792,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 2036736,
+          "synapse_updates": 649216,
+          "decay_scales": 692576,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 73,
+          "confirmed": 51,
+          "dropped": 22,
+          "confirmation_sample_wait": 1224,
+          "ambiguous_reads": 264,
+          "second_bank_reads": 136,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5312,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 15408
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.6256410256410256,
+          "updated": 0.59375,
+          "untouched": 0.5546875
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 42,
+        "committed_writes": 681,
+        "seconds": 0.03613503799942919,
+        "routing_accuracy": 0.8383921246923708,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 739584,
+          "pump_energy": 12572.927999999984,
+          "passed_pump_ports": 1744,
+          "covariance_mac": 1243424,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 1945600,
+          "synapse_updates": 697344,
+          "decay_scales": 736352,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 26,
+          "confirmed": 20,
+          "dropped": 6,
+          "confirmation_sample_wait": 480,
+          "ambiguous_reads": 156,
+          "second_bank_reads": 0,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 2432,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.517948717948718,
+          "updated": 0.5625,
+          "untouched": 0.6484375
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 15,
+        "committed_writes": 629,
+        "seconds": 0.13668104100088385,
+        "routing_accuracy": 0.8638228055783429,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 739584,
+          "pump_energy": 12572.927999999984,
+          "passed_pump_ports": 1573,
+          "covariance_mac": 1188512,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 1892352,
+          "synapse_updates": 644096,
+          "decay_scales": 683104,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 78,
+          "confirmed": 55,
+          "dropped": 23,
+          "confirmation_sample_wait": 1320,
+          "ambiguous_reads": 275,
+          "second_bank_reads": 0,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 5056,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      }
+    },
+    "64_shifted": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 0.994140625,
+          "before_confirmation": 0.6923076923076923,
+          "updated": 0.7890625,
+          "untouched": 0.7291666666666666
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 47,
+        "committed_writes": 695,
+        "seconds": 0.02186758700008795,
+        "routing_accuracy": 0.9155045118949959,
+        "mean_active_banks": 1.0360951599671862,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1258208,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 2004992,
+          "synapse_updates": 711680,
+          "decay_scales": 752096,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 12,
+          "confirmed": 10,
+          "dropped": 2,
+          "confirmation_sample_wait": 240,
+          "ambiguous_reads": 44,
+          "second_bank_reads": 44,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 2240,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 15408
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 0.978515625,
+          "before_confirmation": 0.6205128205128205,
+          "updated": 0.6953125,
+          "untouched": 0.7604166666666666
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 36,
+        "committed_writes": 661,
+        "seconds": 0.13267605500050195,
+        "routing_accuracy": 0.9278096800656276,
+        "mean_active_banks": 1.003281378178835,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1218208,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 1929216,
+          "synapse_updates": 676864,
+          "decay_scales": 716000,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 46,
+          "confirmed": 22,
+          "dropped": 24,
+          "confirmation_sample_wait": 528,
+          "ambiguous_reads": 92,
+          "second_bank_reads": 4,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 13888,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 0.998046875,
+          "before_confirmation": 0.7076923076923077,
+          "updated": 0.78125,
+          "untouched": 0.7291666666666666
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 48,
+        "committed_writes": 698,
+        "seconds": 0.021845164998921973,
+        "routing_accuracy": 0.9179655455291222,
+        "mean_active_banks": 1.0131255127153405,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1261376,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 1979392,
+          "synapse_updates": 714752,
+          "decay_scales": 754272,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 9,
+          "confirmed": 7,
+          "dropped": 2,
+          "confirmation_sample_wait": 168,
+          "ambiguous_reads": 28,
+          "second_bank_reads": 16,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 2048,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 0.9765625,
+          "before_confirmation": 0.6256410256410256,
+          "updated": 0.6953125,
+          "untouched": 0.7708333333333334
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 36,
+        "committed_writes": 661,
+        "seconds": 0.1335586550003427,
+        "routing_accuracy": 0.9310910582444627,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1218208,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 1925120,
+          "synapse_updates": 676864,
+          "decay_scales": 715872,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 46,
+          "confirmed": 22,
+          "dropped": 24,
+          "confirmation_sample_wait": 528,
+          "ambiguous_reads": 92,
+          "second_bank_reads": 0,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 13888,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 0.9921875,
+          "before_confirmation": 0.6923076923076923,
+          "updated": 0.7890625,
+          "untouched": 0.7005208333333334
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 47,
+        "committed_writes": 695,
+        "seconds": 0.014838206998774695,
+        "routing_accuracy": 0.9155045118949959,
+        "mean_active_banks": 1.0360951599671862,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 2004992,
+          "synapse_updates": 711680,
+          "decay_scales": 752096,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 12,
+          "confirmed": 10,
+          "dropped": 2,
+          "confirmation_sample_wait": 240,
+          "ambiguous_reads": 44,
+          "second_bank_reads": 44,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 2240,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 15408
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 0.974609375,
+          "before_confirmation": 0.6205128205128205,
+          "updated": 0.703125,
+          "untouched": 0.7109375
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 36,
+        "committed_writes": 661,
+        "seconds": 0.1279731320009887,
+        "routing_accuracy": 0.9138638228055783,
+        "mean_active_banks": 1.0754716981132075,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 1218208,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 2019328,
+          "synapse_updates": 676864,
+          "decay_scales": 718816,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 46,
+          "confirmed": 22,
+          "dropped": 24,
+          "confirmation_sample_wait": 528,
+          "ambiguous_reads": 92,
+          "second_bank_reads": 92,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 13888,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 15408
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 0.998046875,
+          "before_confirmation": 0.7128205128205128,
+          "updated": 0.75,
+          "untouched": 0.734375
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 49,
+        "committed_writes": 700,
+        "seconds": 0.039543500000490894,
+        "routing_accuracy": 0.9204265791632485,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 739584,
+          "pump_energy": 12572.927999999984,
+          "passed_pump_ports": 1896,
+          "covariance_mac": 1263488,
+          "probe_complex_mac": 61632
+        },
+        "memory_costs": {
+          "bank_read_mac": 1965056,
+          "synapse_updates": 716800,
+          "decay_scales": 755808,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 7,
+          "confirmed": 5,
+          "dropped": 2,
+          "confirmation_sample_wait": 120,
+          "ambiguous_reads": 23,
+          "second_bank_reads": 0,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 1920,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 0.9765625,
+          "before_confirmation": 0.6102564102564103,
+          "updated": 0.6640625,
+          "untouched": 0.7734375
+        },
+        "counts": {
+          "initial": 512,
+          "before_confirmation": 195,
+          "updated": 128,
+          "untouched": 384
+        },
+        "events": 1926,
+        "wrong_writes": 33,
+        "committed_writes": 652,
+        "seconds": 0.15292007900097815,
+        "routing_accuracy": 0.9302707136997539,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 739584,
+          "pump_energy": 12572.927999999984,
+          "passed_pump_ports": 1761,
+          "covariance_mac": 1208704,
+          "probe_hamiltonian_shears": 15099840,
+          "probe_modal_rotations": 2264976
+        },
+        "memory_costs": {
+          "bank_read_mac": 1915904,
+          "synapse_updates": 667648,
+          "decay_scales": 706656,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 7704,
+          "inhibition_stencil_steps": 0,
+          "deferred": 55,
+          "confirmed": 25,
+          "dropped": 30,
+          "confirmation_sample_wait": 600,
+          "ambiguous_reads": 110,
+          "second_bank_reads": 0,
+          "probe_samples": 15408,
+          "confirmation_comparisons": 15104,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 23112
+        }
+      }
+    },
+    "128_overlap": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5062972292191436,
+          "updated": 0.75390625,
+          "untouched": 0.6901041666666666
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 28,
+        "committed_writes": 1256,
+        "seconds": 0.03742384199949811,
+        "routing_accuracy": 0.901840490797546,
+        "mean_active_banks": 1.1922290388548058,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2361600,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 4271104,
+          "synapse_updates": 1286144,
+          "decay_scales": 1379424,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 165,
+          "confirmed": 117,
+          "dropped": 48,
+          "confirmation_sample_wait": 2808,
+          "ambiguous_reads": 470,
+          "second_bank_reads": 470,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9920,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 30928
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.49622166246851385,
+          "updated": 0.7421875,
+          "untouched": 0.8997395833333334
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 30,
+        "committed_writes": 1255,
+        "seconds": 0.1387430020008651,
+        "routing_accuracy": 0.9689161554192229,
+        "mean_active_banks": 1.0102249488752557,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2360544,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 3814400,
+          "synapse_updates": 1285120,
+          "decay_scales": 1364160,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 166,
+          "confirmed": 118,
+          "dropped": 48,
+          "confirmation_sample_wait": 2832,
+          "ambiguous_reads": 463,
+          "second_bank_reads": 25,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9984,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5340050377833753,
+          "updated": 0.78515625,
+          "untouched": 0.6953125
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 41,
+        "committed_writes": 1280,
+        "seconds": 0.03832069400050386,
+        "routing_accuracy": 0.901840490797546,
+        "mean_active_banks": 1.1680981595092024,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2386944,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 4235264,
+          "synapse_updates": 1310720,
+          "decay_scales": 1402112,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 141,
+          "confirmed": 104,
+          "dropped": 37,
+          "confirmation_sample_wait": 2496,
+          "ambiguous_reads": 411,
+          "second_bank_reads": 411,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 10304,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.49622166246851385,
+          "updated": 0.74609375,
+          "untouched": 0.9075520833333334
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 30,
+        "committed_writes": 1255,
+        "seconds": 0.13894862099959937,
+        "routing_accuracy": 0.9770961145194274,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2360544,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 3788800,
+          "synapse_updates": 1285120,
+          "decay_scales": 1363360,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 166,
+          "confirmed": 118,
+          "dropped": 48,
+          "confirmation_sample_wait": 2832,
+          "ambiguous_reads": 461,
+          "second_bank_reads": 0,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9984,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 0.9091796875,
+          "before_confirmation": 0.44080604534005036,
+          "updated": 0.75,
+          "untouched": 0.34375
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 28,
+        "committed_writes": 1256,
+        "seconds": 0.026038447999781056,
+        "routing_accuracy": 0.901840490797546,
+        "mean_active_banks": 1.1922290388548058,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 4271104,
+          "synapse_updates": 1286144,
+          "decay_scales": 1379424,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 165,
+          "confirmed": 117,
+          "dropped": 48,
+          "confirmation_sample_wait": 2808,
+          "ambiguous_reads": 470,
+          "second_bank_reads": 470,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9920,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 30928
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.49622166246851385,
+          "updated": 0.74609375,
+          "untouched": 0.6796875
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 30,
+        "committed_writes": 1255,
+        "seconds": 0.1368061990001479,
+        "routing_accuracy": 0.8830265848670756,
+        "mean_active_banks": 1.1885480572597138,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2360544,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 4260864,
+          "synapse_updates": 1285120,
+          "decay_scales": 1378112,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 166,
+          "confirmed": 118,
+          "dropped": 48,
+          "confirmation_sample_wait": 2832,
+          "ambiguous_reads": 461,
+          "second_bank_reads": 461,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9984,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 30928
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.6599496221662469,
+          "updated": 0.71875,
+          "untouched": 0.7174479166666666
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 94,
+        "committed_writes": 1385,
+        "seconds": 0.06938229299976229,
+        "routing_accuracy": 0.9132924335378323,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1484544,
+          "pump_energy": 25237.24799999996,
+          "passed_pump_ports": 3722,
+          "covariance_mac": 2497824,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 3921920,
+          "synapse_updates": 1418240,
+          "decay_scales": 1496480,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 36,
+          "confirmed": 26,
+          "dropped": 10,
+          "confirmation_sample_wait": 624,
+          "ambiguous_reads": 108,
+          "second_bank_reads": 0,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 4800,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.4987405541561713,
+          "updated": 0.74609375,
+          "untouched": 0.93359375
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 26,
+        "committed_writes": 1251,
+        "seconds": 0.18063488899997537,
+        "routing_accuracy": 0.9848670756646217,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1484544,
+          "pump_energy": 25237.24799999996,
+          "passed_pump_ports": 3218,
+          "covariance_mac": 2356320,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 3784704,
+          "synapse_updates": 1281024,
+          "decay_scales": 1359264,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 170,
+          "confirmed": 120,
+          "dropped": 50,
+          "confirmation_sample_wait": 2880,
+          "ambiguous_reads": 478,
+          "second_bank_reads": 0,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 10048,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      }
+    },
+    "128_quiet": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5062972292191436,
+          "updated": 0.73828125,
+          "untouched": 0.80078125
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 28,
+        "committed_writes": 1256,
+        "seconds": 0.03700772100000904,
+        "routing_accuracy": 0.9374233128834356,
+        "mean_active_banks": 1.0846625766871165,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2361600,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 4001792,
+          "synapse_updates": 1286144,
+          "decay_scales": 1371008,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 165,
+          "confirmed": 117,
+          "dropped": 48,
+          "confirmation_sample_wait": 2808,
+          "ambiguous_reads": 719,
+          "second_bank_reads": 207,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9920,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 30928
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.49622166246851385,
+          "updated": 0.71875,
+          "untouched": 0.8971354166666666
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 30,
+        "committed_writes": 1255,
+        "seconds": 0.15109062100009396,
+        "routing_accuracy": 0.9697341513292433,
+        "mean_active_banks": 1.0065439672801637,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2360544,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 3805184,
+          "synapse_updates": 1285120,
+          "decay_scales": 1363872,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 166,
+          "confirmed": 118,
+          "dropped": 48,
+          "confirmation_sample_wait": 2832,
+          "ambiguous_reads": 716,
+          "second_bank_reads": 16,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9984,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5340050377833753,
+          "updated": 0.73828125,
+          "untouched": 0.7786458333333334
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 41,
+        "committed_writes": 1280,
+        "seconds": 0.037662147999526496,
+        "routing_accuracy": 0.9333333333333333,
+        "mean_active_banks": 1.0732106339468304,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2386944,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 3997696,
+          "synapse_updates": 1310720,
+          "decay_scales": 1394688,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 141,
+          "confirmed": 104,
+          "dropped": 37,
+          "confirmation_sample_wait": 2496,
+          "ambiguous_reads": 691,
+          "second_bank_reads": 179,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 10304,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.49622166246851385,
+          "updated": 0.71875,
+          "untouched": 0.90625
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 30,
+        "committed_writes": 1255,
+        "seconds": 0.13616811699921527,
+        "routing_accuracy": 0.9738241308793456,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2360544,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 3788800,
+          "synapse_updates": 1285120,
+          "decay_scales": 1363360,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 166,
+          "confirmed": 118,
+          "dropped": 48,
+          "confirmation_sample_wait": 2832,
+          "ambiguous_reads": 715,
+          "second_bank_reads": 0,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9984,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 0.9091796875,
+          "before_confirmation": 0.44080604534005036,
+          "updated": 0.73828125,
+          "untouched": 0.4153645833333333
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 28,
+        "committed_writes": 1256,
+        "seconds": 0.025497448001260636,
+        "routing_accuracy": 0.9374233128834356,
+        "mean_active_banks": 1.0846625766871165,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 4001792,
+          "synapse_updates": 1286144,
+          "decay_scales": 1371008,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 165,
+          "confirmed": 117,
+          "dropped": 48,
+          "confirmation_sample_wait": 2808,
+          "ambiguous_reads": 719,
+          "second_bank_reads": 207,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9920,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 30928
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.49622166246851385,
+          "updated": 0.7265625,
+          "untouched": 0.8046875
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 30,
+        "committed_writes": 1255,
+        "seconds": 0.13987592200146537,
+        "routing_accuracy": 0.9259713701431492,
+        "mean_active_banks": 1.0830265848670757,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2360544,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 3996672,
+          "synapse_updates": 1285120,
+          "decay_scales": 1369856,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 166,
+          "confirmed": 118,
+          "dropped": 48,
+          "confirmation_sample_wait": 2832,
+          "ambiguous_reads": 715,
+          "second_bank_reads": 203,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9984,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 30928
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.6599496221662469,
+          "updated": 0.734375,
+          "untouched": 0.7109375
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 94,
+        "committed_writes": 1385,
+        "seconds": 0.06967276800014588,
+        "routing_accuracy": 0.9169734151329243,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1484544,
+          "pump_energy": 25237.24799999996,
+          "passed_pump_ports": 3280,
+          "covariance_mac": 2497824,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 3921920,
+          "synapse_updates": 1418240,
+          "decay_scales": 1496480,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 36,
+          "confirmed": 26,
+          "dropped": 10,
+          "confirmation_sample_wait": 624,
+          "ambiguous_reads": 550,
+          "second_bank_reads": 0,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 4800,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.4987405541561713,
+          "updated": 0.734375,
+          "untouched": 0.91015625
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 26,
+        "committed_writes": 1251,
+        "seconds": 0.17549251799937338,
+        "routing_accuracy": 0.9742331288343559,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1484544,
+          "pump_energy": 25237.24799999996,
+          "passed_pump_ports": 2974,
+          "covariance_mac": 2356320,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 3784704,
+          "synapse_updates": 1281024,
+          "decay_scales": 1359264,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 170,
+          "confirmed": 120,
+          "dropped": 50,
+          "confirmation_sample_wait": 2880,
+          "ambiguous_reads": 722,
+          "second_bank_reads": 0,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 10048,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      }
+    },
+    "128_unannounced": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5314861460957179,
+          "updated": 0.6875,
+          "untouched": 0.62890625
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 39,
+        "committed_writes": 1277,
+        "seconds": 0.038545445000181644,
+        "routing_accuracy": 0.880163599182004,
+        "mean_active_banks": 1.147239263803681,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2383776,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 4179968,
+          "synapse_updates": 1307648,
+          "decay_scales": 1397408,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 144,
+          "confirmed": 105,
+          "dropped": 39,
+          "confirmation_sample_wait": 2520,
+          "ambiguous_reads": 488,
+          "second_bank_reads": 360,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 10112,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 30928
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5037783375314862,
+          "updated": 0.64453125,
+          "untouched": 0.7513020833333334
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 40,
+        "committed_writes": 1270,
+        "seconds": 0.1390030989996376,
+        "routing_accuracy": 0.912883435582822,
+        "mean_active_banks": 1.0102249488752557,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2376384,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 3829760,
+          "synapse_updates": 1300480,
+          "decay_scales": 1379520,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 151,
+          "confirmed": 105,
+          "dropped": 46,
+          "confirmation_sample_wait": 2520,
+          "ambiguous_reads": 473,
+          "second_bank_reads": 25,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9792,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5541561712846348,
+          "updated": 0.6796875,
+          "untouched": 0.6380208333333334
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 59,
+        "committed_writes": 1309,
+        "seconds": 0.039222432000315166,
+        "routing_accuracy": 0.8809815950920246,
+        "mean_active_banks": 1.110838445807771,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2417568,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 4121600,
+          "synapse_updates": 1340416,
+          "decay_scales": 1427328,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 112,
+          "confirmed": 80,
+          "dropped": 32,
+          "confirmation_sample_wait": 1920,
+          "ambiguous_reads": 405,
+          "second_bank_reads": 271,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9728,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5037783375314862,
+          "updated": 0.64453125,
+          "untouched": 0.7760416666666666
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 40,
+        "committed_writes": 1270,
+        "seconds": 0.14719207600046502,
+        "routing_accuracy": 0.9231083844580777,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2376384,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 3804160,
+          "synapse_updates": 1300480,
+          "decay_scales": 1378720,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 151,
+          "confirmed": 105,
+          "dropped": 46,
+          "confirmation_sample_wait": 2520,
+          "ambiguous_reads": 471,
+          "second_bank_reads": 0,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9792,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 0.9091796875,
+          "before_confirmation": 0.4634760705289673,
+          "updated": 0.6796875,
+          "untouched": 0.2994791666666667
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 39,
+        "committed_writes": 1277,
+        "seconds": 0.026805042000432877,
+        "routing_accuracy": 0.880163599182004,
+        "mean_active_banks": 1.147239263803681,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 4179968,
+          "synapse_updates": 1307648,
+          "decay_scales": 1397408,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 144,
+          "confirmed": 105,
+          "dropped": 39,
+          "confirmation_sample_wait": 2520,
+          "ambiguous_reads": 488,
+          "second_bank_reads": 360,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 10112,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 30928
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5037783375314862,
+          "updated": 0.671875,
+          "untouched": 0.62109375
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 40,
+        "committed_writes": 1270,
+        "seconds": 0.14924537900060386,
+        "routing_accuracy": 0.8609406952965235,
+        "mean_active_banks": 1.1402862985685072,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2376384,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 4155392,
+          "synapse_updates": 1300480,
+          "decay_scales": 1389696,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 151,
+          "confirmed": 105,
+          "dropped": 46,
+          "confirmation_sample_wait": 2520,
+          "ambiguous_reads": 471,
+          "second_bank_reads": 343,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9792,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 30928
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.6423173803526449,
+          "updated": 0.609375,
+          "untouched": 0.6822916666666666
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 90,
+        "committed_writes": 1374,
+        "seconds": 0.07394769500024267,
+        "routing_accuracy": 0.8936605316973415,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1484544,
+          "pump_energy": 25237.24799999996,
+          "passed_pump_ports": 3581,
+          "covariance_mac": 2486208,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 3910656,
+          "synapse_updates": 1406976,
+          "decay_scales": 1485216,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 47,
+          "confirmed": 32,
+          "dropped": 15,
+          "confirmation_sample_wait": 768,
+          "ambiguous_reads": 238,
+          "second_bank_reads": 0,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 6272,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5037783375314862,
+          "updated": 0.65625,
+          "untouched": 0.7942708333333334
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 34,
+        "committed_writes": 1262,
+        "seconds": 0.17332292500077529,
+        "routing_accuracy": 0.9292433537832311,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1484544,
+          "pump_energy": 25237.24799999996,
+          "passed_pump_ports": 3216,
+          "covariance_mac": 2367936,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 3795968,
+          "synapse_updates": 1292288,
+          "decay_scales": 1370528,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 159,
+          "confirmed": 111,
+          "dropped": 48,
+          "confirmation_sample_wait": 2664,
+          "ambiguous_reads": 491,
+          "second_bank_reads": 0,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9728,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      }
+    },
+    "128_shifted": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 0.99609375,
+          "before_confirmation": 0.690176322418136,
+          "updated": 0.67578125,
+          "untouched": 0.6848958333333334
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 91,
+        "committed_writes": 1389,
+        "seconds": 0.041900127999724646,
+        "routing_accuracy": 0.898159509202454,
+        "mean_active_banks": 1.030674846625767,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2503072,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 4002816,
+          "synapse_updates": 1422336,
+          "decay_scales": 1502976,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 32,
+          "confirmed": 19,
+          "dropped": 13,
+          "confirmation_sample_wait": 456,
+          "ambiguous_reads": 75,
+          "second_bank_reads": 75,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9408,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 30928
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 0.9873046875,
+          "before_confirmation": 0.6498740554156172,
+          "updated": 0.67578125,
+          "untouched": 0.7096354166666666
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 71,
+        "committed_writes": 1340,
+        "seconds": 0.13219986700050868,
+        "routing_accuracy": 0.9083844580777096,
+        "mean_active_banks": 1.0053169734151328,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2443136,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 3889152,
+          "synapse_updates": 1372160,
+          "decay_scales": 1450816,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 81,
+          "confirmed": 44,
+          "dropped": 37,
+          "confirmation_sample_wait": 1056,
+          "ambiguous_reads": 225,
+          "second_bank_reads": 13,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 24000,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 0.9990234375,
+          "before_confirmation": 0.7052896725440806,
+          "updated": 0.68359375,
+          "untouched": 0.6848958333333334
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 97,
+        "committed_writes": 1403,
+        "seconds": 0.03974275900009161,
+        "routing_accuracy": 0.9002044989775051,
+        "mean_active_banks": 1.0094069529652352,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2516832,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 3963904,
+          "synapse_updates": 1436672,
+          "decay_scales": 1515648,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 18,
+          "confirmed": 11,
+          "dropped": 7,
+          "confirmation_sample_wait": 264,
+          "ambiguous_reads": 45,
+          "second_bank_reads": 23,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 5952,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 0.9873046875,
+          "before_confirmation": 0.6523929471032746,
+          "updated": 0.67578125,
+          "untouched": 0.7174479166666666
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 71,
+        "committed_writes": 1340,
+        "seconds": 0.1374284980001903,
+        "routing_accuracy": 0.9096114519427403,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2443136,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 3875840,
+          "synapse_updates": 1372160,
+          "decay_scales": 1450400,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 81,
+          "confirmed": 44,
+          "dropped": 37,
+          "confirmation_sample_wait": 1056,
+          "ambiguous_reads": 224,
+          "second_bank_reads": 0,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 24000,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 0.90625,
+          "before_confirmation": 0.6045340050377834,
+          "updated": 0.67578125,
+          "untouched": 0.2942708333333333
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 91,
+        "committed_writes": 1389,
+        "seconds": 0.027380823999919812,
+        "routing_accuracy": 0.898159509202454,
+        "mean_active_banks": 1.030674846625767,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 4002816,
+          "synapse_updates": 1422336,
+          "decay_scales": 1502976,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 32,
+          "confirmed": 19,
+          "dropped": 13,
+          "confirmation_sample_wait": 456,
+          "ambiguous_reads": 75,
+          "second_bank_reads": 75,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 9408,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 30928
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 0.9833984375,
+          "before_confirmation": 0.6473551637279596,
+          "updated": 0.69921875,
+          "untouched": 0.6588541666666666
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 71,
+        "committed_writes": 1340,
+        "seconds": 0.1497697570002856,
+        "routing_accuracy": 0.8932515337423312,
+        "mean_active_banks": 1.0916155419222904,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2443136,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 4105216,
+          "synapse_updates": 1372160,
+          "decay_scales": 1457568,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 81,
+          "confirmed": 44,
+          "dropped": 37,
+          "confirmation_sample_wait": 1056,
+          "ambiguous_reads": 224,
+          "second_bank_reads": 224,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 24000,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 30928
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 0.9970703125,
+          "before_confirmation": 0.7027707808564232,
+          "updated": 0.66796875,
+          "untouched": 0.6848958333333334
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 99,
+        "committed_writes": 1402,
+        "seconds": 0.07407990599904224,
+        "routing_accuracy": 0.9006134969325154,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1484544,
+          "pump_energy": 25237.24799999996,
+          "passed_pump_ports": 3811,
+          "covariance_mac": 2516800,
+          "probe_complex_mac": 123712
+        },
+        "memory_costs": {
+          "bank_read_mac": 3939328,
+          "synapse_updates": 1435648,
+          "decay_scales": 1513888,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 19,
+          "confirmed": 10,
+          "dropped": 9,
+          "confirmation_sample_wait": 240,
+          "ambiguous_reads": 36,
+          "second_bank_reads": 0,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 8832,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 0.98046875,
+          "before_confirmation": 0.6246851385390428,
+          "updated": 0.6640625,
+          "untouched": 0.7278645833333334
+        },
+        "counts": {
+          "initial": 1024,
+          "before_confirmation": 397,
+          "updated": 256,
+          "untouched": 768
+        },
+        "events": 3866,
+        "wrong_writes": 68,
+        "committed_writes": 1319,
+        "seconds": 0.1741220619996966,
+        "routing_accuracy": 0.9132924335378323,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1484544,
+          "pump_energy": 25237.24799999996,
+          "passed_pump_ports": 3498,
+          "covariance_mac": 2414816,
+          "probe_hamiltonian_shears": 30309440,
+          "probe_modal_rotations": 4546416
+        },
+        "memory_costs": {
+          "bank_read_mac": 3854336,
+          "synapse_updates": 1350656,
+          "decay_scales": 1428896,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 15464,
+          "inhibition_stencil_steps": 0,
+          "deferred": 102,
+          "confirmed": 54,
+          "dropped": 48,
+          "confirmation_sample_wait": 1296,
+          "ambiguous_reads": 266,
+          "second_bank_reads": 0,
+          "probe_samples": 30928,
+          "confirmation_comparisons": 30848,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 46392
+        }
+      }
+    }
+  },
+  "test": {
+    "64_overlap": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5054704595185996,
+          "updated": 0.7604166666666666,
+          "untouched": 0.7175925925925926
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 29,
+        "committed_writes": 1414,
+        "seconds": 0.04691049899884092,
+        "routing_accuracy": 0.9098152843172763,
+        "mean_active_banks": 1.1771097428467947,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2672832,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4775936,
+          "synapse_updates": 1447936,
+          "decay_scales": 1551936,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 195,
+          "confirmed": 146,
+          "dropped": 49,
+          "confirmation_sample_wait": 3504,
+          "ambiguous_reads": 489,
+          "second_bank_reads": 489,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10816,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 34960
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5010940919037199,
+          "updated": 0.7291666666666666,
+          "untouched": 0.8634259259259259
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 38,
+        "committed_writes": 1422,
+        "seconds": 0.2888517069986847,
+        "routing_accuracy": 0.9536399855124955,
+        "mean_active_banks": 1.009779065555958,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2681280,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4311040,
+          "synapse_updates": 1456128,
+          "decay_scales": 1545344,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 187,
+          "confirmed": 141,
+          "dropped": 46,
+          "confirmation_sample_wait": 3384,
+          "ambiguous_reads": 485,
+          "second_bank_reads": 27,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10368,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.49671772428884026,
+          "updated": 0.7291666666666666,
+          "untouched": 0.8946759259259259
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 34,
+        "committed_writes": 1416,
+        "seconds": 0.3535365250004361,
+        "routing_accuracy": 0.9659543643607389,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1678080,
+          "pump_energy": 28527.359999999957,
+          "passed_pump_ports": 3682,
+          "covariance_mac": 2674944,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4277248,
+          "synapse_updates": 1449984,
+          "decay_scales": 1538336,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 193,
+          "confirmed": 146,
+          "dropped": 47,
+          "confirmation_sample_wait": 3504,
+          "ambiguous_reads": 495,
+          "second_bank_reads": 0,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10688,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5010940919037199,
+          "updated": 0.7638888888888888,
+          "untouched": 0.7013888888888888
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 38,
+        "committed_writes": 1422,
+        "seconds": 0.29852763700046125,
+        "routing_accuracy": 0.8891705903658095,
+        "mean_active_banks": 1.1752988047808766,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2681280,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4779008,
+          "synapse_updates": 1456128,
+          "decay_scales": 1559968,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 187,
+          "confirmed": 141,
+          "dropped": 46,
+          "confirmation_sample_wait": 3384,
+          "ambiguous_reads": 484,
+          "second_bank_reads": 484,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10368,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 34960
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.6849015317286652,
+          "updated": 0.7638888888888888,
+          "untouched": 0.7291666666666666
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 107,
+        "committed_writes": 1578,
+        "seconds": 0.08379641400006221,
+        "routing_accuracy": 0.9199565374864179,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1678080,
+          "pump_energy": 28527.359999999957,
+          "passed_pump_ports": 4236,
+          "covariance_mac": 2846016,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4443136,
+          "synapse_updates": 1615872,
+          "decay_scales": 1704224,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 31,
+          "confirmed": 24,
+          "dropped": 7,
+          "confirmation_sample_wait": 576,
+          "ambiguous_reads": 103,
+          "second_bank_reads": 0,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 4032,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5426695842450766,
+          "updated": 0.7465277777777778,
+          "untouched": 0.7141203703703703
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 43,
+        "committed_writes": 1446,
+        "seconds": 0.04750136700022267,
+        "routing_accuracy": 0.9098152843172763,
+        "mean_active_banks": 1.1499456718580225,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2706624,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4731904,
+          "synapse_updates": 1480704,
+          "decay_scales": 1582304,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 163,
+          "confirmed": 122,
+          "dropped": 41,
+          "confirmation_sample_wait": 2928,
+          "ambiguous_reads": 414,
+          "second_bank_reads": 414,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10816,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5010940919037199,
+          "updated": 0.7291666666666666,
+          "untouched": 0.8761574074074074
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 38,
+        "committed_writes": 1422,
+        "seconds": 0.29249651399914,
+        "routing_accuracy": 0.9601593625498008,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2681280,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4283392,
+          "synapse_updates": 1456128,
+          "decay_scales": 1544480,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 187,
+          "confirmed": 141,
+          "dropped": 46,
+          "confirmation_sample_wait": 3384,
+          "ambiguous_reads": 484,
+          "second_bank_reads": 0,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10368,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 0.9973958333333334,
+          "before_confirmation": 0.5032822757111597,
+          "updated": 0.7638888888888888,
+          "untouched": 0.7048611111111112
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 29,
+        "committed_writes": 1414,
+        "seconds": 0.03374034199896414,
+        "routing_accuracy": 0.9098152843172763,
+        "mean_active_banks": 1.1771097428467947,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4775936,
+          "synapse_updates": 1447936,
+          "decay_scales": 1551936,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 195,
+          "confirmed": 146,
+          "dropped": 49,
+          "confirmation_sample_wait": 3504,
+          "ambiguous_reads": 489,
+          "second_bank_reads": 489,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10816,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 34960
+        }
+      }
+    },
+    "64_quiet": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5054704595185996,
+          "updated": 0.7048611111111112,
+          "untouched": 0.7523148148148148
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 29,
+        "committed_writes": 1414,
+        "seconds": 0.04773345400053586,
+        "routing_accuracy": 0.9134371604491126,
+        "mean_active_banks": 1.0963419051068453,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2672832,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4547584,
+          "synapse_updates": 1447936,
+          "decay_scales": 1544800,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 195,
+          "confirmed": 146,
+          "dropped": 49,
+          "confirmation_sample_wait": 3504,
+          "ambiguous_reads": 842,
+          "second_bank_reads": 266,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10816,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 34960
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5010940919037199,
+          "updated": 0.6597222222222222,
+          "untouched": 0.7974537037037037
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 38,
+        "committed_writes": 1422,
+        "seconds": 0.27669755499982784,
+        "routing_accuracy": 0.9232162260050706,
+        "mean_active_banks": 1.0065193770373053,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2681280,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4301824,
+          "synapse_updates": 1456128,
+          "decay_scales": 1545056,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 187,
+          "confirmed": 141,
+          "dropped": 46,
+          "confirmation_sample_wait": 3384,
+          "ambiguous_reads": 836,
+          "second_bank_reads": 18,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10368,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.49671772428884026,
+          "updated": 0.6666666666666666,
+          "untouched": 0.8125
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 34,
+        "committed_writes": 1416,
+        "seconds": 0.35644533199911166,
+        "routing_accuracy": 0.9304599782687432,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1678080,
+          "pump_energy": 28527.359999999957,
+          "passed_pump_ports": 3336,
+          "covariance_mac": 2674944,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4277248,
+          "synapse_updates": 1449984,
+          "decay_scales": 1538336,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 193,
+          "confirmed": 146,
+          "dropped": 47,
+          "confirmation_sample_wait": 3504,
+          "ambiguous_reads": 841,
+          "second_bank_reads": 0,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10688,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5010940919037199,
+          "updated": 0.7013888888888888,
+          "untouched": 0.7372685185185185
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 38,
+        "committed_writes": 1422,
+        "seconds": 0.2945660889999999,
+        "routing_accuracy": 0.8989496559217675,
+        "mean_active_banks": 1.0941687794277435,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2681280,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4549632,
+          "synapse_updates": 1456128,
+          "decay_scales": 1552800,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 187,
+          "confirmed": 141,
+          "dropped": 46,
+          "confirmation_sample_wait": 3384,
+          "ambiguous_reads": 836,
+          "second_bank_reads": 260,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10368,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 34960
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.6849015317286652,
+          "updated": 0.7395833333333334,
+          "untouched": 0.7199074074074074
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 107,
+        "committed_writes": 1578,
+        "seconds": 0.08855430400035402,
+        "routing_accuracy": 0.9112640347700108,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1678080,
+          "pump_energy": 28527.359999999957,
+          "passed_pump_ports": 3707,
+          "covariance_mac": 2846016,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4443136,
+          "synapse_updates": 1615872,
+          "decay_scales": 1704224,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 31,
+          "confirmed": 24,
+          "dropped": 7,
+          "confirmation_sample_wait": 576,
+          "ambiguous_reads": 632,
+          "second_bank_reads": 0,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 4032,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5426695842450766,
+          "updated": 0.7083333333333334,
+          "untouched": 0.7384259259259259
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 43,
+        "committed_writes": 1446,
+        "seconds": 0.046898901000076876,
+        "routing_accuracy": 0.9119884099963781,
+        "mean_active_banks": 1.0818544005795,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2706624,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4539392,
+          "synapse_updates": 1480704,
+          "decay_scales": 1576288,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 163,
+          "confirmed": 122,
+          "dropped": 41,
+          "confirmation_sample_wait": 2928,
+          "ambiguous_reads": 802,
+          "second_bank_reads": 226,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10816,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5010940919037199,
+          "updated": 0.65625,
+          "untouched": 0.8032407407407407
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 38,
+        "committed_writes": 1422,
+        "seconds": 0.3031331969996245,
+        "routing_accuracy": 0.9268381021369069,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2681280,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4283392,
+          "synapse_updates": 1456128,
+          "decay_scales": 1544480,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 187,
+          "confirmed": 141,
+          "dropped": 46,
+          "confirmation_sample_wait": 3384,
+          "ambiguous_reads": 836,
+          "second_bank_reads": 0,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10368,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 0.9973958333333334,
+          "before_confirmation": 0.5032822757111597,
+          "updated": 0.7048611111111112,
+          "untouched": 0.7395833333333334
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 29,
+        "committed_writes": 1414,
+        "seconds": 0.03420074699988618,
+        "routing_accuracy": 0.9134371604491126,
+        "mean_active_banks": 1.0963419051068453,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4547584,
+          "synapse_updates": 1447936,
+          "decay_scales": 1544800,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 195,
+          "confirmed": 146,
+          "dropped": 49,
+          "confirmation_sample_wait": 3504,
+          "ambiguous_reads": 842,
+          "second_bank_reads": 266,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10816,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 34960
+        }
+      }
+    },
+    "64_unannounced": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5404814004376368,
+          "updated": 0.6076388888888888,
+          "untouched": 0.5451388888888888
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 40,
+        "committed_writes": 1442,
+        "seconds": 0.04490657399992415,
+        "routing_accuracy": 0.8348424483882652,
+        "mean_active_banks": 1.123868163708801,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2702400,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4654080,
+          "synapse_updates": 1476608,
+          "decay_scales": 1575904,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 167,
+          "confirmed": 125,
+          "dropped": 42,
+          "confirmation_sample_wait": 3000,
+          "ambiguous_reads": 630,
+          "second_bank_reads": 342,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10368,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 34960
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5142231947483589,
+          "updated": 0.5625,
+          "untouched": 0.6122685185185185
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 53,
+        "committed_writes": 1444,
+        "seconds": 0.29070679899950846,
+        "routing_accuracy": 0.8507787033683448,
+        "mean_active_banks": 1.0108656283955089,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2704512,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4336640,
+          "synapse_updates": 1478656,
+          "decay_scales": 1567968,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 165,
+          "confirmed": 122,
+          "dropped": 43,
+          "confirmation_sample_wait": 2928,
+          "ambiguous_reads": 613,
+          "second_bank_reads": 30,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10240,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5098468271334792,
+          "updated": 0.5590277777777778,
+          "untouched": 0.6481481481481481
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 43,
+        "committed_writes": 1431,
+        "seconds": 0.3441964730000109,
+        "routing_accuracy": 0.8630930822165882,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1678080,
+          "pump_energy": 28527.359999999957,
+          "passed_pump_ports": 3554,
+          "covariance_mac": 2690784,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4292608,
+          "synapse_updates": 1465344,
+          "decay_scales": 1553696,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 178,
+          "confirmed": 134,
+          "dropped": 44,
+          "confirmation_sample_wait": 3216,
+          "ambiguous_reads": 638,
+          "second_bank_reads": 0,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10240,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5164113785557987,
+          "updated": 0.5694444444444444,
+          "untouched": 0.5300925925925926
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 53,
+        "committed_writes": 1445,
+        "seconds": 0.301180191000185,
+        "routing_accuracy": 0.823252444766389,
+        "mean_active_banks": 1.1148134733792103,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2705568,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4631552,
+          "synapse_updates": 1479680,
+          "decay_scales": 1578176,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 164,
+          "confirmed": 121,
+          "dropped": 43,
+          "confirmation_sample_wait": 2904,
+          "ambiguous_reads": 605,
+          "second_bank_reads": 317,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10176,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 34960
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.6805251641137856,
+          "updated": 0.6145833333333334,
+          "untouched": 0.5821759259259259
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 104,
+        "committed_writes": 1573,
+        "seconds": 0.08187762799934717,
+        "routing_accuracy": 0.8453458891705904,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1678080,
+          "pump_energy": 28527.359999999957,
+          "passed_pump_ports": 3957,
+          "covariance_mac": 2840736,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4438016,
+          "synapse_updates": 1610752,
+          "decay_scales": 1699104,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 36,
+          "confirmed": 27,
+          "dropped": 9,
+          "confirmation_sample_wait": 648,
+          "ambiguous_reads": 377,
+          "second_bank_reads": 0,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 4480,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5951859956236324,
+          "updated": 0.6041666666666666,
+          "untouched": 0.5601851851851852
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 63,
+        "committed_writes": 1493,
+        "seconds": 0.046630078000816866,
+        "routing_accuracy": 0.8384643245201014,
+        "mean_active_banks": 1.0851140890981528,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2756256,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4596736,
+          "synapse_updates": 1528832,
+          "decay_scales": 1624704,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 116,
+          "confirmed": 91,
+          "dropped": 25,
+          "confirmation_sample_wait": 2184,
+          "ambiguous_reads": 533,
+          "second_bank_reads": 235,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 8192,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5164113785557987,
+          "updated": 0.5659722222222222,
+          "untouched": 0.6307870370370371
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 53,
+        "committed_writes": 1445,
+        "seconds": 0.2922405420008545,
+        "routing_accuracy": 0.8580224556320174,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2705568,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4306944,
+          "synapse_updates": 1479680,
+          "decay_scales": 1568032,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 164,
+          "confirmed": 121,
+          "dropped": 43,
+          "confirmation_sample_wait": 2904,
+          "ambiguous_reads": 605,
+          "second_bank_reads": 0,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10176,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 0.9973958333333334,
+          "before_confirmation": 0.5382932166301969,
+          "updated": 0.5972222222222222,
+          "untouched": 0.5370370370370371
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 40,
+        "committed_writes": 1442,
+        "seconds": 0.03146619900007863,
+        "routing_accuracy": 0.8348424483882652,
+        "mean_active_banks": 1.123868163708801,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4654080,
+          "synapse_updates": 1476608,
+          "decay_scales": 1575904,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 167,
+          "confirmed": 125,
+          "dropped": 42,
+          "confirmation_sample_wait": 3000,
+          "ambiguous_reads": 630,
+          "second_bank_reads": 342,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 10368,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 34960
+        }
+      }
+    },
+    "64_shifted": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 0.9939236111111112,
+          "before_confirmation": 0.6630196936542669,
+          "updated": 0.7013888888888888,
+          "untouched": 0.6909722222222222
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 107,
+        "committed_writes": 1564,
+        "seconds": 0.05209512600004018,
+        "routing_accuracy": 0.90619340818544,
+        "mean_active_banks": 1.0333212604128938,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2827136,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4523008,
+          "synapse_updates": 1601536,
+          "decay_scales": 1692832,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 45,
+          "confirmed": 27,
+          "dropped": 18,
+          "confirmation_sample_wait": 648,
+          "ambiguous_reads": 92,
+          "second_bank_reads": 92,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 12096,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 34960
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 0.9852430555555556,
+          "before_confirmation": 0.5929978118161926,
+          "updated": 0.6840277777777778,
+          "untouched": 0.7326388888888888
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 87,
+        "committed_writes": 1499,
+        "seconds": 0.32226833000049737,
+        "routing_accuracy": 0.918869974646867,
+        "mean_active_banks": 1.00398406374502,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2753376,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4373504,
+          "synapse_updates": 1534976,
+          "decay_scales": 1623680,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 110,
+          "confirmed": 71,
+          "dropped": 39,
+          "confirmation_sample_wait": 1704,
+          "ambiguous_reads": 216,
+          "second_bank_reads": 11,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 25280,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 0.9809027777777778,
+          "before_confirmation": 0.5776805251641138,
+          "updated": 0.6909722222222222,
+          "untouched": 0.7465277777777778
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 79,
+        "committed_writes": 1476,
+        "seconds": 0.3319705199996861,
+        "routing_accuracy": 0.9243027888446215,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1678080,
+          "pump_energy": 28527.359999999957,
+          "passed_pump_ports": 3977,
+          "covariance_mac": 2723968,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4338688,
+          "synapse_updates": 1511424,
+          "decay_scales": 1599776,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 133,
+          "confirmed": 80,
+          "dropped": 53,
+          "confirmation_sample_wait": 1920,
+          "ambiguous_reads": 260,
+          "second_bank_reads": 0,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 32384,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 0.9817708333333334,
+          "before_confirmation": 0.5973741794310722,
+          "updated": 0.7013888888888888,
+          "untouched": 0.6793981481481481
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 87,
+        "committed_writes": 1501,
+        "seconds": 0.291699609000716,
+        "routing_accuracy": 0.90619340818544,
+        "mean_active_banks": 1.0782325244476638,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2755488,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4585472,
+          "synapse_updates": 1537024,
+          "decay_scales": 1632288,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 108,
+          "confirmed": 70,
+          "dropped": 38,
+          "confirmation_sample_wait": 1680,
+          "ambiguous_reads": 216,
+          "second_bank_reads": 216,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 24064,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 34960
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 0.9956597222222222,
+          "before_confirmation": 0.6761487964989059,
+          "updated": 0.7013888888888888,
+          "untouched": 0.7025462962962963
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 122,
+        "committed_writes": 1588,
+        "seconds": 0.09399588000042058,
+        "routing_accuracy": 0.91017747193046,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 1678080,
+          "pump_energy": 28527.359999999957,
+          "passed_pump_ports": 4297,
+          "covariance_mac": 2853504,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4453376,
+          "synapse_updates": 1626112,
+          "decay_scales": 1714464,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 21,
+          "confirmed": 12,
+          "dropped": 9,
+          "confirmation_sample_wait": 288,
+          "ambiguous_reads": 52,
+          "second_bank_reads": 0,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 7296,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 0.9965277777777778,
+          "before_confirmation": 0.6805251641137856,
+          "updated": 0.7048611111111112,
+          "untouched": 0.6967592592592593
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 118,
+        "committed_writes": 1585,
+        "seconds": 0.05210371699968164,
+        "routing_accuracy": 0.9090909090909091,
+        "mean_active_banks": 1.0115900036218761,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2850336,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4483072,
+          "synapse_updates": 1623040,
+          "decay_scales": 1712416,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 24,
+          "confirmed": 14,
+          "dropped": 10,
+          "confirmation_sample_wait": 336,
+          "ambiguous_reads": 58,
+          "second_bank_reads": 32,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 6912,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 0.9869791666666666,
+          "before_confirmation": 0.5973741794310722,
+          "updated": 0.6805555555555556,
+          "untouched": 0.7407407407407407
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 87,
+        "committed_writes": 1501,
+        "seconds": 0.28520236399890564,
+        "routing_accuracy": 0.9195943498732343,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 2755488,
+          "probe_hamiltonian_shears": 34260800,
+          "probe_modal_rotations": 5139120
+        },
+        "memory_costs": {
+          "bank_read_mac": 4364288,
+          "synapse_updates": 1537024,
+          "decay_scales": 1625376,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 108,
+          "confirmed": 70,
+          "dropped": 38,
+          "confirmation_sample_wait": 1680,
+          "ambiguous_reads": 216,
+          "second_bank_reads": 0,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 24064,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 52440
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 0.9904513888888888,
+          "before_confirmation": 0.6586433260393874,
+          "updated": 0.7048611111111112,
+          "untouched": 0.6631944444444444
+        },
+        "counts": {
+          "initial": 1152,
+          "before_confirmation": 457,
+          "updated": 288,
+          "untouched": 864
+        },
+        "events": 4370,
+        "wrong_writes": 107,
+        "committed_writes": 1564,
+        "seconds": 0.03611401700072747,
+        "routing_accuracy": 0.90619340818544,
+        "mean_active_banks": 1.0333212604128938,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 139840
+        },
+        "memory_costs": {
+          "bank_read_mac": 4523008,
+          "synapse_updates": 1601536,
+          "decay_scales": 1692832,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 17480,
+          "inhibition_stencil_steps": 0,
+          "deferred": 45,
+          "confirmed": 27,
+          "dropped": 18,
+          "confirmation_sample_wait": 648,
+          "ambiguous_reads": 92,
+          "second_bank_reads": 92,
+          "probe_samples": 34960,
+          "confirmation_comparisons": 12096,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 34960
+        }
+      }
+    },
+    "128_overlap": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.46789989118607184,
+          "updated": 0.7291666666666666,
+          "untouched": 0.7065972222222222
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 67,
+        "committed_writes": 2810,
+        "seconds": 0.09115307699948971,
+        "routing_accuracy": 0.9104396598516374,
+        "mean_active_banks": 1.1818346299981908,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5313344,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9566208,
+          "synapse_updates": 2877440,
+          "decay_scales": 3086464,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 413,
+          "confirmed": 292,
+          "dropped": 121,
+          "confirmation_sample_wait": 7008,
+          "ambiguous_reads": 1005,
+          "second_bank_reads": 1005,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23872,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 70000
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.46681175190424373,
+          "updated": 0.7135416666666666,
+          "untouched": 0.8981481481481481
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 75,
+        "committed_writes": 2818,
+        "seconds": 0.29290761000083876,
+        "routing_accuracy": 0.9685181834629998,
+        "mean_active_banks": 1.0124841686267414,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5321792,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8615936,
+          "synapse_updates": 2885632,
+          "decay_scales": 3064704,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 405,
+          "confirmed": 289,
+          "dropped": 116,
+          "confirmation_sample_wait": 6936,
+          "ambiguous_reads": 989,
+          "second_bank_reads": 69,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23424,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.4657236126224157,
+          "updated": 0.7239583333333334,
+          "untouched": 0.9270833333333334
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 67,
+        "committed_writes": 2808,
+        "seconds": 0.3938837039995633,
+        "routing_accuracy": 0.9822688619504252,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 3360000,
+          "pump_energy": 57119.99999999991,
+          "passed_pump_ports": 7322,
+          "covariance_mac": 5311232,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8535040,
+          "synapse_updates": 2875392,
+          "decay_scales": 3052256,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 415,
+          "confirmed": 297,
+          "dropped": 118,
+          "confirmation_sample_wait": 7128,
+          "ambiguous_reads": 1013,
+          "second_bank_reads": 0,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23936,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.46789989118607184,
+          "updated": 0.734375,
+          "untouched": 0.7042824074074074
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 77,
+        "committed_writes": 2821,
+        "seconds": 0.3064922089997708,
+        "routing_accuracy": 0.8858331825583499,
+        "mean_active_banks": 1.1789397503166275,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5324960,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9561088,
+          "synapse_updates": 2888704,
+          "decay_scales": 3097216,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 402,
+          "confirmed": 287,
+          "dropped": 115,
+          "confirmation_sample_wait": 6888,
+          "ambiguous_reads": 989,
+          "second_bank_reads": 989,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23296,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 70000
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.6365614798694232,
+          "updated": 0.734375,
+          "untouched": 0.7193287037037037
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 229,
+        "committed_writes": 3140,
+        "seconds": 0.17379066400189913,
+        "routing_accuracy": 0.9202098787769133,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 3360000,
+          "pump_energy": 57119.99999999991,
+          "passed_pump_ports": 8430,
+          "covariance_mac": 5661824,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8875008,
+          "synapse_updates": 3215360,
+          "decay_scales": 3392224,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 83,
+          "confirmed": 64,
+          "dropped": 19,
+          "confirmation_sample_wait": 1536,
+          "ambiguous_reads": 237,
+          "second_bank_reads": 0,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 10944,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.500544069640914,
+          "updated": 0.7430555555555556,
+          "untouched": 0.7071759259259259
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 104,
+        "committed_writes": 2877,
+        "seconds": 0.09454288799997812,
+        "routing_accuracy": 0.9104396598516374,
+        "mean_active_banks": 1.1588565225257825,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5384096,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9504768,
+          "synapse_updates": 2946048,
+          "decay_scales": 3151008,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 346,
+          "confirmed": 251,
+          "dropped": 95,
+          "confirmation_sample_wait": 6024,
+          "ambiguous_reads": 878,
+          "second_bank_reads": 878,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 22848,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.46789989118607184,
+          "updated": 0.7170138888888888,
+          "untouched": 0.9143518518518519
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 77,
+        "committed_writes": 2821,
+        "seconds": 0.3176629080003295,
+        "routing_accuracy": 0.9782884023882757,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5324960,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8548352,
+          "synapse_updates": 2888704,
+          "decay_scales": 3065568,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 402,
+          "confirmed": 287,
+          "dropped": 115,
+          "confirmation_sample_wait": 6888,
+          "ambiguous_reads": 989,
+          "second_bank_reads": 0,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23296,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 0.8940972222222222,
+          "before_confirmation": 0.3895538628944505,
+          "updated": 0.7291666666666666,
+          "untouched": 0.3802083333333333
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 67,
+        "committed_writes": 2810,
+        "seconds": 0.07166509800117637,
+        "routing_accuracy": 0.9104396598516374,
+        "mean_active_banks": 1.1818346299981908,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9566208,
+          "synapse_updates": 2877440,
+          "decay_scales": 3086464,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 413,
+          "confirmed": 292,
+          "dropped": 121,
+          "confirmation_sample_wait": 7008,
+          "ambiguous_reads": 1005,
+          "second_bank_reads": 1005,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23872,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 70000
+        }
+      }
+    },
+    "128_quiet": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.46789989118607184,
+          "updated": 0.7100694444444444,
+          "untouched": 0.7824074074074074
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 67,
+        "committed_writes": 2810,
+        "seconds": 0.08969644099988727,
+        "routing_accuracy": 0.931970327483264,
+        "mean_active_banks": 1.0962547494119776,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5313344,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9081856,
+          "synapse_updates": 2877440,
+          "decay_scales": 3071328,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 413,
+          "confirmed": 292,
+          "dropped": 121,
+          "confirmation_sample_wait": 7008,
+          "ambiguous_reads": 1684,
+          "second_bank_reads": 532,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23872,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 70000
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.46681175190424373,
+          "updated": 0.7013888888888888,
+          "untouched": 0.8721064814814815
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 75,
+        "committed_writes": 2818,
+        "seconds": 0.29793927999935477,
+        "routing_accuracy": 0.9596526144382124,
+        "mean_active_banks": 1.005970689343224,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5321792,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8579072,
+          "synapse_updates": 2885632,
+          "decay_scales": 3063552,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 405,
+          "confirmed": 289,
+          "dropped": 116,
+          "confirmation_sample_wait": 6936,
+          "ambiguous_reads": 1676,
+          "second_bank_reads": 33,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23424,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.4657236126224157,
+          "updated": 0.7083333333333334,
+          "untouched": 0.8900462962962963
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 67,
+        "committed_writes": 2808,
+        "seconds": 0.3908538600007887,
+        "routing_accuracy": 0.9670707436222182,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 3360000,
+          "pump_energy": 57119.99999999991,
+          "passed_pump_ports": 6651,
+          "covariance_mac": 5311232,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8535040,
+          "synapse_updates": 2875392,
+          "decay_scales": 3052256,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 415,
+          "confirmed": 297,
+          "dropped": 118,
+          "confirmation_sample_wait": 7128,
+          "ambiguous_reads": 1684,
+          "second_bank_reads": 0,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23936,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.46789989118607184,
+          "updated": 0.7152777777777778,
+          "untouched": 0.7725694444444444
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 77,
+        "committed_writes": 2821,
+        "seconds": 0.29609089699988544,
+        "routing_accuracy": 0.9173149990953501,
+        "mean_active_banks": 1.0948073095711959,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5324960,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9084928,
+          "synapse_updates": 2888704,
+          "decay_scales": 3082336,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 402,
+          "confirmed": 287,
+          "dropped": 115,
+          "confirmation_sample_wait": 6888,
+          "ambiguous_reads": 1676,
+          "second_bank_reads": 524,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23296,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 70000
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.6365614798694232,
+          "updated": 0.7204861111111112,
+          "untouched": 0.7008101851851852
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 229,
+        "committed_writes": 3140,
+        "seconds": 0.16709338300051968,
+        "routing_accuracy": 0.9098968699113443,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 3360000,
+          "pump_energy": 57119.99999999991,
+          "passed_pump_ports": 7404,
+          "covariance_mac": 5661824,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8875008,
+          "synapse_updates": 3215360,
+          "decay_scales": 3392224,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 83,
+          "confirmed": 64,
+          "dropped": 19,
+          "confirmation_sample_wait": 1536,
+          "ambiguous_reads": 1263,
+          "second_bank_reads": 0,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 10944,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.500544069640914,
+          "updated": 0.7083333333333334,
+          "untouched": 0.7488425925925926
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 104,
+        "committed_writes": 2877,
+        "seconds": 0.09394769100117628,
+        "routing_accuracy": 0.9211145286774018,
+        "mean_active_banks": 1.0803329111633797,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5384096,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9060352,
+          "synapse_updates": 2946048,
+          "decay_scales": 3137120,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 346,
+          "confirmed": 251,
+          "dropped": 95,
+          "confirmation_sample_wait": 6024,
+          "ambiguous_reads": 1596,
+          "second_bank_reads": 444,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 22848,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.46789989118607184,
+          "updated": 0.7048611111111112,
+          "untouched": 0.8778935185185185
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 77,
+        "committed_writes": 2821,
+        "seconds": 0.32390662700072426,
+        "routing_accuracy": 0.9639949339605572,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5324960,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8548352,
+          "synapse_updates": 2888704,
+          "decay_scales": 3065568,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 402,
+          "confirmed": 287,
+          "dropped": 115,
+          "confirmation_sample_wait": 6888,
+          "ambiguous_reads": 1676,
+          "second_bank_reads": 0,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23296,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 0.8940972222222222,
+          "before_confirmation": 0.3895538628944505,
+          "updated": 0.7100694444444444,
+          "untouched": 0.4236111111111111
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 67,
+        "committed_writes": 2810,
+        "seconds": 0.06279990600114616,
+        "routing_accuracy": 0.931970327483264,
+        "mean_active_banks": 1.0962547494119776,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9081856,
+          "synapse_updates": 2877440,
+          "decay_scales": 3071328,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 413,
+          "confirmed": 292,
+          "dropped": 121,
+          "confirmation_sample_wait": 7008,
+          "ambiguous_reads": 1684,
+          "second_bank_reads": 532,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23872,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 70000
+        }
+      }
+    },
+    "128_unannounced": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.499455930359086,
+          "updated": 0.6597222222222222,
+          "untouched": 0.6383101851851852
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 99,
+        "committed_writes": 2871,
+        "seconds": 0.0949988929983192,
+        "routing_accuracy": 0.8704541342500453,
+        "mean_active_banks": 1.1387732947349376,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5377760,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9384960,
+          "synapse_updates": 2939904,
+          "decay_scales": 3141312,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 352,
+          "confirmed": 256,
+          "dropped": 96,
+          "confirmation_sample_wait": 6144,
+          "ambiguous_reads": 1055,
+          "second_bank_reads": 767,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23104,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 70000
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.4842219804134929,
+          "updated": 0.6197916666666666,
+          "untouched": 0.7563657407407407
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 101,
+        "committed_writes": 2864,
+        "seconds": 0.36272949000067456,
+        "routing_accuracy": 0.913153609553103,
+        "mean_active_banks": 1.0094083589650804,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5370368,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8645632,
+          "synapse_updates": 2932736,
+          "decay_scales": 3111264,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 359,
+          "confirmed": 251,
+          "dropped": 108,
+          "confirmation_sample_wait": 6024,
+          "ambiguous_reads": 1055,
+          "second_bank_reads": 52,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 22784,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.47551686615886835,
+          "updated": 0.6319444444444444,
+          "untouched": 0.7991898148148148
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 85,
+        "committed_writes": 2838,
+        "seconds": 0.45483187199988606,
+        "routing_accuracy": 0.9305228876424824,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 3360000,
+          "pump_energy": 57119.99999999991,
+          "passed_pump_ports": 7262,
+          "covariance_mac": 5342912,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8565760,
+          "synapse_updates": 2906112,
+          "decay_scales": 3082976,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 385,
+          "confirmed": 273,
+          "dropped": 112,
+          "confirmation_sample_wait": 6552,
+          "ambiguous_reads": 1103,
+          "second_bank_reads": 0,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 22464,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.4842219804134929,
+          "updated": 0.6475694444444444,
+          "untouched": 0.6261574074074074
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 103,
+        "committed_writes": 2866,
+        "seconds": 0.34514081199904467,
+        "routing_accuracy": 0.8570653157228153,
+        "mean_active_banks": 1.137868644834449,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5372480,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9374720,
+          "synapse_updates": 2934784,
+          "decay_scales": 3136032,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 357,
+          "confirmed": 250,
+          "dropped": 107,
+          "confirmation_sample_wait": 6000,
+          "ambiguous_reads": 1050,
+          "second_bank_reads": 762,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 22784,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 70000
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.6256800870511425,
+          "updated": 0.6215277777777778,
+          "untouched": 0.6614583333333334
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 217,
+        "committed_writes": 3116,
+        "seconds": 0.1793391670003075,
+        "routing_accuracy": 0.8847476026777638,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 3360000,
+          "pump_energy": 57119.99999999991,
+          "passed_pump_ports": 8127,
+          "covariance_mac": 5636480,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8850432,
+          "synapse_updates": 3190784,
+          "decay_scales": 3367648,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 107,
+          "confirmed": 79,
+          "dropped": 28,
+          "confirmation_sample_wait": 1896,
+          "ambiguous_reads": 516,
+          "second_bank_reads": 0,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 13824,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.5386289445048966,
+          "updated": 0.6388888888888888,
+          "untouched": 0.6394675925925926
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 139,
+        "committed_writes": 2952,
+        "seconds": 0.1000477450006656,
+        "routing_accuracy": 0.8735299439117061,
+        "mean_active_banks": 1.0960738194318798,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5463296,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9226240,
+          "synapse_updates": 3022848,
+          "decay_scales": 3216704,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 271,
+          "confirmed": 195,
+          "dropped": 76,
+          "confirmation_sample_wait": 4680,
+          "ambiguous_reads": 853,
+          "second_bank_reads": 531,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 20992,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 1.0,
+          "before_confirmation": 0.4842219804134929,
+          "updated": 0.625,
+          "untouched": 0.7737268518518519
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 103,
+        "committed_writes": 2866,
+        "seconds": 0.36544979000063904,
+        "routing_accuracy": 0.9211145286774018,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5372480,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8594432,
+          "synapse_updates": 2934784,
+          "decay_scales": 3111648,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 357,
+          "confirmed": 250,
+          "dropped": 107,
+          "confirmation_sample_wait": 6000,
+          "ambiguous_reads": 1050,
+          "second_bank_reads": 0,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 22784,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 0.8940972222222222,
+          "before_confirmation": 0.41566920565832427,
+          "updated": 0.6684027777777778,
+          "untouched": 0.31655092592592593
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 99,
+        "committed_writes": 2871,
+        "seconds": 0.06803991900187611,
+        "routing_accuracy": 0.8704541342500453,
+        "mean_active_banks": 1.1387732947349376,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9384960,
+          "synapse_updates": 2939904,
+          "decay_scales": 3141312,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 352,
+          "confirmed": 256,
+          "dropped": 96,
+          "confirmation_sample_wait": 6144,
+          "ambiguous_reads": 1055,
+          "second_bank_reads": 767,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 23104,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 70000
+        }
+      }
+    },
+    "128_shifted": {
+      "matched_conditioned": {
+        "accuracy": {
+          "initial": 0.9926215277777778,
+          "before_confirmation": 0.6485310119695321,
+          "updated": 0.7447916666666666,
+          "untouched": 0.6851851851851852
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 229,
+        "committed_writes": 3149,
+        "seconds": 0.09003245199892262,
+        "routing_accuracy": 0.9055545503889995,
+        "mean_active_banks": 1.0307580966166094,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5668256,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9058304,
+          "synapse_updates": 3224576,
+          "decay_scales": 3406880,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 74,
+          "confirmed": 43,
+          "dropped": 31,
+          "confirmation_sample_wait": 1032,
+          "ambiguous_reads": 170,
+          "second_bank_reads": 170,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 22272,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 70000
+        }
+      },
+      "echo_margin_wide": {
+        "accuracy": {
+          "initial": 0.9865451388888888,
+          "before_confirmation": 0.5810663764961915,
+          "updated": 0.7013888888888888,
+          "untouched": 0.7274305555555556
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 189,
+        "committed_writes": 3018,
+        "seconds": 0.318303019000723,
+        "routing_accuracy": 0.9193052288764249,
+        "mean_active_banks": 1.0047041794825402,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5516608,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8776704,
+          "synapse_updates": 3090432,
+          "decay_scales": 3268128,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 205,
+          "confirmed": 115,
+          "dropped": 90,
+          "confirmation_sample_wait": 2760,
+          "ambiguous_reads": 472,
+          "second_bank_reads": 26,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 54016,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "echo_pump": {
+        "accuracy": {
+          "initial": 0.9822048611111112,
+          "before_confirmation": 0.5745375408052231,
+          "updated": 0.6996527777777778,
+          "untouched": 0.7447916666666666
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 177,
+        "committed_writes": 2983,
+        "seconds": 0.393808550999438,
+        "routing_accuracy": 0.9265424280803329,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 3360000,
+          "pump_energy": 57119.99999999991,
+          "passed_pump_ports": 7951,
+          "covariance_mac": 5472480,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8714240,
+          "synapse_updates": 3054592,
+          "decay_scales": 3231456,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 240,
+          "confirmed": 128,
+          "dropped": 112,
+          "confirmation_sample_wait": 3072,
+          "ambiguous_reads": 559,
+          "second_bank_reads": 0,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 65600,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "echo_conditioned": {
+        "accuracy": {
+          "initial": 0.9813368055555556,
+          "before_confirmation": 0.5799782372143635,
+          "updated": 0.7152777777777778,
+          "untouched": 0.671875
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 189,
+        "committed_writes": 3020,
+        "seconds": 0.32984555899838597,
+        "routing_accuracy": 0.9030215306676316,
+        "mean_active_banks": 1.0850370906459201,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5519744,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9233408,
+          "synapse_updates": 3092480,
+          "decay_scales": 3284384,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 203,
+          "confirmed": 114,
+          "dropped": 89,
+          "confirmation_sample_wait": 2736,
+          "ambiguous_reads": 470,
+          "second_bank_reads": 470,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 53696,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 70000
+        }
+      },
+      "matched_pump": {
+        "accuracy": {
+          "initial": 0.9965277777777778,
+          "before_confirmation": 0.661588683351469,
+          "updated": 0.7361111111111112,
+          "untouched": 0.6851851851851852
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 252,
+        "committed_writes": 3187,
+        "seconds": 0.1765915610008051,
+        "routing_accuracy": 0.9079066401302696,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "pump_mode_steps": 3360000,
+          "pump_energy": 57119.99999999991,
+          "passed_pump_ports": 8630,
+          "covariance_mac": 5709408,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8923136,
+          "synapse_updates": 3263488,
+          "decay_scales": 3440352,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 36,
+          "confirmed": 20,
+          "dropped": 16,
+          "confirmation_sample_wait": 480,
+          "ambiguous_reads": 84,
+          "second_bank_reads": 0,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 13696,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "matched_margin": {
+        "accuracy": {
+          "initial": 0.9982638888888888,
+          "before_confirmation": 0.6561479869423286,
+          "updated": 0.7413194444444444,
+          "untouched": 0.6822916666666666
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 248,
+        "committed_writes": 3182,
+        "seconds": 0.09068708800032255,
+        "routing_accuracy": 0.9062782703093902,
+        "mean_active_banks": 1.009046499004885,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5705152,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8969216,
+          "synapse_updates": 3258368,
+          "decay_scales": 3436832,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 41,
+          "confirmed": 26,
+          "dropped": 15,
+          "confirmation_sample_wait": 624,
+          "ambiguous_reads": 98,
+          "second_bank_reads": 50,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 12992,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "echo_margin": {
+        "accuracy": {
+          "initial": 0.9874131944444444,
+          "before_confirmation": 0.5843307943416758,
+          "updated": 0.6979166666666666,
+          "untouched": 0.7332175925925926
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 189,
+        "committed_writes": 3020,
+        "seconds": 0.31436068000039086,
+        "routing_accuracy": 0.9222001085579881,
+        "mean_active_banks": 1.0,
+        "memory_bytes": 132184,
+        "execution_cost": {
+          "covariance_mac": 5519744,
+          "probe_hamiltonian_shears": 68600000,
+          "probe_modal_rotations": 10290000
+        },
+        "memory_costs": {
+          "bank_read_mac": 8752128,
+          "synapse_updates": 3092480,
+          "decay_scales": 3269344,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 203,
+          "confirmed": 114,
+          "dropped": 89,
+          "confirmation_sample_wait": 2736,
+          "ambiguous_reads": 470,
+          "second_bank_reads": 0,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 53696,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 105000
+        }
+      },
+      "matched_baseline": {
+        "accuracy": {
+          "initial": 0.8901909722222222,
+          "before_confirmation": 0.5505984766050055,
+          "updated": 0.7465277777777778,
+          "untouched": 0.2957175925925926
+        },
+        "counts": {
+          "initial": 2304,
+          "before_confirmation": 919,
+          "updated": 576,
+          "untouched": 1728
+        },
+        "events": 8750,
+        "wrong_writes": 229,
+        "committed_writes": 3149,
+        "seconds": 0.0662419579989546,
+        "routing_accuracy": 0.9055545503889995,
+        "mean_active_banks": 1.0307580966166094,
+        "memory_bytes": 66648,
+        "execution_cost": {
+          "covariance_mac": 0,
+          "probe_complex_mac": 280000
+        },
+        "memory_costs": {
+          "bank_read_mac": 9058304,
+          "synapse_updates": 3224576,
+          "decay_scales": 3406880,
+          "probe_mac": 0,
+          "profile_energy_terms": 0,
+          "resonator_steps": 35000,
+          "inhibition_stencil_steps": 0,
+          "deferred": 74,
+          "confirmed": 43,
+          "dropped": 31,
+          "confirmation_sample_wait": 1032,
+          "ambiguous_reads": 170,
+          "second_bank_reads": 170,
+          "probe_samples": 70000,
+          "confirmation_comparisons": 22272,
+          "profile_norm_terms": 0,
+          "normalized_scores": 0,
+          "rank_scan_entries": 70000
+        }
+      }
+    }
+  },
+  "all_variants_verified_across_chunks": true
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.nb[ci]
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.egg-info/
+.build/
+build/
+dist/
+.data/
+*.so
+*.o
+/practical_wave/data/
+/practical_wave/results/audit_build/

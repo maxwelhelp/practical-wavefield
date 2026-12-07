@@ -1,0 +1,44 @@
+{
+  "steps": 320,
+  "seed": 11,
+  "results": {
+    "WideField": {
+      "parameters": 816,
+      "train_seconds": 29.690124836000905,
+      "val_db": -31.42590263850269,
+      "test_nmse_db": -31.31288734043759,
+      "peak_nmse_db": -35.26791266896282,
+      "test_samples": 19636,
+      "peak_samples": 1887,
+      "inference_seconds": 0.3538510439975653,
+      "recalibrated": {
+        "val_db": -32.514878405885895,
+        "test_nmse_db": -32.44707323428995,
+        "peak_nmse_db": -37.75032136405396,
+        "test_samples": 19636,
+        "peak_samples": 1887,
+        "inference_seconds": 0.05956067599981907
+      }
+    },
+    "Width14GRU": {
+      "parameters": 788,
+      "train_seconds": 34.71709357099462,
+      "val_db": -27.18109130475709,
+      "test_nmse_db": -27.031998879029192,
+      "peak_nmse_db": -26.3659594463987,
+      "test_samples": 19636,
+      "peak_samples": 1887,
+      "inference_seconds": 1.3418365789984819
+    },
+    "TDNN": {
+      "parameters": 812,
+      "train_seconds": 2.270950083999196,
+      "val_db": -27.75512611741057,
+      "test_nmse_db": -27.586827588914748,
+      "peak_nmse_db": -26.66080436238827,
+      "test_samples": 19636,
+      "peak_samples": 1887,
+      "inference_seconds": 0.0069965470029274
+    }
+  }
+}

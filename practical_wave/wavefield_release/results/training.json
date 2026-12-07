@@ -1,0 +1,246 @@
+{
+  "steps": 120,
+  "holdout": 768,
+  "seeds": {
+    "11": {
+      "seeded_gradient_relative": 2.443673112790412e-06,
+      "finite_difference_absolute": 3.2598466148670013e-09,
+      "route_training_max_weight_difference": 4.836157545318187e-06,
+      "models": {
+        "mse_echo": {
+          "train_seconds": 4.494389930000125,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.006929598162775832
+          },
+          "phase": {
+            "accuracy": 0.9505208333333334,
+            "loss": 0.17070239534201123
+          }
+        },
+        "route_echo": {
+          "train_seconds": 5.467576681000082,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.0034940839890691775
+          },
+          "phase": {
+            "accuracy": 0.95703125,
+            "loss": 0.1583171417286929
+          }
+        },
+        "route_backprop": {
+          "train_seconds": 3.820711424000365,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.0034941000861632584
+          },
+          "phase": {
+            "accuracy": 0.95703125,
+            "loss": 0.15831712218599206
+          }
+        },
+        "matched": {
+          "nominal": {
+            "accuracy": 1.0
+          },
+          "phase": {
+            "accuracy": 0.93359375
+          }
+        }
+      }
+    },
+    "31": {
+      "seeded_gradient_relative": 2.849316825263028e-06,
+      "finite_difference_absolute": 1.234831659147062e-08,
+      "route_training_max_weight_difference": 7.557895670695647e-07,
+      "models": {
+        "mse_echo": {
+          "train_seconds": 3.832427600000301,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.005709143347860467
+          },
+          "phase": {
+            "accuracy": 0.9479166666666666,
+            "loss": 0.16052838082646328
+          }
+        },
+        "route_echo": {
+          "train_seconds": 5.309321868000097,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.004356694895311508
+          },
+          "phase": {
+            "accuracy": 0.9479166666666666,
+            "loss": 0.1972264037302026
+          }
+        },
+        "route_backprop": {
+          "train_seconds": 3.719591261000005,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.0043566944843273355
+          },
+          "phase": {
+            "accuracy": 0.9479166666666666,
+            "loss": 0.19722640745229839
+          }
+        },
+        "matched": {
+          "nominal": {
+            "accuracy": 1.0
+          },
+          "phase": {
+            "accuracy": 0.9375
+          }
+        }
+      }
+    },
+    "59": {
+      "seeded_gradient_relative": 2.4927644215335504e-06,
+      "finite_difference_absolute": 2.063910997662788e-08,
+      "route_training_max_weight_difference": 1.012545300382861e-06,
+      "models": {
+        "mse_echo": {
+          "train_seconds": 4.40921484699993,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.006102273602379843
+          },
+          "phase": {
+            "accuracy": 0.9375,
+            "loss": 0.18649885367789168
+          }
+        },
+        "route_echo": {
+          "train_seconds": 5.534381536999717,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.0046603215957371
+          },
+          "phase": {
+            "accuracy": 0.9361979166666666,
+            "loss": 0.22303124751772194
+          }
+        },
+        "route_backprop": {
+          "train_seconds": 3.8042259009998816,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.004660317387502013
+          },
+          "phase": {
+            "accuracy": 0.9361979166666666,
+            "loss": 0.22303122720873833
+          }
+        },
+        "matched": {
+          "nominal": {
+            "accuracy": 1.0
+          },
+          "phase": {
+            "accuracy": 0.9127604166666666
+          }
+        }
+      }
+    },
+    "71": {
+      "seeded_gradient_relative": 2.1548276587531146e-06,
+      "finite_difference_absolute": 1.3375101914903098e-08,
+      "route_training_max_weight_difference": 1.3538232831455943e-06,
+      "models": {
+        "mse_echo": {
+          "train_seconds": 3.867790266999691,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.0060517187906401855
+          },
+          "phase": {
+            "accuracy": 0.9401041666666666,
+            "loss": 0.1721705059110008
+          }
+        },
+        "route_echo": {
+          "train_seconds": 5.359476442999949,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.005552198283268685
+          },
+          "phase": {
+            "accuracy": 0.9427083333333334,
+            "loss": 0.17659866777752523
+          }
+        },
+        "route_backprop": {
+          "train_seconds": 3.743117342000005,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.005552190970028278
+          },
+          "phase": {
+            "accuracy": 0.9427083333333334,
+            "loss": 0.1765987474923132
+          }
+        },
+        "matched": {
+          "nominal": {
+            "accuracy": 1.0
+          },
+          "phase": {
+            "accuracy": 0.92578125
+          }
+        }
+      }
+    },
+    "101": {
+      "seeded_gradient_relative": 1.967736946788152e-06,
+      "finite_difference_absolute": 1.2727412013191497e-08,
+      "route_training_max_weight_difference": 3.0231475238728933e-06,
+      "models": {
+        "mse_echo": {
+          "train_seconds": 3.802205074000085,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.006851152493222435
+          },
+          "phase": {
+            "accuracy": 0.9440104166666666,
+            "loss": 0.18817308633070903
+          }
+        },
+        "route_echo": {
+          "train_seconds": 5.434952335000162,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.003743255233830281
+          },
+          "phase": {
+            "accuracy": 0.9505208333333334,
+            "loss": 0.17715332447542875
+          }
+        },
+        "route_backprop": {
+          "train_seconds": 3.8481491130000904,
+          "nominal": {
+            "accuracy": 1.0,
+            "loss": 0.003743253346701265
+          },
+          "phase": {
+            "accuracy": 0.9505208333333334,
+            "loss": 0.17715344017490872
+          }
+        },
+        "matched": {
+          "nominal": {
+            "accuracy": 1.0
+          },
+          "phase": {
+            "accuracy": 0.9270833333333334
+          }
+        }
+      }
+    }
+  }
+}

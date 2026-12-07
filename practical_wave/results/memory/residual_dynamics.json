@@ -1,0 +1,2765 @@
+{
+  "seeds": [
+    11,
+    31,
+    59,
+    71,
+    101,
+    149
+  ],
+  "hold": {
+    "silence": {
+      "stateless": {
+        "accuracy": 0.7916666666666666,
+        "first_five_after_switch": 1.0,
+        "false_switches": 0,
+        "mean_detection_delay": 0.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      },
+      "bistable": {
+        "accuracy": 1.0,
+        "first_five_after_switch": 1.0,
+        "false_switches": 0,
+        "mean_detection_delay": 0.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      },
+      "novelty_release": {
+        "accuracy": 1.0,
+        "first_five_after_switch": 1.0,
+        "false_switches": 0,
+        "mean_detection_delay": 0.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      }
+    },
+    "change": {
+      "stateless": {
+        "accuracy": 1.0,
+        "first_five_after_switch": 1.0,
+        "false_switches": 0,
+        "mean_detection_delay": 0.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      },
+      "bistable": {
+        "accuracy": 0.84375,
+        "first_five_after_switch": 0.0,
+        "false_switches": 0,
+        "mean_detection_delay": 5.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      },
+      "novelty_release": {
+        "accuracy": 0.96875,
+        "first_five_after_switch": 0.8,
+        "false_switches": 0,
+        "mean_detection_delay": 1.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 18,
+        "events": 576
+      }
+    },
+    "unobservable_change": {
+      "stateless": {
+        "accuracy": 0.875,
+        "first_five_after_switch": 0.2,
+        "false_switches": 0,
+        "mean_detection_delay": 4.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      },
+      "bistable": {
+        "accuracy": 0.875,
+        "first_five_after_switch": 0.2,
+        "false_switches": 0,
+        "mean_detection_delay": 4.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      },
+      "novelty_release": {
+        "accuracy": 0.875,
+        "first_five_after_switch": 0.2,
+        "false_switches": 0,
+        "mean_detection_delay": 4.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      }
+    },
+    "impulse": {
+      "stateless": {
+        "accuracy": 0.9166666666666666,
+        "first_five_after_switch": 1.0,
+        "false_switches": 48,
+        "mean_detection_delay": 0.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      },
+      "bistable": {
+        "accuracy": 1.0,
+        "first_five_after_switch": 1.0,
+        "false_switches": 0,
+        "mean_detection_delay": 0.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      },
+      "novelty_release": {
+        "accuracy": 1.0,
+        "first_five_after_switch": 1.0,
+        "false_switches": 0,
+        "mean_detection_delay": 0.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      }
+    },
+    "strong_impulse": {
+      "stateless": {
+        "accuracy": 0.9583333333333334,
+        "first_five_after_switch": 1.0,
+        "false_switches": 24,
+        "mean_detection_delay": 0.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      },
+      "bistable": {
+        "accuracy": 0.9583333333333334,
+        "first_five_after_switch": 1.0,
+        "false_switches": 24,
+        "mean_detection_delay": 0.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      },
+      "novelty_release": {
+        "accuracy": 0.9583333333333334,
+        "first_five_after_switch": 1.0,
+        "false_switches": 24,
+        "mean_detection_delay": 0.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      }
+    },
+    "diffuse_noise": {
+      "stateless": {
+        "accuracy": 0.875,
+        "first_five_after_switch": 1.0,
+        "false_switches": 48,
+        "mean_detection_delay": 0.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      },
+      "bistable": {
+        "accuracy": 1.0,
+        "first_five_after_switch": 1.0,
+        "false_switches": 0,
+        "mean_detection_delay": 0.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      },
+      "novelty_release": {
+        "accuracy": 1.0,
+        "first_five_after_switch": 1.0,
+        "false_switches": 0,
+        "mean_detection_delay": 0.0,
+        "missed_switches": 0,
+        "weak_evidence_releases": 0,
+        "events": 576
+      }
+    }
+  },
+  "contextual_identifiability": {
+    "context_given": {
+      "accuracy": {
+        "initial": 1.0,
+        "rewritten": 1.0,
+        "untouched": 1.0
+      },
+      "nmse": {
+        "initial": 7.730557312663016e-08,
+        "rewritten": 7.302323498348598e-08,
+        "untouched": 7.877763391197486e-08
+      },
+      "counts": [
+        192,
+        48,
+        144
+      ]
+    },
+    "context_absent": {
+      "accuracy": {
+        "initial": 0.5,
+        "rewritten": 0.875,
+        "untouched": 0.375
+      },
+      "nmse": {
+        "initial": 0.7095840033128563,
+        "rewritten": 0.22153975791480082,
+        "untouched": 0.9075386863651198
+      },
+      "counts": [
+        192,
+        48,
+        144
+      ]
+    }
+  },
+  "expansion": {
+    "threshold": 0.29279661237551846,
+    "local_thresholds": {
+      "threshold_local4": 0.29338814985678424,
+      "threshold_local8": 0.2920003902384578
+    },
+    "modes": 128,
+    "native_width": 32,
+    "rows": {
+      "64_independent": {
+        "one_bank_native": {
+          "accuracy": {
+            "initial": 0.7005208333333334,
+            "rewritten": 1.0,
+            "untouched": 0.5347222222222222
+          },
+          "nmse": {
+            "initial": 0.8174010215224025,
+            "rewritten": 0.35103890355018513,
+            "untouched": 1.0237134433732784
+          },
+          "counts": [
+            384,
+            96,
+            288
+          ],
+          "mean_active_modes": 32.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.03124142398491614,
+          "dimensions": 32,
+          "banks": 1,
+          "learned_bank_complex": 1024,
+          "fixed_projection_complex": 0,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 0,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 1277952,
+            "synapse_updates": 491520,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 1248,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.4988023962382271,
+              "rewritten": 0.5224099866571592,
+              "untouched": 0.49399219547014667
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.49880337428242744,
+              "rewritten": 0.5223979007516862,
+              "untouched": 0.493997485901003
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          }
+        },
+        "four_banks_native_oracle": {
+          "accuracy": {
+            "initial": 1.0,
+            "rewritten": 1.0,
+            "untouched": 0.9965277777777778
+          },
+          "nmse": {
+            "initial": 0.2566948694984432,
+            "rewritten": 0.13045001115793534,
+            "untouched": 0.3266429343368864
+          },
+          "counts": [
+            384,
+            96,
+            288
+          ],
+          "mean_active_modes": 32.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.03124142398491614,
+          "dimensions": 32,
+          "banks": 4,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 0,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 0,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 1277952,
+            "synapse_updates": 491520,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 1248,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 3.734224878266537e-30,
+              "rewritten": 3.914498043463523e-30,
+              "untouched": 3.7572388124392645e-30
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 7.111720301305332e-06,
+              "rewritten": 7.1758455474399075e-06,
+              "untouched": 6.882388328742971e-06
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          }
+        },
+        "linear_wide": {
+          "accuracy": {
+            "initial": 0.7005208333333334,
+            "rewritten": 1.0,
+            "untouched": 0.5347222222222222
+          },
+          "nmse": {
+            "initial": 0.8174010215224025,
+            "rewritten": 0.35103890355018513,
+            "untouched": 1.0237134433732786
+          },
+          "counts": [
+            384,
+            96,
+            288
+          ],
+          "mean_active_modes": 128.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.03124142398491615,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 4096,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 5111808,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 5111808,
+            "synapse_updates": 1966080,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 1248,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.49880239623822714,
+              "rewritten": 0.5224099866571591,
+              "untouched": 0.49399219547014667
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.49880337428242744,
+              "rewritten": 0.5223979007516838,
+              "untouched": 0.49399748590100373
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          }
+        },
+        "threshold_wide": {
+          "accuracy": {
+            "initial": 1.0,
+            "rewritten": 1.0,
+            "untouched": 1.0
+          },
+          "nmse": {
+            "initial": 0.3039492773147061,
+            "rewritten": 0.15658038535228327,
+            "untouched": 0.3829909939193093
+          },
+          "counts": [
+            384,
+            96,
+            288
+          ],
+          "mean_active_modes": 7.763621794871795,
+          "mean_total_key_rank": 64.0,
+          "mean_squared_coherence": 0.009239162010491823,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 4096,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 5111808,
+          "predicate_checks": 159744,
+          "operation_counts": {
+            "bank_read_mac": 310048,
+            "synapse_updates": 119008,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 1248,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 5.667368527478666e-30,
+              "rewritten": 5.5444804321769e-30,
+              "untouched": 5.935801993167464e-30
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 9.495862492566114e-06,
+              "rewritten": 9.536257111310176e-06,
+              "untouched": 9.55479388534719e-06
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          }
+        },
+        "threshold_local4": {
+          "accuracy": {
+            "initial": 1.0,
+            "rewritten": 1.0,
+            "untouched": 1.0
+          },
+          "nmse": {
+            "initial": 0.29932646096567694,
+            "rewritten": 0.1523486769422416,
+            "untouched": 0.37946120217486534
+          },
+          "counts": [
+            384,
+            96,
+            288
+          ],
+          "mean_active_modes": 7.842147435897436,
+          "mean_total_key_rank": 64.0,
+          "mean_squared_coherence": 0.00926103612810208,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 512,
+          "fixed_projection_indices": 512,
+          "projection_complex_mac": 638976,
+          "predicate_checks": 159744,
+          "operation_counts": {
+            "bank_read_mac": 313184,
+            "synapse_updates": 120416,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 1248,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 6.781111075114271e-30,
+              "rewritten": 6.641421659137565e-30,
+              "untouched": 6.879895797213305e-30
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 1.0616435348518845e-05,
+              "rewritten": 1.0787942213273667e-05,
+              "untouched": 1.0351143950808186e-05
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          }
+        },
+        "threshold_local8": {
+          "accuracy": {
+            "initial": 0.9973958333333334,
+            "rewritten": 1.0,
+            "untouched": 0.9930555555555556
+          },
+          "nmse": {
+            "initial": 0.2992004256649336,
+            "rewritten": 0.1431709513436993,
+            "untouched": 0.3801634432680216
+          },
+          "counts": [
+            384,
+            96,
+            288
+          ],
+          "mean_active_modes": 8.041666666666666,
+          "mean_total_key_rank": 64.0,
+          "mean_squared_coherence": 0.009101828115631176,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 1024,
+          "fixed_projection_indices": 1024,
+          "projection_complex_mac": 1277952,
+          "predicate_checks": 159744,
+          "operation_counts": {
+            "bank_read_mac": 321152,
+            "synapse_updates": 124160,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 1248,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 5.198881066441277e-30,
+              "rewritten": 5.219019175048645e-30,
+              "untouched": 5.298573003029687e-30
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 9.748497239428133e-06,
+              "rewritten": 9.643585834658654e-06,
+              "untouched": 9.801205420110477e-06
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          }
+        }
+      },
+      "64_correlated": {
+        "one_bank_native": {
+          "accuracy": {
+            "initial": 0.026041666666666668,
+            "rewritten": 0.10416666666666667,
+            "untouched": 0.003472222222222222
+          },
+          "nmse": {
+            "initial": 1.1132530105685787,
+            "rewritten": 1.0851220238251416,
+            "untouched": 1.2720400569545522
+          },
+          "counts": [
+            384,
+            96,
+            288
+          ],
+          "mean_active_modes": 32.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.43665828979229243,
+          "dimensions": 32,
+          "banks": 1,
+          "learned_bank_complex": 1024,
+          "fixed_projection_complex": 0,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 0,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 1277952,
+            "synapse_updates": 491520,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 1248,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.49688677359819616,
+              "rewritten": 0.4991796488631775,
+              "untouched": 0.4943354493020625
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.49689382971336543,
+              "rewritten": 0.49930267327848354,
+              "untouched": 0.4943044504195116
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          }
+        },
+        "four_banks_native_oracle": {
+          "accuracy": {
+            "initial": 0.1015625,
+            "rewritten": 0.34375,
+            "untouched": 0.013888888888888888
+          },
+          "nmse": {
+            "initial": 0.8714529462904896,
+            "rewritten": 0.6473157440677128,
+            "untouched": 0.9940393650346745
+          },
+          "counts": [
+            384,
+            96,
+            288
+          ],
+          "mean_active_modes": 32.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.43665828979229243,
+          "dimensions": 32,
+          "banks": 4,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 0,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 0,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 1277952,
+            "synapse_updates": 491520,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 1248,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 2.0499145664443042e-29,
+              "rewritten": 2.420135139719323e-29,
+              "untouched": 1.8564410758277183e-29
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 5.5051011127887754e-05,
+              "rewritten": 5.611327264354605e-05,
+              "untouched": 5.4250623690910296e-05
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          }
+        },
+        "linear_wide": {
+          "accuracy": {
+            "initial": 0.026041666666666668,
+            "rewritten": 0.10416666666666667,
+            "untouched": 0.003472222222222222
+          },
+          "nmse": {
+            "initial": 1.1132530105685787,
+            "rewritten": 1.0851220238251418,
+            "untouched": 1.2720400569545527
+          },
+          "counts": [
+            384,
+            96,
+            288
+          ],
+          "mean_active_modes": 128.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.43665828979229254,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 4096,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 5111808,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 5111808,
+            "synapse_updates": 1966080,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 1248,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.4968867735981963,
+              "rewritten": 0.4991796488631776,
+              "untouched": 0.4943354493020625
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.4968938297133656,
+              "rewritten": 0.4993026732784703,
+              "untouched": 0.49430445041951593
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          }
+        },
+        "threshold_wide": {
+          "accuracy": {
+            "initial": 0.5859375,
+            "rewritten": 0.875,
+            "untouched": 0.4895833333333333
+          },
+          "nmse": {
+            "initial": 0.7916433752745808,
+            "rewritten": 0.5314724553323024,
+            "untouched": 0.9095755509101774
+          },
+          "counts": [
+            384,
+            96,
+            288
+          ],
+          "mean_active_modes": 7.811698717948718,
+          "mean_total_key_rank": 64.0,
+          "mean_squared_coherence": 0.10164675782086363,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 4096,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 5111808,
+          "predicate_checks": 159744,
+          "operation_counts": {
+            "bank_read_mac": 311968,
+            "synapse_updates": 119648,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 1248,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 6.065623803694309e-29,
+              "rewritten": 8.96332482339845e-29,
+              "untouched": 7.215405238326946e-29
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.008684193025424971,
+              "rewritten": 0.008958181481387288,
+              "untouched": 0.009486389093244025
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          }
+        },
+        "threshold_local4": {
+          "accuracy": {
+            "initial": 0.5807291666666666,
+            "rewritten": 0.8333333333333334,
+            "untouched": 0.4722222222222222
+          },
+          "nmse": {
+            "initial": 0.7733400671802727,
+            "rewritten": 0.5432182139446422,
+            "untouched": 0.9075628000638984
+          },
+          "counts": [
+            384,
+            96,
+            288
+          ],
+          "mean_active_modes": 7.504006410256411,
+          "mean_total_key_rank": 64.0,
+          "mean_squared_coherence": 0.09733129565457843,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 512,
+          "fixed_projection_indices": 512,
+          "projection_complex_mac": 638976,
+          "predicate_checks": 159744,
+          "operation_counts": {
+            "bank_read_mac": 299680,
+            "synapse_updates": 114976,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 1248,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 1.2665275964397473e-28,
+              "rewritten": 1.2467296129803804e-28,
+              "untouched": 1.4459725369702567e-28
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.014965357911628957,
+              "rewritten": 0.014586465709472342,
+              "untouched": 0.015394473736994449
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          }
+        },
+        "threshold_local8": {
+          "accuracy": {
+            "initial": 0.4635416666666667,
+            "rewritten": 0.6666666666666666,
+            "untouched": 0.3194444444444444
+          },
+          "nmse": {
+            "initial": 0.8481089438359394,
+            "rewritten": 0.6783065307966304,
+            "untouched": 1.0096192323020423
+          },
+          "counts": [
+            384,
+            96,
+            288
+          ],
+          "mean_active_modes": 8.856570512820513,
+          "mean_total_key_rank": 64.0,
+          "mean_squared_coherence": 0.15240825775689867,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 1024,
+          "fixed_projection_indices": 1024,
+          "projection_complex_mac": 1277952,
+          "predicate_checks": 159744,
+          "operation_counts": {
+            "bank_read_mac": 353696,
+            "synapse_updates": 136224,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 1248,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 4.333141433032792e-29,
+              "rewritten": 4.3262755060591665e-29,
+              "untouched": 4.147964530382754e-29
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.015138450198053932,
+              "rewritten": 0.013870250583260052,
+              "untouched": 0.014772674101156688
+            },
+            "counts": [
+              384,
+              96,
+              288
+            ]
+          }
+        }
+      },
+      "128_independent": {
+        "one_bank_native": {
+          "accuracy": {
+            "initial": 0.3307291666666667,
+            "rewritten": 0.921875,
+            "untouched": 0.109375
+          },
+          "nmse": {
+            "initial": 1.1718659069301693,
+            "rewritten": 0.5624177229188405,
+            "untouched": 1.4134149064637243
+          },
+          "counts": [
+            768,
+            192,
+            576
+          ],
+          "mean_active_modes": 32.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.0314033614142201,
+          "dimensions": 32,
+          "banks": 1,
+          "learned_bank_complex": 1024,
+          "fixed_projection_complex": 0,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 0,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 2555904,
+            "synapse_updates": 983040,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 2496,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.921875,
+              "rewritten": 0.9322916666666666,
+              "untouched": 0.8993055555555556
+            },
+            "nmse": {
+              "initial": 0.7501595388610672,
+              "rewritten": 0.7567083010070624,
+              "untouched": 0.7508272970736708
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.921875,
+              "rewritten": 0.9322916666666666,
+              "untouched": 0.8993055555555556
+            },
+            "nmse": {
+              "initial": 0.7501595764091603,
+              "rewritten": 0.7567046604798421,
+              "untouched": 0.7508285607755464
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          }
+        },
+        "four_banks_native_oracle": {
+          "accuracy": {
+            "initial": 0.9713541666666666,
+            "rewritten": 1.0,
+            "untouched": 0.9600694444444444
+          },
+          "nmse": {
+            "initial": 0.4723517995011173,
+            "rewritten": 0.1953329661037462,
+            "untouched": 0.60517019813648
+          },
+          "counts": [
+            768,
+            192,
+            576
+          ],
+          "mean_active_modes": 32.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.0314033614142201,
+          "dimensions": 32,
+          "banks": 4,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 0,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 0,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 2555904,
+            "synapse_updates": 983040,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 2496,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 7.308868512174637e-29,
+              "rewritten": 6.455518246047629e-29,
+              "untouched": 6.878622286694749e-29
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.011906646968876737,
+              "rewritten": 0.013182665182193479,
+              "untouched": 0.011887502379179687
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          }
+        },
+        "linear_wide": {
+          "accuracy": {
+            "initial": 0.3307291666666667,
+            "rewritten": 0.921875,
+            "untouched": 0.109375
+          },
+          "nmse": {
+            "initial": 1.1718659069301693,
+            "rewritten": 0.5624177229188405,
+            "untouched": 1.4134149064637243
+          },
+          "counts": [
+            768,
+            192,
+            576
+          ],
+          "mean_active_modes": 128.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.031403361414220114,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 4096,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 10223616,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 10223616,
+            "synapse_updates": 3932160,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 2496,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.921875,
+              "rewritten": 0.9322916666666666,
+              "untouched": 0.8993055555555556
+            },
+            "nmse": {
+              "initial": 0.7501595388610672,
+              "rewritten": 0.7567083010070622,
+              "untouched": 0.7508272970736707
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.921875,
+              "rewritten": 0.9322916666666666,
+              "untouched": 0.8993055555555556
+            },
+            "nmse": {
+              "initial": 0.7501595764091603,
+              "rewritten": 0.7567046604798554,
+              "untouched": 0.7508285607755417
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          }
+        },
+        "threshold_wide": {
+          "accuracy": {
+            "initial": 0.9609375,
+            "rewritten": 1.0,
+            "untouched": 0.9079861111111112
+          },
+          "nmse": {
+            "initial": 0.5225166417464157,
+            "rewritten": 0.2156653823645022,
+            "untouched": 0.6639438839104146
+          },
+          "counts": [
+            768,
+            192,
+            576
+          ],
+          "mean_active_modes": 7.900240384615385,
+          "mean_total_key_rank": 128.0,
+          "mean_squared_coherence": 0.009000609416395727,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 4096,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 10223616,
+          "predicate_checks": 319488,
+          "operation_counts": {
+            "bank_read_mac": 631008,
+            "synapse_updates": 242976,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 2496,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 2.1506572018766285e-27,
+              "rewritten": 2.0590725343494628e-27,
+              "untouched": 2.264325260318643e-27
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.017460218265945755,
+              "rewritten": 0.017847192633681314,
+              "untouched": 0.017223419472952934
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          }
+        },
+        "threshold_local4": {
+          "accuracy": {
+            "initial": 0.953125,
+            "rewritten": 1.0,
+            "untouched": 0.9201388888888888
+          },
+          "nmse": {
+            "initial": 0.5300330611056864,
+            "rewritten": 0.20996203399774005,
+            "untouched": 0.6698408431415985
+          },
+          "counts": [
+            768,
+            192,
+            576
+          ],
+          "mean_active_modes": 7.7287660256410255,
+          "mean_total_key_rank": 128.0,
+          "mean_squared_coherence": 0.009170963510709132,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 512,
+          "fixed_projection_indices": 512,
+          "projection_complex_mac": 1277952,
+          "predicate_checks": 319488,
+          "operation_counts": {
+            "bank_read_mac": 617312,
+            "synapse_updates": 237088,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 2496,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 5.231546350817178e-28,
+              "rewritten": 6.364561131764915e-28,
+              "untouched": 5.499382071107508e-28
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.0170813814174433,
+              "rewritten": 0.01651378754588011,
+              "untouched": 0.01745700746082517
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          }
+        },
+        "threshold_local8": {
+          "accuracy": {
+            "initial": 0.9622395833333334,
+            "rewritten": 0.9947916666666666,
+            "untouched": 0.9305555555555556
+          },
+          "nmse": {
+            "initial": 0.5326079462191106,
+            "rewritten": 0.23441862549237724,
+            "untouched": 0.6709385444704782
+          },
+          "counts": [
+            768,
+            192,
+            576
+          ],
+          "mean_active_modes": 7.9639423076923075,
+          "mean_total_key_rank": 128.0,
+          "mean_squared_coherence": 0.009162144264984398,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 1024,
+          "fixed_projection_indices": 1024,
+          "projection_complex_mac": 2555904,
+          "predicate_checks": 319488,
+          "operation_counts": {
+            "bank_read_mac": 636096,
+            "synapse_updates": 245248,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 2496,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 8.266917620008297e-28,
+              "rewritten": 9.024655126860596e-28,
+              "untouched": 8.345357491420292e-28
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.018918078058285426,
+              "rewritten": 0.019953935761443577,
+              "untouched": 0.01902353006780289
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          }
+        }
+      },
+      "128_correlated": {
+        "one_bank_native": {
+          "accuracy": {
+            "initial": 0.018229166666666668,
+            "rewritten": 0.0625,
+            "untouched": 0.001736111111111111
+          },
+          "nmse": {
+            "initial": 1.2656309647362163,
+            "rewritten": 1.1343519198254426,
+            "untouched": 1.4063336281501364
+          },
+          "counts": [
+            768,
+            192,
+            576
+          ],
+          "mean_active_modes": 32.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.43055973157670074,
+          "dimensions": 32,
+          "banks": 1,
+          "learned_bank_complex": 1024,
+          "fixed_projection_complex": 0,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 0,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 2555904,
+            "synapse_updates": 983040,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 2496,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.8932291666666666,
+              "rewritten": 0.890625,
+              "untouched": 0.8628472222222222
+            },
+            "nmse": {
+              "initial": 0.7480021094480622,
+              "rewritten": 0.7563302280013159,
+              "untouched": 0.7531760255730995
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.8932291666666666,
+              "rewritten": 0.890625,
+              "untouched": 0.859375
+            },
+            "nmse": {
+              "initial": 0.7480023995505253,
+              "rewritten": 0.7563348224791514,
+              "untouched": 0.7531748817689486
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          }
+        },
+        "four_banks_native_oracle": {
+          "accuracy": {
+            "initial": 0.06510416666666667,
+            "rewritten": 0.19791666666666666,
+            "untouched": 0.005208333333333333
+          },
+          "nmse": {
+            "initial": 0.9854497280733883,
+            "rewritten": 0.8371840456351003,
+            "untouched": 1.0857857915921012
+          },
+          "counts": [
+            768,
+            192,
+            576
+          ],
+          "mean_active_modes": 32.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.43055973157670074,
+          "dimensions": 32,
+          "banks": 4,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 0,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 0,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 2555904,
+            "synapse_updates": 983040,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 2496,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 9.136333192000692e-29,
+              "rewritten": 1.0031519334612321e-28,
+              "untouched": 8.922005157427517e-29
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.024856124777686173,
+              "rewritten": 0.023485143450718175,
+              "untouched": 0.026432368403854174
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          }
+        },
+        "linear_wide": {
+          "accuracy": {
+            "initial": 0.018229166666666668,
+            "rewritten": 0.0625,
+            "untouched": 0.001736111111111111
+          },
+          "nmse": {
+            "initial": 1.2656309647362163,
+            "rewritten": 1.1343519198254428,
+            "untouched": 1.4063336281501364
+          },
+          "counts": [
+            768,
+            192,
+            576
+          ],
+          "mean_active_modes": 128.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.43055973157670085,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 4096,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 10223616,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 10223616,
+            "synapse_updates": 3932160,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 2496,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.8932291666666666,
+              "rewritten": 0.890625,
+              "untouched": 0.8628472222222222
+            },
+            "nmse": {
+              "initial": 0.7480021094480622,
+              "rewritten": 0.7563302280013159,
+              "untouched": 0.7531760255730994
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.8932291666666666,
+              "rewritten": 0.890625,
+              "untouched": 0.859375
+            },
+            "nmse": {
+              "initial": 0.7480023995505256,
+              "rewritten": 0.7563348224791525,
+              "untouched": 0.7531748817689482
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          }
+        },
+        "threshold_wide": {
+          "accuracy": {
+            "initial": 0.3502604166666667,
+            "rewritten": 0.703125,
+            "untouched": 0.2222222222222222
+          },
+          "nmse": {
+            "initial": 1.0240405184038475,
+            "rewritten": 0.7337939478509652,
+            "untouched": 1.1611045785111562
+          },
+          "counts": [
+            768,
+            192,
+            576
+          ],
+          "mean_active_modes": 7.809294871794871,
+          "mean_total_key_rank": 86.5,
+          "mean_squared_coherence": 0.11459483170566191,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 4096,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 10223616,
+          "predicate_checks": 319488,
+          "operation_counts": {
+            "bank_read_mac": 623744,
+            "synapse_updates": 240576,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 2496,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.9921875,
+              "rewritten": 0.9947916666666666,
+              "untouched": 0.9965277777777778
+            },
+            "nmse": {
+              "initial": 0.32553491715527505,
+              "rewritten": 0.3267919120522788,
+              "untouched": 0.32890758533928516
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.9921875,
+              "rewritten": 0.9947916666666666,
+              "untouched": 0.9965277777777778
+            },
+            "nmse": {
+              "initial": 0.3259898049107177,
+              "rewritten": 0.3271190163122307,
+              "untouched": 0.3293816835969119
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          }
+        },
+        "threshold_local4": {
+          "accuracy": {
+            "initial": 0.3671875,
+            "rewritten": 0.75,
+            "untouched": 0.21875
+          },
+          "nmse": {
+            "initial": 1.019589862488943,
+            "rewritten": 0.691849819108223,
+            "untouched": 1.1709736753915192
+          },
+          "counts": [
+            768,
+            192,
+            576
+          ],
+          "mean_active_modes": 8.216346153846153,
+          "mean_total_key_rank": 85.5,
+          "mean_squared_coherence": 0.099793715826971,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 512,
+          "fixed_projection_indices": 512,
+          "projection_complex_mac": 1277952,
+          "predicate_checks": 319488,
+          "operation_counts": {
+            "bank_read_mac": 656256,
+            "synapse_updates": 252352,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 2496,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.9973958333333334,
+              "rewritten": 0.9947916666666666,
+              "untouched": 0.9982638888888888
+            },
+            "nmse": {
+              "initial": 0.3322491550855305,
+              "rewritten": 0.3419706916863276,
+              "untouched": 0.332150809033076
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.9986979166666666,
+              "rewritten": 0.9947916666666666,
+              "untouched": 0.9982638888888888
+            },
+            "nmse": {
+              "initial": 0.33271050244273254,
+              "rewritten": 0.3424941533333446,
+              "untouched": 0.3326560129521909
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          }
+        },
+        "threshold_local8": {
+          "accuracy": {
+            "initial": 0.3502604166666667,
+            "rewritten": 0.734375,
+            "untouched": 0.21875
+          },
+          "nmse": {
+            "initial": 1.0151615042433828,
+            "rewritten": 0.6841598080385181,
+            "untouched": 1.1752600412234004
+          },
+          "counts": [
+            768,
+            192,
+            576
+          ],
+          "mean_active_modes": 8.376602564102564,
+          "mean_total_key_rank": 88.66666666666667,
+          "mean_squared_coherence": 0.10634837026113732,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 1024,
+          "fixed_projection_indices": 1024,
+          "projection_complex_mac": 2555904,
+          "predicate_checks": 319488,
+          "operation_counts": {
+            "bank_read_mac": 669056,
+            "synapse_updates": 257280,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 2496,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.9986979166666666,
+              "rewritten": 0.9895833333333334,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.30795077242812113,
+              "rewritten": 0.29922827902270976,
+              "untouched": 0.3122825840603124
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.9986979166666666,
+              "rewritten": 0.9895833333333334,
+              "untouched": 0.9982638888888888
+            },
+            "nmse": {
+              "initial": 0.3085472141237204,
+              "rewritten": 0.299775601725406,
+              "untouched": 0.3128838134847268
+            },
+            "counts": [
+              768,
+              192,
+              576
+            ]
+          }
+        }
+      },
+      "256_independent": {
+        "one_bank_native": {
+          "accuracy": {
+            "initial": 0.16015625,
+            "rewritten": 0.59375,
+            "untouched": 0.008680555555555556
+          },
+          "nmse": {
+            "initial": 1.4071677631016268,
+            "rewritten": 0.8673495083122044,
+            "untouched": 1.603430346581577
+          },
+          "counts": [
+            1536,
+            384,
+            1152
+          ],
+          "mean_active_modes": 32.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.03125635202985239,
+          "dimensions": 32,
+          "banks": 1,
+          "learned_bank_complex": 1024,
+          "fixed_projection_complex": 0,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 0,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 5111808,
+            "synapse_updates": 1966080,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 4992,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.41796875,
+              "rewritten": 0.4270833333333333,
+              "untouched": 0.4357638888888889
+            },
+            "nmse": {
+              "initial": 0.8726977743840371,
+              "rewritten": 0.8757997342975767,
+              "untouched": 0.8723288297654751
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.41796875,
+              "rewritten": 0.4270833333333333,
+              "untouched": 0.4357638888888889
+            },
+            "nmse": {
+              "initial": 0.8726977773175952,
+              "rewritten": 0.875799203735013,
+              "untouched": 0.872329010512043
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          }
+        },
+        "four_banks_native_oracle": {
+          "accuracy": {
+            "initial": 0.6627604166666666,
+            "rewritten": 1.0,
+            "untouched": 0.4930555555555556
+          },
+          "nmse": {
+            "initial": 0.8129659667905137,
+            "rewritten": 0.33902462338533534,
+            "untouched": 1.0161844204832702
+          },
+          "counts": [
+            1536,
+            384,
+            1152
+          ],
+          "mean_active_modes": 32.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.03125635202985239,
+          "dimensions": 32,
+          "banks": 4,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 0,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 0,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 5111808,
+            "synapse_updates": 1966080,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 4992,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.9993489583333334,
+              "rewritten": 1.0,
+              "untouched": 0.9991319444444444
+            },
+            "nmse": {
+              "initial": 0.4950557075411927,
+              "rewritten": 0.5029915816497142,
+              "untouched": 0.4934089164995305
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.9993489583333334,
+              "rewritten": 1.0,
+              "untouched": 0.9991319444444444
+            },
+            "nmse": {
+              "initial": 0.495056648748806,
+              "rewritten": 0.5029911292258507,
+              "untouched": 0.4934103357677787
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          }
+        },
+        "linear_wide": {
+          "accuracy": {
+            "initial": 0.16015625,
+            "rewritten": 0.59375,
+            "untouched": 0.008680555555555556
+          },
+          "nmse": {
+            "initial": 1.4071677631016268,
+            "rewritten": 0.8673495083122044,
+            "untouched": 1.603430346581577
+          },
+          "counts": [
+            1536,
+            384,
+            1152
+          ],
+          "mean_active_modes": 128.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.031256352029852406,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 4096,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 20447232,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 20447232,
+            "synapse_updates": 7864320,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 4992,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.41796875,
+              "rewritten": 0.4270833333333333,
+              "untouched": 0.4357638888888889
+            },
+            "nmse": {
+              "initial": 0.8726977743840368,
+              "rewritten": 0.8757997342975767,
+              "untouched": 0.872328829765475
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.41796875,
+              "rewritten": 0.4270833333333333,
+              "untouched": 0.4357638888888889
+            },
+            "nmse": {
+              "initial": 0.8726977773175951,
+              "rewritten": 0.8757992037350122,
+              "untouched": 0.8723290105120434
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          }
+        },
+        "threshold_wide": {
+          "accuracy": {
+            "initial": 0.6158854166666666,
+            "rewritten": 0.9921875,
+            "untouched": 0.4548611111111111
+          },
+          "nmse": {
+            "initial": 0.8542508282050743,
+            "rewritten": 0.3618068764256501,
+            "untouched": 1.063436302648225
+          },
+          "counts": [
+            1536,
+            384,
+            1152
+          ],
+          "mean_active_modes": 7.7608173076923075,
+          "mean_total_key_rank": 128.0,
+          "mean_squared_coherence": 0.00898554648347401,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 4096,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 20447232,
+          "predicate_checks": 638976,
+          "operation_counts": {
+            "bank_read_mac": 1239744,
+            "synapse_updates": 475328,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 4992,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.504547555813284,
+              "rewritten": 0.4988565957961422,
+              "untouched": 0.504218520744717
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.5045488226059258,
+              "rewritten": 0.49886096252676077,
+              "untouched": 0.5042187625790723
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          }
+        },
+        "threshold_local4": {
+          "accuracy": {
+            "initial": 0.6022135416666666,
+            "rewritten": 0.9973958333333334,
+            "untouched": 0.4244791666666667
+          },
+          "nmse": {
+            "initial": 0.8582315261930343,
+            "rewritten": 0.36330578160229265,
+            "untouched": 1.0640454496006924
+          },
+          "counts": [
+            1536,
+            384,
+            1152
+          ],
+          "mean_active_modes": 7.8727964743589745,
+          "mean_total_key_rank": 128.0,
+          "mean_squared_coherence": 0.00930306604406482,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 512,
+          "fixed_projection_indices": 512,
+          "projection_complex_mac": 2555904,
+          "predicate_checks": 638976,
+          "operation_counts": {
+            "bank_read_mac": 1257632,
+            "synapse_updates": 484256,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 4992,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 0.9973958333333334,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.5010991663798953,
+              "rewritten": 0.49976483535532973,
+              "untouched": 0.5040332070104975
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 1.0,
+              "rewritten": 0.9973958333333334,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.5011005173652613,
+              "rewritten": 0.49974762084778934,
+              "untouched": 0.5040407004037135
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          }
+        },
+        "threshold_local8": {
+          "accuracy": {
+            "initial": 0.6178385416666666,
+            "rewritten": 1.0,
+            "untouched": 0.4453125
+          },
+          "nmse": {
+            "initial": 0.8486398543981631,
+            "rewritten": 0.3607245666063917,
+            "untouched": 1.0541476918758295
+          },
+          "counts": [
+            1536,
+            384,
+            1152
+          ],
+          "mean_active_modes": 7.992788461538462,
+          "mean_total_key_rank": 128.0,
+          "mean_squared_coherence": 0.009071422691062791,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 1024,
+          "fixed_projection_indices": 1024,
+          "projection_complex_mac": 5111808,
+          "predicate_checks": 638976,
+          "operation_counts": {
+            "bank_read_mac": 1276800,
+            "synapse_updates": 490176,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 4992,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.9986979166666666,
+              "rewritten": 1.0,
+              "untouched": 0.9991319444444444
+            },
+            "nmse": {
+              "initial": 0.49819697223204323,
+              "rewritten": 0.5072348137199305,
+              "untouched": 0.4992278780338594
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.9986979166666666,
+              "rewritten": 1.0,
+              "untouched": 0.9991319444444444
+            },
+            "nmse": {
+              "initial": 0.4981981812260387,
+              "rewritten": 0.5072331874552289,
+              "untouched": 0.499230031115458
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          }
+        }
+      },
+      "256_correlated": {
+        "one_bank_native": {
+          "accuracy": {
+            "initial": 0.005208333333333333,
+            "rewritten": 0.028645833333333332,
+            "untouched": 0.0008680555555555555
+          },
+          "nmse": {
+            "initial": 1.4649218555399317,
+            "rewritten": 1.194965362660448,
+            "untouched": 1.5104716354847814
+          },
+          "counts": [
+            1536,
+            384,
+            1152
+          ],
+          "mean_active_modes": 32.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.43531463230609724,
+          "dimensions": 32,
+          "banks": 1,
+          "learned_bank_complex": 1024,
+          "fixed_projection_complex": 0,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 0,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 5111808,
+            "synapse_updates": 1966080,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 4992,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.4055989583333333,
+              "rewritten": 0.4140625,
+              "untouched": 0.4019097222222222
+            },
+            "nmse": {
+              "initial": 0.8742842675183344,
+              "rewritten": 0.8744390879617591,
+              "untouched": 0.8739212398689888
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.4055989583333333,
+              "rewritten": 0.4140625,
+              "untouched": 0.4019097222222222
+            },
+            "nmse": {
+              "initial": 0.8742842899210618,
+              "rewritten": 0.874439389782164,
+              "untouched": 0.8739211691653045
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          }
+        },
+        "four_banks_native_oracle": {
+          "accuracy": {
+            "initial": 0.029947916666666668,
+            "rewritten": 0.11979166666666667,
+            "untouched": 0.004340277777777778
+          },
+          "nmse": {
+            "initial": 1.1331740585887042,
+            "rewritten": 0.9853328043806275,
+            "untouched": 1.2267117379044024
+          },
+          "counts": [
+            1536,
+            384,
+            1152
+          ],
+          "mean_active_modes": 32.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.43531463230609724,
+          "dimensions": 32,
+          "banks": 4,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 0,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 0,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 5111808,
+            "synapse_updates": 1966080,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 4992,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.9993489583333334,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.5008024183887916,
+              "rewritten": 0.49664850011696143,
+              "untouched": 0.5005850876547945
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.9993489583333334,
+              "rewritten": 1.0,
+              "untouched": 1.0
+            },
+            "nmse": {
+              "initial": 0.5008096002402894,
+              "rewritten": 0.4966506284194297,
+              "untouched": 0.5005936858587221
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          }
+        },
+        "linear_wide": {
+          "accuracy": {
+            "initial": 0.005208333333333333,
+            "rewritten": 0.028645833333333332,
+            "untouched": 0.0008680555555555555
+          },
+          "nmse": {
+            "initial": 1.4649218555399315,
+            "rewritten": 1.194965362660448,
+            "untouched": 1.5104716354847814
+          },
+          "counts": [
+            1536,
+            384,
+            1152
+          ],
+          "mean_active_modes": 128.0,
+          "mean_total_key_rank": 32.0,
+          "mean_squared_coherence": 0.4353146323060974,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 4096,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 20447232,
+          "predicate_checks": 0,
+          "operation_counts": {
+            "bank_read_mac": 20447232,
+            "synapse_updates": 7864320,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 4992,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.4055989583333333,
+              "rewritten": 0.4140625,
+              "untouched": 0.4019097222222222
+            },
+            "nmse": {
+              "initial": 0.8742842675183343,
+              "rewritten": 0.8744390879617591,
+              "untouched": 0.8739212398689891
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.4055989583333333,
+              "rewritten": 0.4140625,
+              "untouched": 0.4019097222222222
+            },
+            "nmse": {
+              "initial": 0.874284289921062,
+              "rewritten": 0.8744393897821826,
+              "untouched": 0.873921169165298
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          }
+        },
+        "threshold_wide": {
+          "accuracy": {
+            "initial": 0.18359375,
+            "rewritten": 0.4921875,
+            "untouched": 0.06336805555555555
+          },
+          "nmse": {
+            "initial": 1.2401834280531354,
+            "rewritten": 0.8961239175157667,
+            "untouched": 1.3494309091219308
+          },
+          "counts": [
+            1536,
+            384,
+            1152
+          ],
+          "mean_active_modes": 7.607371794871795,
+          "mean_total_key_rank": 97.5,
+          "mean_squared_coherence": 0.1186729413847798,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 4096,
+          "fixed_projection_indices": 0,
+          "projection_complex_mac": 20447232,
+          "predicate_checks": 638976,
+          "operation_counts": {
+            "bank_read_mac": 1215232,
+            "synapse_updates": 466624,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 4992,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.849609375,
+              "rewritten": 0.8619791666666666,
+              "untouched": 0.8532986111111112
+            },
+            "nmse": {
+              "initial": 0.617398952256466,
+              "rewritten": 0.616297001318352,
+              "untouched": 0.6200857565633044
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.849609375,
+              "rewritten": 0.8645833333333334,
+              "untouched": 0.8515625
+            },
+            "nmse": {
+              "initial": 0.6174272984585466,
+              "rewritten": 0.6163384912311858,
+              "untouched": 0.620110902080306
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          }
+        },
+        "threshold_local4": {
+          "accuracy": {
+            "initial": 0.18033854166666666,
+            "rewritten": 0.5651041666666666,
+            "untouched": 0.09027777777777778
+          },
+          "nmse": {
+            "initial": 1.2454369600806983,
+            "rewritten": 0.851151797645476,
+            "untouched": 1.3261200455634183
+          },
+          "counts": [
+            1536,
+            384,
+            1152
+          ],
+          "mean_active_modes": 8.356770833333334,
+          "mean_total_key_rank": 101.0,
+          "mean_squared_coherence": 0.10477167070535463,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 512,
+          "fixed_projection_indices": 512,
+          "projection_complex_mac": 2555904,
+          "predicate_checks": 638976,
+          "operation_counts": {
+            "bank_read_mac": 1334944,
+            "synapse_updates": 513696,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 4992,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.8697916666666666,
+              "rewritten": 0.8489583333333334,
+              "untouched": 0.8810763888888888
+            },
+            "nmse": {
+              "initial": 0.6063773219881946,
+              "rewritten": 0.6216314267889075,
+              "untouched": 0.6017240787376672
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.8717447916666666,
+              "rewritten": 0.8489583333333334,
+              "untouched": 0.8784722222222222
+            },
+            "nmse": {
+              "initial": 0.6064109875683349,
+              "rewritten": 0.6217421144173381,
+              "untouched": 0.601731884980401
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          }
+        },
+        "threshold_local8": {
+          "accuracy": {
+            "initial": 0.18294270833333334,
+            "rewritten": 0.5052083333333334,
+            "untouched": 0.0546875
+          },
+          "nmse": {
+            "initial": 1.2176550708694565,
+            "rewritten": 0.9002534869620868,
+            "untouched": 1.3659599273837713
+          },
+          "counts": [
+            1536,
+            384,
+            1152
+          ],
+          "mean_active_modes": 9.162059294871796,
+          "mean_total_key_rank": 100.5,
+          "mean_squared_coherence": 0.11602677862679715,
+          "dimensions": 128,
+          "banks": 1,
+          "learned_bank_complex": 4096,
+          "fixed_projection_complex": 1024,
+          "fixed_projection_indices": 1024,
+          "projection_complex_mac": 5111808,
+          "predicate_checks": 638976,
+          "operation_counts": {
+            "bank_read_mac": 1463584,
+            "synapse_updates": 563808,
+            "projection_mac": 0,
+            "covariance_mac": 0,
+            "feature_route_mac": 0,
+            "basis_vector_writes": 0
+          },
+          "events": 4992,
+          "ideal_latest_linear_fit": {
+            "accuracy": {
+              "initial": 0.8828125,
+              "rewritten": 0.875,
+              "untouched": 0.8984375
+            },
+            "nmse": {
+              "initial": 0.6080453170280903,
+              "rewritten": 0.6091579052508769,
+              "untouched": 0.6075008735242879
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          },
+          "rls_latest": {
+            "accuracy": {
+              "initial": 0.8828125,
+              "rewritten": 0.875,
+              "untouched": 0.8984375
+            },
+            "nmse": {
+              "initial": 0.6080902842992243,
+              "rewritten": 0.6092506902135028,
+              "untouched": 0.6075292749274243
+            },
+            "counts": [
+              1536,
+              384,
+              1152
+            ]
+          }
+        }
+      }
+    }
+  }
+}

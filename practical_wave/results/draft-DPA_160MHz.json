@@ -1,0 +1,75 @@
+{
+  "source": "DPA_200MHz",
+  "target": "DPA_160MHz",
+  "seed": 11,
+  "results": {
+    "frozen": {
+      "accepted": false,
+      "old": -30.934084946664953,
+      "new": -28.225328784809815
+    },
+    "plain": {
+      "accepted": true,
+      "old": -27.832664278650668,
+      "new": -30.638724798380906
+    },
+    "norm_guard": {
+      "accepted": true,
+      "old": -30.79495562945677,
+      "new": -28.712232483879347
+    },
+    "response_draft": {
+      "accepted": true,
+      "old": -30.797559496606247,
+      "new": -28.83972053172395
+    },
+    "response_once": {
+      "accepted": true,
+      "old": -30.797559496606244,
+      "new": -28.839720531723913
+    }
+  },
+  "release": {
+    "accepted": false,
+    "independent_old_error_change": 0.03193548091516085
+  },
+  "rounds": [
+    {
+      "rows": 1018,
+      "validation_gain": 0.09500876149102488,
+      "old_error_change": 0.01218166347361449,
+      "response_shift": 0.009687794052545072,
+      "penalty": 0.3,
+      "fraction": 0.125
+    },
+    {
+      "rows": 2036,
+      "validation_gain": 0.132637504795861,
+      "old_error_change": 0.019760571334346944,
+      "response_shift": 0.01708626736709707,
+      "penalty": 0.0,
+      "fraction": 0.125
+    },
+    {
+      "rows": 3053,
+      "validation_gain": 0.1289937481653869,
+      "old_error_change": 0.019824347624600724,
+      "response_shift": 0.018893408179934443,
+      "penalty": 3.0,
+      "fraction": 0.5
+    },
+    {
+      "rows": 4070,
+      "validation_gain": 0.12890849447782726,
+      "old_error_change": 0.01854148668540989,
+      "response_shift": 0.016349904437508608,
+      "penalty": 0.0,
+      "fraction": 0.125
+    }
+  ],
+  "constraints": {
+    "old_error": 0.02,
+    "old_response": 0.02,
+    "new_improvement": 0.05
+  }
+}

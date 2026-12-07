@@ -1,0 +1,19 @@
+{
+  "speaker": "george",
+  "clips": 500,
+  "checkpoint": "field_george_17.npz",
+  "trainable_conductances": 170,
+  "dynamic_state_floats": 60,
+  "accuracy": {
+    "compact_4": 0.352,
+    "general_4": 0.352,
+    "general_28": 0.352
+  },
+  "classification_agreement": 0.978,
+  "relative_l2_energy": 0.03607872873544693,
+  "cpu_ms_per_clip_batch16": {
+    "compact_4": 2.9427868437513403,
+    "general_4": 8.985955156248338,
+    "general_28": 51.93481465624927
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "lattice": {
+    "end_after_pulses": {
+      "0.2": 0.0008076912219615156,
+      "0.6": 0.9999999999999999
+    },
+    "free_propagation_ticks": [
+      4
+    ],
+    "daughter_live": 0.31790224448198706,
+    "daughter_no_product": 0.0,
+    "daughter_zero_conductance": 0.0,
+    "gain_coactive": 0.006778755458472618,
+    "gain_idle": -0.0007391999999999954,
+    "gain_floor": 0.04
+  },
+  "practical": {
+    "DPA_200MHz": {
+      "seed": 11,
+      "test_db": -30.93408412538161,
+      "zero_delay_db": -25.384184234788183,
+      "zero_all_conductances_db": -20.408913887800367,
+      "zero_resonance_db": -1.3101270363353346,
+      "single_conductance": [
+        0,
+        0,
+        1
+      ],
+      "single_conductance_modal_difference": 0.28499722480773926
+    },
+    "APA_200MHz": {
+      "seed": 11,
+      "test_db": -32.204060155680445,
+      "zero_delay_db": -20.774101970084118,
+      "zero_all_conductances_db": -17.28467264163315,
+      "zero_resonance_db": -8.299006333738735,
+      "single_conductance": [
+        0,
+        0,
+        1
+      ],
+      "single_conductance_modal_difference": 1.0785311460494995
+    }
+  }
+}

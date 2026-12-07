@@ -1,0 +1,184 @@
+{
+  "dataset": "DPA_200MHz",
+  "data": {
+    "revision": "f91cad7405499ed6c61325e7d2304682b1c03ba4",
+    "sha256": {
+      "spec.json": "8b22413423a46a2cbb98f33452c4e97ecc4a99553b24ecd382686186806a0c07",
+      "train_input.csv": "05da7e48c14d1eadb003a43363d6b9f658a164b564b660f5edee21b9e9d4d0f3",
+      "train_output.csv": "f3d9b3173e78a4c292028b304271ee16c52c2262dd122f593ca7b8b65097dff3",
+      "val_input.csv": "aa7b345c57eef8476ca6b5b5eb73fd0dce0f8d72f5e716ed36cfb0b91af8b8a3",
+      "val_output.csv": "5c012ab8218062cd870eed700fc273dd7e72820462c480df8380f08cf4f1092a",
+      "test_input.csv": "262e1fe4365992735ef9d6f67c4ff557e8e4d8a4f4885b7bc5c7011d07f1b4c0",
+      "test_output.csv": "57d13dc65abf2b8cf77a05d0f1cf90ca0b3520f2da6bb85eb7ba31048d46d9a8"
+    },
+    "scales": [
+      0.34629757575085585,
+      1.1018979185629196
+    ],
+    "count": {
+      "train": 23040,
+      "val": 7680,
+      "test": 7680
+    }
+  },
+  "warmup": 26,
+  "device": "cpu",
+  "torch_threads": 1,
+  "steps": 480,
+  "seeds": [
+    11,
+    31,
+    59
+  ],
+  "results": {
+    "linear": {
+      "test_nmse_db": -25.429312350618353,
+      "peak_nmse_db": -23.22618870499525,
+      "test_samples": 7654,
+      "peak_samples": 1005,
+      "inference_seconds": 0.0015221839967125561,
+      "val_nmse_db": -25.91126806611319,
+      "parameters": 16,
+      "config": [
+        8,
+        0,
+        0
+      ],
+      "penalty": 1e-05
+    },
+    "polynomial_matched": {
+      "test_nmse_db": -30.889466932117738,
+      "peak_nmse_db": -35.351523363736526,
+      "test_samples": 7654,
+      "peak_samples": 1005,
+      "inference_seconds": 0.013055318002443528,
+      "val_nmse_db": -30.836181249834066,
+      "parameters": 148,
+      "config": [
+        8,
+        3,
+        1
+      ],
+      "penalty": 1e-05
+    },
+    "polynomial_full": {
+      "test_nmse_db": -34.08346737806264,
+      "peak_nmse_db": -37.493427650138806,
+      "test_samples": 7654,
+      "peak_samples": 1005,
+      "inference_seconds": 0.07812045999526163,
+      "val_nmse_db": -34.06539043953647,
+      "parameters": 832,
+      "config": [
+        16,
+        4,
+        3
+      ],
+      "penalty": 1e-05
+    },
+    "WaveField": {
+      "runs": [
+        {
+          "seed": 11,
+          "test_nmse_db": -29.16720083611855,
+          "peak_nmse_db": -30.003695427111108,
+          "test_samples": 7654,
+          "peak_samples": 1005,
+          "inference_seconds": 0.020202829997288063,
+          "val_nmse_db": -29.290443409325732,
+          "parameters": 176,
+          "training_seconds": 11.528837118996307,
+          "no_synapses": -23.895540512618446,
+          "no_resonant_memory": -21.52482207189429
+        },
+        {
+          "seed": 31,
+          "test_nmse_db": -29.255331094419063,
+          "peak_nmse_db": -30.021743389137804,
+          "test_samples": 7654,
+          "peak_samples": 1005,
+          "inference_seconds": 0.02120332450067508,
+          "val_nmse_db": -29.25954705917259,
+          "parameters": 176,
+          "training_seconds": 10.96890886300389,
+          "no_synapses": -23.712927459786908,
+          "no_resonant_memory": -23.473152961487248
+        },
+        {
+          "seed": 59,
+          "test_nmse_db": -29.10931722362298,
+          "peak_nmse_db": -29.716611421751832,
+          "test_samples": 7654,
+          "peak_samples": 1005,
+          "inference_seconds": 0.019907186502678087,
+          "val_nmse_db": -29.211167407661918,
+          "parameters": 176,
+          "training_seconds": 10.51705782800127,
+          "no_synapses": -23.562523009604433,
+          "no_resonant_memory": -24.774514038998504
+        }
+      ],
+      "median": {
+        "test_nmse_db": -29.16720083611855,
+        "peak_nmse_db": -30.003695427111108,
+        "test_samples": 7654.0,
+        "peak_samples": 1005.0,
+        "inference_seconds": 0.020202829997288063,
+        "val_nmse_db": -29.25954705917259,
+        "parameters": 176.0,
+        "training_seconds": 10.96890886300389,
+        "no_synapses": -23.712927459786908,
+        "no_resonant_memory": -23.473152961487248
+      }
+    },
+    "SmallGRU": {
+      "runs": [
+        {
+          "seed": 11,
+          "test_nmse_db": -24.35618009422267,
+          "peak_nmse_db": -22.66693266133666,
+          "test_samples": 7654,
+          "peak_samples": 1005,
+          "inference_seconds": 0.5286694909955258,
+          "val_nmse_db": -24.68786567670338,
+          "parameters": 149,
+          "training_seconds": 40.14242791399738
+        },
+        {
+          "seed": 31,
+          "test_nmse_db": -24.65855763919859,
+          "peak_nmse_db": -23.238606229252067,
+          "test_samples": 7654,
+          "peak_samples": 1005,
+          "inference_seconds": 0.5215683894966787,
+          "val_nmse_db": -24.954473172543445,
+          "parameters": 149,
+          "training_seconds": 44.99985628500144
+        },
+        {
+          "seed": 59,
+          "test_nmse_db": -24.59055645906274,
+          "peak_nmse_db": -22.987928701527167,
+          "test_samples": 7654,
+          "peak_samples": 1005,
+          "inference_seconds": 0.5121507510011725,
+          "val_nmse_db": -25.012560349213416,
+          "parameters": 149,
+          "training_seconds": 43.434499379000044
+        }
+      ],
+      "median": {
+        "test_nmse_db": -24.59055645906274,
+        "peak_nmse_db": -22.987928701527167,
+        "test_samples": 7654.0,
+        "peak_samples": 1005.0,
+        "inference_seconds": 0.5215683894966787,
+        "val_nmse_db": -24.954473172543445,
+        "parameters": 149.0,
+        "training_seconds": 43.434499379000044
+      }
+    }
+  },
+  "task": "predict real measured output I/Q from present and past input I/Q",
+  "no_test_selection": true
+}

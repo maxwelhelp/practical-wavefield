@@ -1,0 +1,55 @@
+{
+  "rows": [
+    {
+      "size": 16,
+      "gamma": 0.0,
+      "weight_relative_error": 5.553620677920503e-06,
+      "code_relative_error": 5.5473853000430946e-06,
+      "cpu_seconds": 0.15035116999933962,
+      "gpu_seconds": 0.0080916779988911
+    },
+    {
+      "size": 16,
+      "gamma": 0.2,
+      "weight_relative_error": 5.4855703635142945e-06,
+      "code_relative_error": 6.046226014637546e-06,
+      "cpu_seconds": 0.14785402000052272,
+      "gpu_seconds": 0.0044970919989282265
+    },
+    {
+      "size": 256,
+      "gamma": 0.0,
+      "weight_relative_error": 2.3538784328785342e-06,
+      "code_relative_error": 2.8834527521495705e-06,
+      "cpu_seconds": 0.17582239799958188,
+      "gpu_seconds": 0.0073655960004543886
+    },
+    {
+      "size": 256,
+      "gamma": 0.2,
+      "weight_relative_error": 2.5143135537295564e-06,
+      "code_relative_error": 5.3643827967466465e-06,
+      "cpu_seconds": 0.17680242800270207,
+      "gpu_seconds": 0.007899750999058597
+    },
+    {
+      "size": 2048,
+      "gamma": 0.0,
+      "weight_relative_error": 1.8114060822481417e-07,
+      "code_relative_error": 3.991770243057527e-06,
+      "cpu_seconds": 0.38539362299707136,
+      "gpu_seconds": 0.0033405690010113176
+    },
+    {
+      "size": 2048,
+      "gamma": 0.2,
+      "weight_relative_error": 2.68167836623665e-07,
+      "code_relative_error": 3.442462534745983e-06,
+      "cpu_seconds": 0.3893460129984305,
+      "gpu_seconds": 0.00268635400061612
+    }
+  ],
+  "reference": "FP64 CPU exact BPTT",
+  "precision": "FP32",
+  "arch": "sm_61"
+}

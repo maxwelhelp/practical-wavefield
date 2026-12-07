@@ -1,0 +1,17 @@
+{
+  "speaker": "theo",
+  "checkpoint": "coherent_logbank_theo_2000_17.pt",
+  "clips": 64,
+  "max_energy_error": 9.5367431640625e-07,
+  "additional_bytes": 393216,
+  "ms_per_clip": {
+    "1": {
+      "couplers": 4.54266450014984,
+      "fused": 1.4958175001993368
+    },
+    "32": {
+      "couplers": 0.6781689843649019,
+      "fused": 0.5375442968755806
+    }
+  }
+}

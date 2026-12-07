@@ -1,0 +1,192 @@
+{
+  "folds": 5,
+  "fits": 10,
+  "models": {
+    "field": {
+      "clean": 0.4022,
+      "noise_10db": 0.288
+    },
+    "field_calibrated": {
+      "clean": 0.3994,
+      "noise_10db": 0.2942
+    },
+    "linear_mixer": {
+      "clean": 0.4244,
+      "noise_10db": 0.3066
+    },
+    "gru_small": {
+      "clean": 0.30439999999999995,
+      "noise_10db": 0.266
+    },
+    "gru": {
+      "clean": 0.45599999999999985,
+      "noise_10db": 0.3928
+    },
+    "transformer": {
+      "clean": 0.4840000000000001,
+      "noise_10db": 0.37439999999999996
+    },
+    "digital_mlp": {
+      "clean": 0.7546,
+      "noise_10db": 0.26980000000000004
+    }
+  },
+  "excluding_pilot_jackson": {
+    "field": {
+      "clean": 0.3975,
+      "noise_10db": 0.26325
+    },
+    "field_calibrated": {
+      "clean": 0.38975000000000004,
+      "noise_10db": 0.2725
+    },
+    "linear_mixer": {
+      "clean": 0.39649999999999996,
+      "noise_10db": 0.272
+    },
+    "gru_small": {
+      "clean": 0.30875,
+      "noise_10db": 0.2685
+    },
+    "gru": {
+      "clean": 0.44575,
+      "noise_10db": 0.35275
+    },
+    "transformer": {
+      "clean": 0.46675,
+      "noise_10db": 0.3545
+    },
+    "digital_mlp": {
+      "clean": 0.72525,
+      "noise_10db": 0.27349999999999997
+    }
+  },
+  "field_minus_reference": {
+    "field_calibrated": {
+      "clean": {
+        "delta": 0.0028,
+        "interval_95": [
+          -0.011304999999999999,
+          0.02
+        ]
+      },
+      "noise_10db": {
+        "delta": -0.0062,
+        "interval_95": [
+          -0.019000000000000003,
+          0.0054
+        ]
+      }
+    },
+    "linear_mixer": {
+      "clean": {
+        "delta": -0.0222,
+        "interval_95": [
+          -0.09990500000000001,
+          0.061000000000000006
+        ]
+      },
+      "noise_10db": {
+        "delta": -0.0186,
+        "interval_95": [
+          -0.0578,
+          0.02
+        ]
+      }
+    },
+    "gru_small": {
+      "clean": {
+        "delta": 0.0978,
+        "interval_95": [
+          0.062294999999999996,
+          0.132505
+        ]
+      },
+      "noise_10db": {
+        "delta": 0.022,
+        "interval_95": [
+          -0.053505000000000004,
+          0.09090500000000001
+        ]
+      }
+    },
+    "gru": {
+      "clean": {
+        "delta": -0.0538,
+        "interval_95": [
+          -0.11551499999999999,
+          0.015105000000000021
+        ]
+      },
+      "noise_10db": {
+        "delta": -0.1048,
+        "interval_95": [
+          -0.20030499999999998,
+          -0.006494999999999979
+        ]
+      }
+    },
+    "transformer": {
+      "clean": {
+        "delta": -0.0818,
+        "interval_95": [
+          -0.16,
+          0.009705000000000021
+        ]
+      },
+      "noise_10db": {
+        "delta": -0.0864,
+        "interval_95": [
+          -0.19222,
+          0.01751500000000005
+        ]
+      }
+    },
+    "digital_mlp": {
+      "clean": {
+        "delta": -0.3524,
+        "interval_95": [
+          -0.471305,
+          -0.2258
+        ]
+      },
+      "noise_10db": {
+        "delta": 0.0182,
+        "interval_95": [
+          -0.043905,
+          0.08401000000000003
+        ]
+      }
+    }
+  },
+  "field_minus_cut": {
+    "delay": {
+      "delta": 0.0042,
+      "interval_95": [
+        -0.0004,
+        0.0106
+      ]
+    },
+    "bistable": {
+      "delta": -0.0056,
+      "interval_95": [
+        -0.048305,
+        0.036
+      ]
+    },
+    "plastic": {
+      "delta": -0.0034,
+      "interval_95": [
+        -0.014105,
+        0.008400000000000001
+      ]
+    },
+    "mixing": {
+      "delta": 0.3022,
+      "interval_95": [
+        0.264095,
+        0.33640000000000003
+      ]
+    }
+  }
+}

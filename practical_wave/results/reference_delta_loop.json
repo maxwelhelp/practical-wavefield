@@ -1,0 +1,10 @@
+{
+  "cycles": 3,
+  "slot_counts": [
+    7,
+    7
+  ],
+  "repeat_max_difference": 0.0,
+  "writeback_ablated_max_difference": 0.002974342554807663,
+  "memory_between_forward_calls": false
+}

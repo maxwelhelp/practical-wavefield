@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Геометрия волнового поля</title>
+<style>
+:root{color-scheme:dark;--paper:#0b1016;--ink:#f1e9d5;--sub:#a9b2bc;--line:#293642;--accent:#90dacb;--gold:#f5cc7c}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px system-ui,sans-serif}
+main{width:min(1280px,100% - 48px);margin:40px auto 32px}
+header,.row,.actions,figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h1{margin:7px 0;font:clamp(34px,5vw,63px) Georgia,serif;letter-spacing:-.065em;font-weight:400}
+.overline,#status{font-family:ui-monospace,monospace;font-size:12px;color:var(--accent);letter-spacing:.09em;text-transform:uppercase}
+.overline{margin:0}p{color:var(--sub);line-height:1.45;margin:0}
+button{padding:10px 13px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:6px;cursor:pointer}
+button:hover,button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+section{display:grid;grid-template-columns:minmax(0,1.20fr) minmax(0,1fr);gap:20px;margin-top:26px}
+figure{margin:0;min-width:0}figcaption{margin:0 0 10px;color:var(--sub);font-size:12px}figcaption strong{color:var(--ink);font-size:15px;font-weight:500}
+canvas{width:100%;display:block;background:#090e14;border:1px solid var(--line);border-radius:8px;aspect-ratio:1}
+#plate{touch-action:none;cursor:grab}#plate:active{cursor:grabbing}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;border-bottom:1px solid var(--line);padding:20px 0 17px}
+.stats div{min-width:0}.stats span{display:block;color:var(--sub);font-size:12px}.stats b{color:var(--ink);font:clamp(20px,3.4vw,32px) Georgia,serif;white-space:nowrap}
+#traces{aspect-ratio:auto;height:203px;border:0;background:transparent}.foot{margin-top:12px;font-size:13px;max-width:85ch}
+@media(max-width:700px){main{width:calc(100% - 24px);margin-top:23px}section{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div><p class="overline">Наблюдение в реальном времени</p><h1>Геометрия волнового поля</h1></div>
+    <div class="actions"><button id="surface-view" type="button" aria-pressed="true">Плоский вид</button><button id="toggle-view" type="button" aria-pressed="false">Контрольное поле</button><button id="pause" type="button" aria-pressed="false">Пауза просмотра</button></div>
+  </header>
+  <div class="row"><p id="status" role="status">Соединение с расчётом…</p><p id="counter"></p></div>
+  <section aria-label="Состояние поля">
+    <figure><figcaption><strong>Узоры интерференции</strong><span id="geometry-label">Вращение мышью · колесо меняет масштаб</span></figcaption>
+      <canvas id="plate" width="410" height="410" role="img" aria-label="Текущий рисунок интерференции мод"></canvas>
+    </figure>
+    <figure><figcaption><strong>Связи и глубина</strong><span id="node-info">Размер — амплитуда · цвет — фаза</span></figcaption>
+      <canvas id="graph" width="650" height="650" role="img" aria-label="Моды и связи поля по глубине"></canvas>
+    </figure>
+  </section>
+  <div class="stats">
+    <div><span id="first-label">Мод с причинным вкладом</span><b id="functions">—</b></div>
+    <div><span id="second-label">Глубина таких мод</span><b id="depth">—</b></div>
+    <div><span id="third-label">Прогноз на 4 такта, бит</span><b id="forecast">—</b></div>
+    <div><span id="fourth-label">Подано энергии</span><b id="energy">—</b></div>
+  </div>
+  <p class="foot" id="mode-impact" hidden></p>
+  <canvas id="traces" width="1150" height="203" role="img" aria-label="Динамика функций, глубины и качества прогноза в основном и контрольном поле"></canvas>
+  <p class="foot" id="detail"></p>
+  <p class="foot">Узор получен проекцией измеренных комплексных амплитуд на моды квадратной пластины. Положение линий зависит от выбранной проекции. Граф справа показывает связи расчётной модели. Энергия подаётся непрерывно и учитывается отдельно.</p>
+</main>
+<script>
+'use strict';
+const get = (id) => document.getElementById(id);
+const ink='#f1e9d5', sub='#a9b2bc', aqua='#90dacb', gold='#f5cc7c';
+const plate = get('plate'), graph=get('graph'), traces=get('traces');
+const texture = plate.getContext('2d').createImageData(plate.width,plate.height);
+const atomCache = new Map();
+const format = new Intl.NumberFormat('ru', {maximumFractionDigits:3});
+let reference=false, paused=false, data=null, lastTick=0, birthAt=-1, lastBirths=0;
+let surface=true, yaw=-.53, slope=.91, magnification=1, pointer=null;
+let surfaceGrid=null;
+let points=[], pointed=-1;
+
+function mode(index){
+  let group=2;
+  while(index>=group-1){index-=group-1;group++;}
+  return [index+1,group-index-1];
+}
+
+function sine(order,n){
+  const key=order+':'+n;
+  if(!atomCache.has(key)){
+    atomCache.set(key, Float32Array.from({length:n}, (_,i)=>Math.sin(order * Math.PI * i/(n-1))));
+  }
+  return atomCache.get(key);
+}
+
+
+function heightField(waves,n){
+  const amplitude=new Float32Array(n*n),imaginary=new Float32Array(n*n);
+  let normal=0;
+  for(let k=0;k<waves.length;k++){
+    const [m,p]=mode(k), [real,imag]=waves[k];
+    const strength=.85*real+.527*imag, quadrature=.527*real-.85*imag;
+    normal+=strength*strength+quadrature*quadrature;
+    const bx=sine(m,n),by=sine(p,n);
+    for(let y=0;y<n;y++){
+      const sy=strength*by[y],qy=quadrature*by[y],row=y*n;
+      for(let x=0;x<n;x++){amplitude[row+x]+=sy*bx[x];imaginary[row+x]+=qy*bx[x];}
+    }
+  }
+  const scale=Math.max(1e-7,Math.sqrt(normal));
+  for(let i=0;i<amplitude.length;i++){amplitude[i]/=scale;imaginary[i]/=scale;}
+  return {amplitude,imaginary};
+}
+
+function plotSurface(){
+  if(!surfaceGrid) return;
+  const {amplitude,imaginary,n}=surfaceGrid;
+  const ctx=plate.getContext('2d'), span=plate.width, xy=[];
+  const ca=Math.cos(yaw), sa=Math.sin(yaw), cb=Math.cos(slope), sb=Math.sin(slope);
+  const project=(x,y,h)=>{
+    const u=ca*x-sa*y, v=sa*x+ca*y;
+    const depth=sb*v+cb*h, screenY=cb*v-sb*h;
+    const perspective=2.9/(2.9-depth);
+    return [span*(.5+.31*magnification*u*perspective),
+            span*(.52+.31*magnification*screenY*perspective),depth];
+  };
+  const gradient=ctx.createRadialGradient(span*.47,span*.40,15,span*.5,span*.50,span*.67);
+  gradient.addColorStop(0,'#162737');gradient.addColorStop(1,'#080e15');
+  ctx.fillStyle=gradient;ctx.fillRect(0,0,span,span);
+  ctx.lineWidth=1;ctx.strokeStyle='#304451';
+  for(let i=0;i<=8;i++){
+    const a=i/4-1;
+    for(const [one,two] of [[project(a,-1,-.52),project(a,1,-.52)],[project(-1,a,-.52),project(1,a,-.52)]]){
+      ctx.beginPath();ctx.moveTo(one[0],one[1]);ctx.lineTo(two[0],two[1]);ctx.stroke();
+    }
+  }
+  for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+    xy.push(project(2*x/(n-1)-1,2*y/(n-1)-1,
+      .48*Math.max(-1.25,Math.min(1.25,amplitude[y*n+x]))));
+  }
+  const cells=[];
+  for(let y=0;y<n-1;y++)for(let x=0;x<n-1;x++){
+    const i=y*n+x, ids=[i,i+1,i+n+1,i+n];
+    cells.push([ids,ids.reduce((sum,t)=>sum+xy[t][2],0)]);
+  }
+  cells.sort((a,b)=>a[1]-b[1]);
+  for(const [ids] of cells){
+    const values=ids.map(i=>amplitude[i]);
+    const center=values.reduce((sum,v)=>sum+v,0)/4;
+    const centerImag=ids.reduce((sum,i)=>sum+imaginary[i],0)/4;
+    const height=Math.min(1,Math.abs(center));
+    const hue=(Math.atan2(centerImag,center)*180/Math.PI+360)%360;
+    ctx.fillStyle='hsl('+hue.toFixed(0)+',70%,'+(30+35*height).toFixed(0)+'%)';
+    ctx.beginPath();ids.forEach((i,k)=>{
+      const [x,y]=xy[i];
+      if(k===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
+    });
+    ctx.closePath();ctx.fill();ctx.strokeStyle='rgba(123,206,197,.14)';ctx.lineWidth=.5;ctx.stroke();
+    const crossing=[];
+    for(let i=0;i<4;i++){
+      const j=(i+1)%4;
+      if((values[i]>0)===(values[j]>0))continue;
+      const fraction=values[i]/(values[i]-values[j]);
+      const a=xy[ids[i]], b=xy[ids[j]];
+      crossing.push([a[0]+fraction*(b[0]-a[0]),a[1]+fraction*(b[1]-a[1])]);
+    }
+    ctx.strokeStyle='#f7ce82';ctx.lineWidth=1.05;
+    for(let i=0;i+1<crossing.length;i+=2){
+      ctx.beginPath();ctx.moveTo(...crossing[i]);ctx.lineTo(...crossing[i+1]);ctx.stroke();
+    }
+  }
+}
+
+function interference(waves){
+  if(surface){
+    const n=46;surfaceGrid={n,...heightField(waves,n)};plotSurface();
+    return;
+  }
+  const n=plate.width, amplitude=heightField(waves,n).amplitude;
+  const out=texture.data;
+  for(let y=0;y<n;y++){
+    for(let x=0;x<n;x++){
+      const i=y*n+x, j=4*i, value=amplitude[i];
+      const boundary=(x<=2||y<=2||x>=n-3||y>=n-3);
+      const line=boundary ? 0 : Math.exp(-Math.abs(value)*44);
+      const grain=((x*15731+y*789221)^(i*1013))&255;
+      const glow=.75 + .25*(grain/255);
+      const ridge=line*line*glow;
+      const wave=Math.min(1,Math.abs(value)*2);
+      out[j]=11+14*wave+218*ridge;
+      out[j+1]=20+37*wave+180*ridge;
+      out[j+2]=28+55*wave+102*ridge;
+      out[j+3]=255;
+    }
+  }
+  plate.getContext('2d').putImageData(texture,0,0);
+}
+
+function drawGraph(model){
+  const ctx=graph.getContext('2d'), n=graph.width, coords=[], sizes=[];
+  ctx.fillStyle='#0a1017';ctx.fillRect(0,0,n,n);
+  const levels=[];
+  model.depth.forEach((d,i)=>(levels[d]??=[]).push(i));
+  const depth=Math.max(0,levels.length-1), spacing=(n/2-56-89)/Math.max(3,depth);
+  levels.forEach((ids,d)=>{
+    const radius=89+d*spacing;
+    ctx.beginPath();ctx.arc(n/2,n/2,radius,0,2*Math.PI);
+    ctx.strokeStyle='#23333e';ctx.lineWidth=1;ctx.stroke();
+    ctx.font='14px monospace';ctx.fillStyle=sub;ctx.fillText('L'+d,n/2+radius-10,n/2-8);
+    ids.forEach((id,i)=>{
+      const angle=-Math.PI/2 + 2*Math.PI*i/ids.length + d*.24;
+      coords[id]=[n/2+radius*Math.cos(angle),n/2+radius*Math.sin(angle)];
+      sizes[id]=Math.max(4,Math.min(15,.42*2*Math.PI*radius/ids.length));
+    });
+  });
+  for(const e of model.edges){
+    const i=coords[e.i], j=coords[e.j], k=coords[e.k];
+    const mix=[(i[0]+j[0]+k[0])/3,(i[1]+j[1]+k[1])/3];
+    ctx.beginPath();
+    for(const p of [i,j,k]) {ctx.moveTo(mix[0],mix[1]);ctx.lineTo(p[0],p[1]);}
+    ctx.strokeStyle='rgba(144,218,203,'+Math.min(.65,.18+e.gain)+')';
+    ctx.lineWidth=.5+4*e.gain;ctx.stroke();
+  }
+  points=coords.map((position,i)=>({position,wave:model.waves[i],depth:model.depth[i]}));
+  const verified=new Set(model.metrics.verified);
+  for(let i=0;i<coords.length;i++){
+    const [x,y]=coords[i], [a,b]=model.waves[i];
+    const radius=Math.min(sizes[i],5+Math.min(10,Math.hypot(a,b)*23)), hue=(Math.atan2(b,a)+Math.PI)*180/Math.PI;
+    ctx.beginPath();ctx.arc(x,y,radius,0,2*Math.PI);
+    ctx.fillStyle='hsl('+hue+' 68% 58%)';ctx.fill();
+    ctx.lineWidth=verified.has(i)?2.7:1.1;ctx.strokeStyle=verified.has(i)?gold:'#09111b';ctx.stroke();
+    if(i===birthAt && !reference){
+      ctx.strokeStyle=gold;ctx.lineWidth=2;ctx.beginPath();ctx.arc(x,y,radius+7,0,2*Math.PI);ctx.stroke();
+    }
+    if(coords.length<=14 || i===pointed){
+      ctx.font='12px monospace';ctx.fillStyle=ink;ctx.fillText(String(i),x+radius+4,y+4);
+    }
+  }
+}
+
+function drawTraces(current){
+  const ctx=traces.getContext('2d'), w=traces.width;
+  ctx.clearRect(0,0,w,traces.height);
+  const normal=current.history, ctrl=current.control_history;
+  if(!normal.length) return;
+  const columns=[['functions','Моды с причинным вкладом'],['depth','Глубина таких мод'],['forecast','Прогноз, бит']];
+  columns.forEach(([key,title],index)=>{
+    const left=index*w/3+8, right=(index+1)*w/3-20, top=45, bottom=172;
+    const vals=[0,...normal.map(x=>x[key]),...ctrl.map(x=>x[key])];
+    const low=Math.min(...vals), high=Math.max(low+1e-4,...vals);
+    const y=(v)=>bottom-(v-low)/(high-low)*(bottom-top);
+    ctx.strokeStyle='#293642';ctx.lineWidth=1;ctx.beginPath();
+    ctx.moveTo(left,bottom);ctx.lineTo(right,bottom);
+    if(low<0){ctx.moveTo(left,y(0));ctx.lineTo(right,y(0));}
+    ctx.stroke();
+    ctx.font='15px system-ui';ctx.fillStyle=ink;ctx.fillText(title,left,20);
+    for(const [series,color] of [[ctrl,sub],[normal,aqua]]){
+      ctx.strokeStyle=color;ctx.lineWidth=2;ctx.beginPath();
+      series.forEach((m,i)=>{
+        const x=left+(right-left)*i/Math.max(1,series.length-1);
+        if(i===0)ctx.moveTo(x,y(m[key]));else ctx.lineTo(x,y(m[key]));
+      });
+      ctx.stroke();
+    }
+    ctx.fillStyle=sub;ctx.font='12px monospace';
+    ctx.fillText(format.format(normal[0].tick),left,194);
+    ctx.textAlign='right';ctx.fillText(format.format(normal.at(-1).tick),right,194);ctx.textAlign='left';
+  });
+}
+
+function echoTraces(model){
+  const ctx=traces.getContext('2d'), w=traces.width;
+  ctx.clearRect(0,0,w,traces.height);
+  const history=model.history.filter(r=>r.stage===model.stage);
+  const keys=['familiar','phase','combined'], labels=['Привычное состояние','Сдвиг фазы','Совместный сдвиг'];
+  keys.forEach((k,i)=>{
+    const left=i*w/3+8,right=(i+1)*w/3-22,top=44,bottom=172;
+    const ceiling=Math.max(...history.flatMap(r=>[r.held[k].mse,r.held[k].best]),1e-9);
+    ctx.font='15px system-ui';ctx.fillStyle=ink;ctx.fillText(labels[i],left,20);
+    ctx.strokeStyle='#293642';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(left,bottom);ctx.lineTo(right,bottom);ctx.stroke();
+    for(const [key,color] of [['best',sub],['mse',aqua]]){
+      ctx.strokeStyle=color;ctx.lineWidth=2;ctx.beginPath();
+      history.forEach((item,number)=>{
+        const x=left+(right-left)*number/Math.max(1,history.length-1);
+        const y=bottom-(bottom-top)*item.held[k][key]/ceiling;
+        if(number===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
+      });
+      ctx.stroke();
+    }
+    ctx.fillStyle=sub;ctx.font='12px monospace';ctx.fillText('Начало этапа',left,194);
+    ctx.textAlign='right';ctx.fillText('Ошибка ↓',right,194);ctx.textAlign='left';
+  });
+}
+
+function showEcho(model){
+  const field=reference?model.control:model.field;
+  const stages=['Без потерь','Затухание с компенсацией','Затухание и шум'];
+  const baseline={free:'свободные колебания',starting:'исходные веса',ridge:'квадратичный ридж',
+                  persistence:'последнее состояние'}[model.reference_name];
+  get('first-label').textContent='Этап';
+  get('second-label').textContent='Ошибка эха';
+  get('third-label').textContent='Лучший ориентир';
+  get('fourth-label').textContent='Выигрыш по ошибке';
+  get('functions').textContent=String(model.stage+1)+' / 3';
+  get('depth').textContent=model.mse.toExponential(2);
+  get('forecast').textContent=model.baseline_mse.toExponential(2);
+  get('energy').textContent=format.format(100*model.field.metrics.forecast)+'%';
+  get('counter').textContent=stages[model.stage]+' · '+model.backend+' · 7 фиксированных мод';
+  get('detail').textContent='Закрытый совместный сдвиг · лучший ориентир: '+baseline+
+    ' · бирюзовая линия: обучаемое эхо. Серая: лучший цифровой ориентир.'+
+    (model.stage_result===null?'':model.stage_result?' Критерий этапа пройден.':' Критерий этапа не пройден.');
+  get('toggle-view').textContent=reference?'К обученному прогнозу':'Свободные колебания';
+  if(model.ablations){
+    get('mode-impact').hidden=false;
+    get('mode-impact').textContent='Снижение ошибки за счёт связей каждой моды · '+model.ablations.map(
+      v=>v.mode+': '+format.format(100*v.gain)+'%').join(' · ')+'. Сравнение с отключением на тех же входах.';
+  }
+  interference(field.waves);drawGraph(field);echoTraces(model);
+}
+
+
+function longTraces(model){
+  const ctx=traces.getContext('2d'),width=traces.width;
+  ctx.clearRect(0,0,width,traces.height);
+  const sets=[
+    ['Принятые рождения ↑',r=>r.births,null],
+    ['Ошибка прогноза ↓',r=>r.held.combined.mse,r=>r.held.combined.best],
+    ['Потеря старых откликов ↓',r=>100*r.damage,()=>2]
+  ];
+  sets.forEach(([label,fieldValue,referenceValue],index)=>{
+    const left=index*width/3+8,right=(index+1)*width/3-18,top=44,bottom=169;
+    const list=[model.history.map(fieldValue)];
+    if(referenceValue)list.push(model.history.map(referenceValue));
+    const peak=Math.max(1e-8,...list.flat());
+    ctx.font='15px system-ui';ctx.fillStyle=ink;ctx.fillText(label,left,21);
+    ctx.lineWidth=1;ctx.strokeStyle='#293642';ctx.beginPath();ctx.moveTo(left,bottom);ctx.lineTo(right,bottom);ctx.stroke();
+    for(let lane=0;lane<list.length;lane++){
+      ctx.beginPath();ctx.strokeStyle=lane?sub:aqua;ctx.lineWidth=2;
+      list[lane].forEach((v,j)=>{
+        const x=left+(right-left)*j/Math.max(1,list[lane].length-1);
+        const y=bottom-(bottom-top)*v/peak;
+        if(j)ctx.lineTo(x,y);else ctx.moveTo(x,y);
+      });
+      ctx.stroke();
+    }
+  });
+}
+function showCascade(model){
+  const field=reference?model.control:model.field;
+  const stage=model.history.at(-1);
+  const studied=Boolean(model.self_loop || model.internal);
+  get('first-label').textContent=studied?'Мод принято всего':'Принято мод';
+  get('second-label').textContent=model.live?'Ошибка в этой проверке':'Ошибка с новой модой';
+  get('third-label').textContent=model.live?'Ориентир этой проверки':'Ошибка до роста';
+  get('fourth-label').textContent=model.live?'Разница в этой проверке':'Выигрыш по ошибке';
+  get('functions').textContent=String(model.step)+' / '+String(model.total);
+  get('depth').textContent=model.mse.toExponential(2);
+  get('forecast').textContent=model.baseline_mse.toExponential(2);
+  get('energy').textContent=format.format(100*(1-model.mse/model.baseline_mse))+'%';
+  get('counter').textContent=(model.live?'Длинный опыт':'Сохранённая траектория')+' · '+field.waves.length+' мод';
+  get('detail').textContent=model.live?(model.self_loop ? (model.admitted?'Допуск пройден в этом цикле. ':'В этом цикле рождения не было. ') : '')+'Ухудшение прежних откликов '+format.format(100*model.retained_damage)+'% · бюджет расхода '+format.format(model.spent)+(model.reason?' · причина остановки '+model.reason:'')+(model.admitted?' · связь принята':' · кандидат отклонён'):'Это один успешный старт из двенадцати.';
+  get('toggle-view').textContent=reference?'После добавления':'До добавления';
+  interference(field.waves);drawGraph(field);
+  if(model.live)longTraces(model);else echoTraces(model);
+}
+
+function show(){
+  if(!data?.field) return;
+  if(data.kind==='echo'){showEcho(data);return;}
+  if(data.kind==='cascade'){showCascade(data);return;}
+  const model=reference?data.control:data.field, m=model.metrics;
+  get('counter').textContent='Такт '+format.format(m.tick)+' · '+model.waves.length+'/'+data.width+' мод';
+  get('functions').textContent=m.functions;
+  get('depth').textContent=m.depth;
+  get('forecast').textContent=format.format(m.forecast);
+  get('energy').textContent=format.format(m.input);
+  get('detail').textContent='В поле '+format.format(m.energy)+' ед. энергии · Погрешность баланса '+m.energy_error.toExponential(1)+' · Бирюзовая линия — рост с проверкой переноса, серая — контроль с фиксированными κ и числом мод.';
+  interference(model.waves);drawGraph(model);drawTraces(data);
+}
+
+
+get('surface-view').onclick=()=>{
+  surface=!surface;
+  get('surface-view').setAttribute('aria-pressed',String(surface));
+  get('surface-view').textContent=surface?'Плоский вид':'Рельеф 3D';
+  get('geometry-label').textContent=surface?'Вращение мышью · колесо меняет масштаб':'Светлые линии — узлы колебания';
+  show();
+};
+plate.addEventListener('pointerdown',event=>{
+  if(!surface)return;
+  pointer=[event.clientX,event.clientY];
+  plate.setPointerCapture(event.pointerId);
+});
+plate.addEventListener('pointermove',event=>{
+  if(!pointer || !surface)return;
+  yaw+=(event.clientX-pointer[0])*.012;
+  slope=Math.min(1.47,Math.max(.12,slope+(event.clientY-pointer[1])*.012));
+  pointer=[event.clientX,event.clientY];plotSurface();
+});
+plate.addEventListener('lostpointercapture',()=>{pointer=null;});
+plate.addEventListener('wheel',event=>{
+  if(!surface)return;
+  event.preventDefault();
+  magnification=Math.min(1.8,Math.max(.7,magnification*Math.exp(-event.deltaY*.0015)));
+  plotSurface();
+},{passive:false});
+
+graph.addEventListener('pointermove',event=>{
+  const rect=graph.getBoundingClientRect();
+  const x=(event.clientX-rect.left)*graph.width/rect.width,y=(event.clientY-rect.top)*graph.height/rect.height;
+  let best=-1,distance=18;
+  points.forEach((p,i)=>{
+    const d=Math.hypot(x-p.position[0],y-p.position[1]);
+    if(d<distance){distance=d;best=i;}
+  });
+  if(best===pointed)return;
+  pointed=best;
+  const p=points[best];
+  get('node-info').textContent=p?'Мода '+best+' · глубина '+p.depth+' · амплитуда '+format.format(Math.hypot(...p.wave)):
+    'Размер — амплитуда · цвет — фаза';
+  if(data?.field)drawGraph(reference?data.control:data.field);
+});
+graph.addEventListener('pointerleave',()=>{
+  pointed=-1;get('node-info').textContent='Размер — амплитуда · цвет — фаза';
+  if(data?.field)drawGraph(reference?data.control:data.field);
+});
+get('pause').onclick=()=>{
+  paused=!paused;
+  get('pause').setAttribute('aria-pressed',String(paused));
+  get('pause').textContent=paused?'Продолжить просмотр':'Пауза просмотра';
+  get('status').textContent=paused?'Просмотр на паузе · расчёт продолжается':'Получаю состояние…';
+};
+get('toggle-view').onclick=()=>{
+  reference=!reference;
+  get('toggle-view').setAttribute('aria-pressed',String(reference));
+  get('toggle-view').textContent=reference?'Вернуться к растущему полю':'Контрольное поле';
+  show();
+};
+
+async function poll(){
+  if(!paused){
+    try{
+      const response=await fetch('/state.json',{cache:'no-store'});
+      if(!response.ok)throw Error('state');
+      const next=await response.json();
+      if(next.field?.metrics.tick && next.field.metrics.tick!==lastTick){
+        lastTick=next.field.metrics.tick;
+        const births=next.field.births;
+        birthAt=births.length>lastBirths?births.at(-1).port:-1;
+        lastBirths=births.length;
+        data=next;show();
+      }
+      if(next.field) get('status').textContent=next.offline?'Сохранённый кадр · расчёт остановлен':
+        next.kind==='cascade'&&!next.live?'Повтор сохранённых кадров':
+        next.trial_complete?'Проверка завершена · итоговый кадр':'● В эфире';
+    }catch{get('status').textContent='Связь с расчётом прервалась';}
+  }
+  setTimeout(poll,300);
+}
+poll();
+
+</script>
+</body>
+</html>

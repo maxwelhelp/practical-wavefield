@@ -1,0 +1,137 @@
+{
+  "dataset": "DPA_160MHz",
+  "data": {
+    "revision": "f91cad7405499ed6c61325e7d2304682b1c03ba4",
+    "sha256": {
+      "spec.json": "4e777ff275bd1b2676c5ffc6a34d3432b56aedb3ed78935734485f3f9c2f1e8b",
+      "train_input.csv": "3de4709bcb4e9e5c155c075ab8e210de3b8545f73a43edaf05885b41a849a9d1",
+      "train_output.csv": "e2d852dccac4f0db8934746f8c14aedb316edd5589c972d7a10d6dc85c0775c2",
+      "val_input.csv": "ad04f3f272d6974429c7a5b6ee6bbcca91c180157066a5994ae7bb5912053c97",
+      "val_output.csv": "efdfeb3d261a284024daa53378201917d1d7af96e128fa65a5c44c5266665c15",
+      "test_input.csv": "7fb259816af61b34ce6a966858787ca164fd1aed287fafa6005c91ae4abcd5fb",
+      "test_output.csv": "06eab1afc94c0ee3140cabc785ed1a81e7e3446d0a580aebc749c5853a1d07c5"
+    },
+    "scales": [
+      0.30536847109129883,
+      0.8912747381554137
+    ],
+    "count": {
+      "train": 294912,
+      "val": 98304,
+      "test": 98304
+    }
+  },
+  "warmup": 26,
+  "device": "cpu",
+  "torch_threads": 1,
+  "steps": 480,
+  "seeds": [
+    11,
+    31,
+    59
+  ],
+  "results": {
+    "linear": {
+      "test_nmse_db": -28.93445410127192,
+      "peak_nmse_db": -26.075441056842553,
+      "test_samples": 98278,
+      "peak_samples": 12167,
+      "inference_seconds": 0.01511033000133466,
+      "val_nmse_db": -29.025570634249945,
+      "parameters": 16,
+      "config": [
+        8,
+        0,
+        0
+      ],
+      "penalty": 1e-07
+    },
+    "polynomial_matched": {
+      "test_nmse_db": -38.76589267385807,
+      "peak_nmse_db": -41.54998389629494,
+      "test_samples": 98278,
+      "peak_samples": 12167,
+      "inference_seconds": 0.25165896900216467,
+      "val_nmse_db": -38.33856959057731,
+      "parameters": 148,
+      "config": [
+        8,
+        3,
+        1
+      ],
+      "penalty": 1e-07
+    },
+    "polynomial_full": {
+      "test_nmse_db": -39.25902055615314,
+      "peak_nmse_db": -42.23961424102707,
+      "test_samples": 98278,
+      "peak_samples": 12167,
+      "inference_seconds": 1.305611529005546,
+      "val_nmse_db": -38.79035123268047,
+      "parameters": 832,
+      "config": [
+        16,
+        4,
+        3
+      ],
+      "penalty": 1e-07
+    },
+    "WaveField": {
+      "runs": [
+        {
+          "seed": 11,
+          "test_nmse_db": -33.445973526885886,
+          "peak_nmse_db": -32.086174890564536,
+          "test_samples": 98278,
+          "peak_samples": 12167,
+          "inference_seconds": 0.3466581374996167,
+          "val_nmse_db": -33.43186652321306,
+          "parameters": 176,
+          "training_seconds": 14.808090147998882,
+          "no_synapses": -26.61540753076263,
+          "no_resonant_memory": -27.42304839282974
+        },
+        {
+          "seed": 31,
+          "test_nmse_db": -33.53876352634653,
+          "peak_nmse_db": -31.96032085051716,
+          "test_samples": 98278,
+          "peak_samples": 12167,
+          "inference_seconds": 0.34687534749900806,
+          "val_nmse_db": -33.5261014753799,
+          "parameters": 176,
+          "training_seconds": 14.566347982996376,
+          "no_synapses": -27.183276414553063,
+          "no_resonant_memory": -29.466018504389915
+        },
+        {
+          "seed": 59,
+          "test_nmse_db": -33.287305993858,
+          "peak_nmse_db": -31.719241717091478,
+          "test_samples": 98278,
+          "peak_samples": 12167,
+          "inference_seconds": 0.399142052501702,
+          "val_nmse_db": -33.279314907493664,
+          "parameters": 176,
+          "training_seconds": 14.658439921004174,
+          "no_synapses": -26.01696880089166,
+          "no_resonant_memory": -28.597643697137904
+        }
+      ],
+      "median": {
+        "test_nmse_db": -33.445973526885886,
+        "peak_nmse_db": -31.96032085051716,
+        "test_samples": 98278.0,
+        "peak_samples": 12167.0,
+        "inference_seconds": 0.34687534749900806,
+        "val_nmse_db": -33.43186652321306,
+        "parameters": 176.0,
+        "training_seconds": 14.658439921004174,
+        "no_synapses": -26.61540753076263,
+        "no_resonant_memory": -28.597643697137904
+      }
+    }
+  },
+  "task": "predict real measured output I/Q from present and past input I/Q",
+  "no_test_selection": true
+}

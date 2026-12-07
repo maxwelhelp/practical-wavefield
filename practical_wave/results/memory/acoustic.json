@@ -1,0 +1,681 @@
+{
+  "revision": "2b2c7c40d93a401feccf428247dcd2317431fdd6",
+  "archive_sha256": "2e4d92d86ec6856f4aef3c99f3f615dc1e2c755feaf1e3994d6435908c8e4f31",
+  "recordings": 2500,
+  "speakers": [
+    "george",
+    "jackson",
+    "nicolas",
+    "theo",
+    "yweweler"
+  ],
+  "episode_repeats": 12,
+  "cases": {
+    "1_shot_clean": {
+      "accuracy": {
+        "additive": {
+          "first": 0.7923333333333333,
+          "rewritten": 0.6111111111111112,
+          "untouched": 0.74
+        },
+        "delta": {
+          "first": 0.6623333333333333,
+          "rewritten": 0.8044444444444444,
+          "untouched": 0.5452380952380952
+        },
+        "lookup": {
+          "first": 0.627,
+          "rewritten": 0.6844444444444444,
+          "untouched": 0.5657142857142857
+        }
+      },
+      "query_counts": [
+        3000,
+        900,
+        2100
+      ],
+      "held_out_speakers": {
+        "george": {
+          "additive": {
+            "first": 0.6966666666666667,
+            "rewritten": 0.5277777777777778,
+            "untouched": 0.5928571428571429
+          },
+          "delta": {
+            "first": 0.515,
+            "rewritten": 0.75,
+            "untouched": 0.3523809523809524
+          },
+          "lookup": {
+            "first": 0.4716666666666667,
+            "rewritten": 0.5166666666666667,
+            "untouched": 0.3880952380952381
+          }
+        },
+        "jackson": {
+          "additive": {
+            "first": 0.89,
+            "rewritten": 0.6888888888888889,
+            "untouched": 0.8452380952380952
+          },
+          "delta": {
+            "first": 0.8216666666666667,
+            "rewritten": 0.8666666666666667,
+            "untouched": 0.7142857142857143
+          },
+          "lookup": {
+            "first": 0.8016666666666666,
+            "rewritten": 0.8388888888888889,
+            "untouched": 0.7619047619047619
+          }
+        },
+        "nicolas": {
+          "additive": {
+            "first": 0.675,
+            "rewritten": 0.4777777777777778,
+            "untouched": 0.6190476190476191
+          },
+          "delta": {
+            "first": 0.465,
+            "rewritten": 0.6833333333333333,
+            "untouched": 0.28809523809523807
+          },
+          "lookup": {
+            "first": 0.4216666666666667,
+            "rewritten": 0.4777777777777778,
+            "untouched": 0.3404761904761905
+          }
+        },
+        "theo": {
+          "additive": {
+            "first": 0.8866666666666667,
+            "rewritten": 0.6444444444444445,
+            "untouched": 0.8666666666666667
+          },
+          "delta": {
+            "first": 0.8283333333333334,
+            "rewritten": 0.8166666666666667,
+            "untouched": 0.7833333333333333
+          },
+          "lookup": {
+            "first": 0.8016666666666666,
+            "rewritten": 0.7388888888888889,
+            "untouched": 0.7642857142857142
+          }
+        },
+        "yweweler": {
+          "additive": {
+            "first": 0.8133333333333334,
+            "rewritten": 0.7166666666666667,
+            "untouched": 0.7761904761904762
+          },
+          "delta": {
+            "first": 0.6816666666666666,
+            "rewritten": 0.9055555555555556,
+            "untouched": 0.5880952380952381
+          },
+          "lookup": {
+            "first": 0.6383333333333333,
+            "rewritten": 0.85,
+            "untouched": 0.5738095238095238
+          }
+        }
+      }
+    },
+    "1_shot_10": {
+      "accuracy": {
+        "additive": {
+          "first": 0.44566666666666666,
+          "rewritten": 0.33444444444444443,
+          "untouched": 0.4142857142857143
+        },
+        "delta": {
+          "first": 0.37033333333333335,
+          "rewritten": 0.5177777777777778,
+          "untouched": 0.26904761904761904
+        },
+        "lookup": {
+          "first": 0.38166666666666665,
+          "rewritten": 0.3888888888888889,
+          "untouched": 0.34
+        }
+      },
+      "query_counts": [
+        3000,
+        900,
+        2100
+      ],
+      "held_out_speakers": {
+        "george": {
+          "additive": {
+            "first": 0.26166666666666666,
+            "rewritten": 0.3277777777777778,
+            "untouched": 0.2261904761904762
+          },
+          "delta": {
+            "first": 0.18333333333333332,
+            "rewritten": 0.3611111111111111,
+            "untouched": 0.05
+          },
+          "lookup": {
+            "first": 0.16,
+            "rewritten": 0.3333333333333333,
+            "untouched": 0.07857142857142857
+          }
+        },
+        "jackson": {
+          "additive": {
+            "first": 0.53,
+            "rewritten": 0.2777777777777778,
+            "untouched": 0.5214285714285715
+          },
+          "delta": {
+            "first": 0.4816666666666667,
+            "rewritten": 0.5277777777777778,
+            "untouched": 0.38333333333333336
+          },
+          "lookup": {
+            "first": 0.5266666666666666,
+            "rewritten": 0.4166666666666667,
+            "untouched": 0.5261904761904762
+          }
+        },
+        "nicolas": {
+          "additive": {
+            "first": 0.44166666666666665,
+            "rewritten": 0.32222222222222224,
+            "untouched": 0.3952380952380952
+          },
+          "delta": {
+            "first": 0.295,
+            "rewritten": 0.5444444444444444,
+            "untouched": 0.1261904761904762
+          },
+          "lookup": {
+            "first": 0.32166666666666666,
+            "rewritten": 0.37777777777777777,
+            "untouched": 0.2571428571428571
+          }
+        },
+        "theo": {
+          "additive": {
+            "first": 0.6166666666666667,
+            "rewritten": 0.4722222222222222,
+            "untouched": 0.5595238095238095
+          },
+          "delta": {
+            "first": 0.5633333333333334,
+            "rewritten": 0.6722222222222223,
+            "untouched": 0.4714285714285714
+          },
+          "lookup": {
+            "first": 0.5833333333333334,
+            "rewritten": 0.55,
+            "untouched": 0.5285714285714286
+          }
+        },
+        "yweweler": {
+          "additive": {
+            "first": 0.37833333333333335,
+            "rewritten": 0.2722222222222222,
+            "untouched": 0.36904761904761907
+          },
+          "delta": {
+            "first": 0.3283333333333333,
+            "rewritten": 0.48333333333333334,
+            "untouched": 0.3142857142857143
+          },
+          "lookup": {
+            "first": 0.31666666666666665,
+            "rewritten": 0.26666666666666666,
+            "untouched": 0.30952380952380953
+          }
+        }
+      }
+    },
+    "1_shot_0": {
+      "accuracy": {
+        "additive": {
+          "first": 0.19,
+          "rewritten": 0.15444444444444444,
+          "untouched": 0.16476190476190475
+        },
+        "delta": {
+          "first": 0.17133333333333334,
+          "rewritten": 0.30666666666666664,
+          "untouched": 0.09904761904761905
+        },
+        "lookup": {
+          "first": 0.13966666666666666,
+          "rewritten": 0.16555555555555557,
+          "untouched": 0.11142857142857143
+        }
+      },
+      "query_counts": [
+        3000,
+        900,
+        2100
+      ],
+      "held_out_speakers": {
+        "george": {
+          "additive": {
+            "first": 0.14,
+            "rewritten": 0.21666666666666667,
+            "untouched": 0.0880952380952381
+          },
+          "delta": {
+            "first": 0.12166666666666667,
+            "rewritten": 0.29444444444444445,
+            "untouched": 0.02142857142857143
+          },
+          "lookup": {
+            "first": 0.115,
+            "rewritten": 0.29444444444444445,
+            "untouched": 0.02619047619047619
+          }
+        },
+        "jackson": {
+          "additive": {
+            "first": 0.195,
+            "rewritten": 0.09444444444444444,
+            "untouched": 0.18333333333333332
+          },
+          "delta": {
+            "first": 0.19166666666666668,
+            "rewritten": 0.2777777777777778,
+            "untouched": 0.13333333333333333
+          },
+          "lookup": {
+            "first": 0.14,
+            "rewritten": 0.10555555555555556,
+            "untouched": 0.13095238095238096
+          }
+        },
+        "nicolas": {
+          "additive": {
+            "first": 0.24166666666666667,
+            "rewritten": 0.17222222222222222,
+            "untouched": 0.20238095238095238
+          },
+          "delta": {
+            "first": 0.19333333333333333,
+            "rewritten": 0.4388888888888889,
+            "untouched": 0.07142857142857142
+          },
+          "lookup": {
+            "first": 0.10833333333333334,
+            "rewritten": 0.12777777777777777,
+            "untouched": 0.10238095238095238
+          }
+        },
+        "theo": {
+          "additive": {
+            "first": 0.25166666666666665,
+            "rewritten": 0.24444444444444444,
+            "untouched": 0.2261904761904762
+          },
+          "delta": {
+            "first": 0.22333333333333333,
+            "rewritten": 0.37222222222222223,
+            "untouched": 0.1619047619047619
+          },
+          "lookup": {
+            "first": 0.225,
+            "rewritten": 0.25555555555555554,
+            "untouched": 0.19285714285714287
+          }
+        },
+        "yweweler": {
+          "additive": {
+            "first": 0.12166666666666667,
+            "rewritten": 0.044444444444444446,
+            "untouched": 0.12380952380952381
+          },
+          "delta": {
+            "first": 0.12666666666666668,
+            "rewritten": 0.15,
+            "untouched": 0.10714285714285714
+          },
+          "lookup": {
+            "first": 0.11,
+            "rewritten": 0.044444444444444446,
+            "untouched": 0.10476190476190476
+          }
+        }
+      }
+    },
+    "4_shot_clean": {
+      "accuracy": {
+        "additive": {
+          "first": 0.8383333333333334,
+          "rewritten": 0.6644444444444444,
+          "untouched": 0.8171428571428572
+        },
+        "delta": {
+          "first": 0.608,
+          "rewritten": 0.8555555555555555,
+          "untouched": 0.5028571428571429
+        },
+        "lookup": {
+          "first": 0.6286666666666667,
+          "rewritten": 0.8288888888888889,
+          "untouched": 0.5428571428571428
+        }
+      },
+      "query_counts": [
+        3000,
+        900,
+        2100
+      ],
+      "held_out_speakers": {
+        "george": {
+          "additive": {
+            "first": 0.7666666666666667,
+            "rewritten": 0.6388888888888888,
+            "untouched": 0.719047619047619
+          },
+          "delta": {
+            "first": 0.47,
+            "rewritten": 0.8388888888888889,
+            "untouched": 0.3142857142857143
+          },
+          "lookup": {
+            "first": 0.5016666666666667,
+            "rewritten": 0.7277777777777777,
+            "untouched": 0.3880952380952381
+          }
+        },
+        "jackson": {
+          "additive": {
+            "first": 0.93,
+            "rewritten": 0.7333333333333333,
+            "untouched": 0.9071428571428571
+          },
+          "delta": {
+            "first": 0.775,
+            "rewritten": 0.95,
+            "untouched": 0.7142857142857143
+          },
+          "lookup": {
+            "first": 0.79,
+            "rewritten": 0.9555555555555556,
+            "untouched": 0.75
+          }
+        },
+        "nicolas": {
+          "additive": {
+            "first": 0.7383333333333333,
+            "rewritten": 0.5944444444444444,
+            "untouched": 0.719047619047619
+          },
+          "delta": {
+            "first": 0.37166666666666665,
+            "rewritten": 0.6777777777777778,
+            "untouched": 0.21666666666666667
+          },
+          "lookup": {
+            "first": 0.43,
+            "rewritten": 0.6722222222222223,
+            "untouched": 0.319047619047619
+          }
+        },
+        "theo": {
+          "additive": {
+            "first": 0.9333333333333333,
+            "rewritten": 0.6388888888888888,
+            "untouched": 0.9428571428571428
+          },
+          "delta": {
+            "first": 0.7866666666666666,
+            "rewritten": 0.8833333333333333,
+            "untouched": 0.7357142857142858
+          },
+          "lookup": {
+            "first": 0.78,
+            "rewritten": 0.8888888888888888,
+            "untouched": 0.7119047619047619
+          }
+        },
+        "yweweler": {
+          "additive": {
+            "first": 0.8233333333333334,
+            "rewritten": 0.7166666666666667,
+            "untouched": 0.7976190476190477
+          },
+          "delta": {
+            "first": 0.6366666666666667,
+            "rewritten": 0.9277777777777778,
+            "untouched": 0.5333333333333333
+          },
+          "lookup": {
+            "first": 0.6416666666666667,
+            "rewritten": 0.9,
+            "untouched": 0.5452380952380952
+          }
+        }
+      }
+    },
+    "4_shot_10": {
+      "accuracy": {
+        "additive": {
+          "first": 0.49066666666666664,
+          "rewritten": 0.3811111111111111,
+          "untouched": 0.48238095238095235
+        },
+        "delta": {
+          "first": 0.30566666666666664,
+          "rewritten": 0.5988888888888889,
+          "untouched": 0.2180952380952381
+        },
+        "lookup": {
+          "first": 0.36866666666666664,
+          "rewritten": 0.53,
+          "untouched": 0.30904761904761907
+        }
+      },
+      "query_counts": [
+        3000,
+        900,
+        2100
+      ],
+      "held_out_speakers": {
+        "george": {
+          "additive": {
+            "first": 0.25666666666666665,
+            "rewritten": 0.25,
+            "untouched": 0.24523809523809523
+          },
+          "delta": {
+            "first": 0.16166666666666665,
+            "rewritten": 0.5277777777777778,
+            "untouched": 0.030952380952380953
+          },
+          "lookup": {
+            "first": 0.15666666666666668,
+            "rewritten": 0.4,
+            "untouched": 0.06190476190476191
+          }
+        },
+        "jackson": {
+          "additive": {
+            "first": 0.59,
+            "rewritten": 0.35,
+            "untouched": 0.6095238095238096
+          },
+          "delta": {
+            "first": 0.38166666666666665,
+            "rewritten": 0.5833333333333334,
+            "untouched": 0.3523809523809524
+          },
+          "lookup": {
+            "first": 0.52,
+            "rewritten": 0.55,
+            "untouched": 0.5380952380952381
+          }
+        },
+        "nicolas": {
+          "additive": {
+            "first": 0.5083333333333333,
+            "rewritten": 0.42777777777777776,
+            "untouched": 0.4714285714285714
+          },
+          "delta": {
+            "first": 0.21,
+            "rewritten": 0.5611111111111111,
+            "untouched": 0.0761904761904762
+          },
+          "lookup": {
+            "first": 0.33666666666666667,
+            "rewritten": 0.5222222222222223,
+            "untouched": 0.24285714285714285
+          }
+        },
+        "theo": {
+          "additive": {
+            "first": 0.6633333333333333,
+            "rewritten": 0.5611111111111111,
+            "untouched": 0.6452380952380953
+          },
+          "delta": {
+            "first": 0.5016666666666667,
+            "rewritten": 0.7111111111111111,
+            "untouched": 0.4380952380952381
+          },
+          "lookup": {
+            "first": 0.5666666666666667,
+            "rewritten": 0.7333333333333333,
+            "untouched": 0.4857142857142857
+          }
+        },
+        "yweweler": {
+          "additive": {
+            "first": 0.435,
+            "rewritten": 0.31666666666666665,
+            "untouched": 0.44047619047619047
+          },
+          "delta": {
+            "first": 0.2733333333333333,
+            "rewritten": 0.6111111111111112,
+            "untouched": 0.19285714285714287
+          },
+          "lookup": {
+            "first": 0.2633333333333333,
+            "rewritten": 0.4444444444444444,
+            "untouched": 0.21666666666666667
+          }
+        }
+      }
+    },
+    "4_shot_0": {
+      "accuracy": {
+        "additive": {
+          "first": 0.187,
+          "rewritten": 0.13111111111111112,
+          "untouched": 0.18714285714285714
+        },
+        "delta": {
+          "first": 0.15133333333333332,
+          "rewritten": 0.3811111111111111,
+          "untouched": 0.06857142857142857
+        },
+        "lookup": {
+          "first": 0.14966666666666667,
+          "rewritten": 0.2588888888888889,
+          "untouched": 0.10380952380952381
+        }
+      },
+      "query_counts": [
+        3000,
+        900,
+        2100
+      ],
+      "held_out_speakers": {
+        "george": {
+          "additive": {
+            "first": 0.135,
+            "rewritten": 0.15555555555555556,
+            "untouched": 0.11904761904761904
+          },
+          "delta": {
+            "first": 0.12833333333333333,
+            "rewritten": 0.4,
+            "untouched": 0.011904761904761904
+          },
+          "lookup": {
+            "first": 0.115,
+            "rewritten": 0.35555555555555557,
+            "untouched": 0.014285714285714285
+          }
+        },
+        "jackson": {
+          "additive": {
+            "first": 0.185,
+            "rewritten": 0.1,
+            "untouched": 0.17857142857142858
+          },
+          "delta": {
+            "first": 0.15666666666666668,
+            "rewritten": 0.31666666666666665,
+            "untouched": 0.11428571428571428
+          },
+          "lookup": {
+            "first": 0.14833333333333334,
+            "rewritten": 0.18333333333333332,
+            "untouched": 0.1523809523809524
+          }
+        },
+        "nicolas": {
+          "additive": {
+            "first": 0.2633333333333333,
+            "rewritten": 0.1388888888888889,
+            "untouched": 0.27380952380952384
+          },
+          "delta": {
+            "first": 0.15666666666666668,
+            "rewritten": 0.45555555555555555,
+            "untouched": 0.023809523809523808
+          },
+          "lookup": {
+            "first": 0.16666666666666666,
+            "rewritten": 0.17777777777777778,
+            "untouched": 0.1261904761904762
+          }
+        },
+        "theo": {
+          "additive": {
+            "first": 0.24,
+            "rewritten": 0.21666666666666667,
+            "untouched": 0.24047619047619048
+          },
+          "delta": {
+            "first": 0.20666666666666667,
+            "rewritten": 0.3888888888888889,
+            "untouched": 0.1357142857142857
+          },
+          "lookup": {
+            "first": 0.21333333333333335,
+            "rewritten": 0.3388888888888889,
+            "untouched": 0.15476190476190477
+          }
+        },
+        "yweweler": {
+          "additive": {
+            "first": 0.11166666666666666,
+            "rewritten": 0.044444444444444446,
+            "untouched": 0.12380952380952381
+          },
+          "delta": {
+            "first": 0.10833333333333334,
+            "rewritten": 0.34444444444444444,
+            "untouched": 0.05714285714285714
+          },
+          "lookup": {
+            "first": 0.105,
+            "rewritten": 0.2388888888888889,
+            "untouched": 0.07142857142857142
+          }
+        }
+      }
+    }
+  }
+}

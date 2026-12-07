@@ -1,0 +1,84 @@
+{
+  "seed": 11,
+  "limit_db": 0.2,
+  "active_mixing_ports": 2,
+  "active_propagating_modes": 4,
+  "effective_parameters": 64,
+  "test_nmse_db": -32.134072154011584,
+  "peak_nmse_db": -36.97632738040724,
+  "test_samples": 19636,
+  "peak_samples": 1887,
+  "inference_seconds": 0.004182310996839078,
+  "selection": [
+    {
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "val_nmse_db": -32.2687600375534
+    },
+    {
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "val_nmse_db": -32.264510801808285
+    },
+    {
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "val_nmse_db": -32.26148839587657
+    },
+    {
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "val_nmse_db": -32.256232180155926
+    },
+    {
+      "active": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "val_nmse_db": -32.2495296207451
+    },
+    {
+      "active": [
+        1,
+        2,
+        7
+      ],
+      "val_nmse_db": -32.23936462634499
+    },
+    {
+      "active": [
+        1,
+        2
+      ],
+      "val_nmse_db": -32.18949196995667
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "device": "Tesla P40",
+  "release": {
+    "leaky_release": 1.0,
+    "bistable_release": 1.0
+  },
+  "cases": {
+    "stationary_dropouts": {
+      "direct": {
+        "accuracy": 0.7297453880310059,
+        "dropout_accuracy": 0.13455256819725037,
+        "visible_switch_accuracy": null
+      },
+      "leaky": {
+        "accuracy": 1.0,
+        "dropout_accuracy": 0.9999999403953552,
+        "visible_switch_accuracy": null
+      },
+      "leaky_release": {
+        "accuracy": 0.9998071193695068,
+        "dropout_accuracy": 0.9999999403953552,
+        "visible_switch_accuracy": null
+      },
+      "bistable": {
+        "accuracy": 1.0,
+        "dropout_accuracy": 0.9999999403953552,
+        "visible_switch_accuracy": null
+      },
+      "bistable_release": {
+        "accuracy": 1.0,
+        "dropout_accuracy": 0.9999999403953552,
+        "visible_switch_accuracy": null
+      }
+    },
+    "abrupt_visible_switch": {
+      "direct": {
+        "accuracy": 0.9812886118888855,
+        "dropout_accuracy": null,
+        "visible_switch_accuracy": 0.9826388955116272
+      },
+      "leaky": {
+        "accuracy": 0.9394290447235107,
+        "dropout_accuracy": null,
+        "visible_switch_accuracy": 0.456597238779068
+      },
+      "leaky_release": {
+        "accuracy": 0.9886188507080078,
+        "dropout_accuracy": null,
+        "visible_switch_accuracy": 0.9010416865348816
+      },
+      "bistable": {
+        "accuracy": 0.5974151492118835,
+        "dropout_accuracy": null,
+        "visible_switch_accuracy": 0.1649305522441864
+      },
+      "bistable_release": {
+        "accuracy": 0.9861111044883728,
+        "dropout_accuracy": null,
+        "visible_switch_accuracy": 0.8767361044883728
+      }
+    },
+    "switch_and_dropouts": {
+      "direct": {
+        "accuracy": 0.7370756268501282,
+        "dropout_accuracy": 0.15153494477272034,
+        "visible_switch_accuracy": 0.9769821166992188
+      },
+      "leaky": {
+        "accuracy": 0.9064428806304932,
+        "dropout_accuracy": 0.8367080092430115,
+        "visible_switch_accuracy": 0.45012786984443665
+      },
+      "leaky_release": {
+        "accuracy": 0.957561731338501,
+        "dropout_accuracy": 0.8902677893638611,
+        "visible_switch_accuracy": 0.8900255560874939
+      },
+      "bistable": {
+        "accuracy": 0.5748456716537476,
+        "dropout_accuracy": 0.5173089504241943,
+        "visible_switch_accuracy": 0.12787723541259766
+      },
+      "bistable_release": {
+        "accuracy": 0.9510030746459961,
+        "dropout_accuracy": 0.8837360739707947,
+        "visible_switch_accuracy": 0.8414322137832642
+      }
+    },
+    "noisy_switch_and_dropouts": {
+      "direct": {
+        "accuracy": 0.5005787014961243,
+        "dropout_accuracy": 0.15153494477272034,
+        "visible_switch_accuracy": 0.6317135691642761
+      },
+      "leaky": {
+        "accuracy": 0.7602237462997437,
+        "dropout_accuracy": 0.7067276239395142,
+        "visible_switch_accuracy": 0.29923272132873535
+      },
+      "leaky_release": {
+        "accuracy": 0.7912808656692505,
+        "dropout_accuracy": 0.7452645301818848,
+        "visible_switch_accuracy": 0.44501277804374695
+      },
+      "bistable": {
+        "accuracy": 0.4513888955116272,
+        "dropout_accuracy": 0.40561723709106445,
+        "visible_switch_accuracy": 0.06649616360664368
+      },
+      "bistable_release": {
+        "accuracy": 0.7438271641731262,
+        "dropout_accuracy": 0.6956237554550171,
+        "visible_switch_accuracy": 0.30946290493011475
+      }
+    }
+  }
+}

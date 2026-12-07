@@ -1,0 +1,12 @@
+{
+  "delta": {
+    "examples": 48,
+    "max_logit_error": 8.58306884765625e-06,
+    "max_state_error": 1.043081283569336e-07
+  },
+  "gated": {
+    "examples": 48,
+    "max_logit_error": 2.6702880859375e-05,
+    "max_state_error": 4.470348358154297e-07
+  }
+}

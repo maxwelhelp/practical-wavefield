@@ -1,0 +1,1492 @@
+{
+  "episodes": 24,
+  "training_steps": 100,
+  "encoder_seeds": [
+    11,
+    31,
+    59
+  ],
+  "named_query_counts": [
+    "first",
+    "rewritten",
+    "untouched"
+  ],
+  "overwrite": {
+    "32": {
+      "16": {
+        "frozen": {
+          "accuracy": {
+            "first": 0.0026041666666666665,
+            "rewritten": 0.0,
+            "untouched": 0.003472222222222222
+          },
+          "query_counts": [
+            2304,
+            576,
+            1728
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 2359296,
+            "synapse_updates": 0,
+            "decay_scales": 147456,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.01709131396637531,
+          "digital_max_error": null
+        },
+        "additive": {
+          "accuracy": {
+            "first": 0.9787326388888888,
+            "rewritten": 0.5243055555555556,
+            "untouched": 0.9276620370370371
+          },
+          "query_counts": [
+            2304,
+            576,
+            1728
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 2359296,
+            "synapse_updates": 1474560,
+            "decay_scales": 1622016,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.02583699500246439,
+          "digital_max_error": null
+        },
+        "delta": {
+          "accuracy": {
+            "first": 0.6167534722222222,
+            "rewritten": 0.9965277777777778,
+            "untouched": 0.44907407407407407
+          },
+          "query_counts": [
+            2304,
+            576,
+            1728
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 3833856,
+            "synapse_updates": 1474560,
+            "decay_scales": 1622016,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.029759355005808175,
+          "digital_max_error": 1.1270951119217139e-15
+        }
+      },
+      "32": {
+        "frozen": {
+          "accuracy": {
+            "first": 0.0026041666666666665,
+            "rewritten": 0.0,
+            "untouched": 0.003472222222222222
+          },
+          "query_counts": [
+            2304,
+            576,
+            1728
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 4718592,
+            "synapse_updates": 0,
+            "decay_scales": 147456,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.021317967992217746,
+          "digital_max_error": null
+        },
+        "additive": {
+          "accuracy": {
+            "first": 1.0,
+            "rewritten": 0.5833333333333334,
+            "untouched": 0.9976851851851852
+          },
+          "query_counts": [
+            2304,
+            576,
+            1728
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 4718592,
+            "synapse_updates": 2949120,
+            "decay_scales": 3096576,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.03881848599849036,
+          "digital_max_error": null
+        },
+        "delta": {
+          "accuracy": {
+            "first": 0.9639756944444444,
+            "rewritten": 1.0,
+            "untouched": 0.9311342592592593
+          },
+          "query_counts": [
+            2304,
+            576,
+            1728
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 7667712,
+            "synapse_updates": 2949120,
+            "decay_scales": 3096576,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.04647274501621723,
+          "digital_max_error": 1.171343045159538e-15
+        }
+      },
+      "64": {
+        "frozen": {
+          "accuracy": {
+            "first": 0.0026041666666666665,
+            "rewritten": 0.0,
+            "untouched": 0.003472222222222222
+          },
+          "query_counts": [
+            2304,
+            576,
+            1728
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 9437184,
+            "synapse_updates": 0,
+            "decay_scales": 147456,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.03717851600958966,
+          "digital_max_error": null
+        },
+        "additive": {
+          "accuracy": {
+            "first": 1.0,
+            "rewritten": 0.6163194444444444,
+            "untouched": 1.0
+          },
+          "query_counts": [
+            2304,
+            576,
+            1728
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 9437184,
+            "synapse_updates": 5898240,
+            "decay_scales": 6045696,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.07483139899704838,
+          "digital_max_error": null
+        },
+        "delta": {
+          "accuracy": {
+            "first": 1.0,
+            "rewritten": 1.0,
+            "untouched": 0.9988425925925926
+          },
+          "query_counts": [
+            2304,
+            576,
+            1728
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 15335424,
+            "synapse_updates": 5898240,
+            "decay_scales": 6045696,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.09045685501769185,
+          "digital_max_error": 1.0069767205451572e-15
+        }
+      },
+      "learned_16": {
+        "delta": {
+          "accuracy": {
+            "first": 0.6510416666666666,
+            "rewritten": 0.9913194444444444,
+            "untouched": 0.4774305555555556
+          },
+          "query_counts": [
+            2304,
+            576,
+            1728
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 3833856,
+            "synapse_updates": 1474560,
+            "decay_scales": 1622016,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.031100535990844946,
+          "digital_max_error": 1.1567783389051904e-15
+        }
+      }
+    },
+    "64": {
+      "16": {
+        "frozen": {
+          "accuracy": {
+            "first": 0.0006510416666666666,
+            "rewritten": 0.0026041666666666665,
+            "untouched": 0.0008680555555555555
+          },
+          "query_counts": [
+            4608,
+            1152,
+            3456
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 4718592,
+            "synapse_updates": 0,
+            "decay_scales": 294912,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.024406343000009656,
+          "digital_max_error": null
+        },
+        "additive": {
+          "accuracy": {
+            "first": 0.759765625,
+            "rewritten": 0.4357638888888889,
+            "untouched": 0.6044560185185185
+          },
+          "query_counts": [
+            4608,
+            1152,
+            3456
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 4718592,
+            "synapse_updates": 2949120,
+            "decay_scales": 3244032,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.042900441971141845,
+          "digital_max_error": null
+        },
+        "delta": {
+          "accuracy": {
+            "first": 0.3057725694444444,
+            "rewritten": 0.9184027777777778,
+            "untouched": 0.10445601851851852
+          },
+          "query_counts": [
+            4608,
+            1152,
+            3456
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 7667712,
+            "synapse_updates": 2949120,
+            "decay_scales": 3244032,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.051084374012134504,
+          "digital_max_error": 1.2821941930836976e-15
+        }
+      },
+      "32": {
+        "frozen": {
+          "accuracy": {
+            "first": 0.0006510416666666666,
+            "rewritten": 0.0026041666666666665,
+            "untouched": 0.0008680555555555555
+          },
+          "query_counts": [
+            4608,
+            1152,
+            3456
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 9437184,
+            "synapse_updates": 0,
+            "decay_scales": 294912,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.038102809005067684,
+          "digital_max_error": null
+        },
+        "additive": {
+          "accuracy": {
+            "first": 0.9806857638888888,
+            "rewritten": 0.5833333333333334,
+            "untouched": 0.9386574074074074
+          },
+          "query_counts": [
+            4608,
+            1152,
+            3456
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 9437184,
+            "synapse_updates": 5898240,
+            "decay_scales": 6193152,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.07182467799430015,
+          "digital_max_error": null
+        },
+        "delta": {
+          "accuracy": {
+            "first": 0.6334635416666666,
+            "rewritten": 0.9956597222222222,
+            "untouched": 0.4681712962962963
+          },
+          "query_counts": [
+            4608,
+            1152,
+            3456
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 15335424,
+            "synapse_updates": 5898240,
+            "decay_scales": 6193152,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.08956649402534822,
+          "digital_max_error": 1.3660283756631093e-15
+        }
+      },
+      "64": {
+        "frozen": {
+          "accuracy": {
+            "first": 0.0006510416666666666,
+            "rewritten": 0.0026041666666666665,
+            "untouched": 0.0008680555555555555
+          },
+          "query_counts": [
+            4608,
+            1152,
+            3456
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 18874368,
+            "synapse_updates": 0,
+            "decay_scales": 294912,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.05587885601562448,
+          "digital_max_error": null
+        },
+        "additive": {
+          "accuracy": {
+            "first": 1.0,
+            "rewritten": 0.6475694444444444,
+            "untouched": 0.9985532407407407
+          },
+          "query_counts": [
+            4608,
+            1152,
+            3456
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 18874368,
+            "synapse_updates": 11796480,
+            "decay_scales": 12091392,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.12367858796642395,
+          "digital_max_error": null
+        },
+        "delta": {
+          "accuracy": {
+            "first": 0.9748263888888888,
+            "rewritten": 1.0,
+            "untouched": 0.9403935185185185
+          },
+          "query_counts": [
+            4608,
+            1152,
+            3456
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 30670848,
+            "synapse_updates": 11796480,
+            "decay_scales": 12091392,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.14993155503179878,
+          "digital_max_error": 1.397735073462211e-15
+        }
+      },
+      "learned_16": {
+        "delta": {
+          "accuracy": {
+            "first": 0.3179253472222222,
+            "rewritten": 0.9322916666666666,
+            "untouched": 0.1111111111111111
+          },
+          "query_counts": [
+            4608,
+            1152,
+            3456
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 7667712,
+            "synapse_updates": 2949120,
+            "decay_scales": 3244032,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.05193883000174537,
+          "digital_max_error": 1.3780300886286245e-15
+        }
+      }
+    },
+    "128": {
+      "16": {
+        "frozen": {
+          "accuracy": {
+            "first": 0.0022786458333333335,
+            "rewritten": 0.0013020833333333333,
+            "untouched": 0.0026041666666666665
+          },
+          "query_counts": [
+            9216,
+            2304,
+            6912
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 9437184,
+            "synapse_updates": 0,
+            "decay_scales": 589824,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.04100965499674203,
+          "digital_max_error": null
+        },
+        "additive": {
+          "accuracy": {
+            "first": 0.3524305555555556,
+            "rewritten": 0.2808159722222222,
+            "untouched": 0.24406828703703703
+          },
+          "query_counts": [
+            9216,
+            2304,
+            6912
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 9437184,
+            "synapse_updates": 5898240,
+            "decay_scales": 6488064,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.07612900303502101,
+          "digital_max_error": null
+        },
+        "delta": {
+          "accuracy": {
+            "first": 0.15733506944444445,
+            "rewritten": 0.6032986111111112,
+            "untouched": 0.0078125
+          },
+          "query_counts": [
+            9216,
+            2304,
+            6912
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 15335424,
+            "synapse_updates": 5898240,
+            "decay_scales": 6488064,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.09125571503682295,
+          "digital_max_error": 1.8414234733859504e-15
+        }
+      },
+      "32": {
+        "frozen": {
+          "accuracy": {
+            "first": 0.0022786458333333335,
+            "rewritten": 0.0013020833333333333,
+            "untouched": 0.0026041666666666665
+          },
+          "query_counts": [
+            9216,
+            2304,
+            6912
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 18874368,
+            "synapse_updates": 0,
+            "decay_scales": 589824,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.06013086999882944,
+          "digital_max_error": null
+        },
+        "additive": {
+          "accuracy": {
+            "first": 0.7562934027777778,
+            "rewritten": 0.5078125,
+            "untouched": 0.5907118055555556
+          },
+          "query_counts": [
+            9216,
+            2304,
+            6912
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 18874368,
+            "synapse_updates": 11796480,
+            "decay_scales": 12386304,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.12952405599935446,
+          "digital_max_error": null
+        },
+        "delta": {
+          "accuracy": {
+            "first": 0.3153211805555556,
+            "rewritten": 0.9444444444444444,
+            "untouched": 0.08709490740740741
+          },
+          "query_counts": [
+            9216,
+            2304,
+            6912
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 30670848,
+            "synapse_updates": 11796480,
+            "decay_scales": 12386304,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.1603306929973769,
+          "digital_max_error": 1.852151834203272e-15
+        }
+      },
+      "64": {
+        "frozen": {
+          "accuracy": {
+            "first": 0.0022786458333333335,
+            "rewritten": 0.0013020833333333333,
+            "untouched": 0.0026041666666666665
+          },
+          "query_counts": [
+            9216,
+            2304,
+            6912
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 37748736,
+            "synapse_updates": 0,
+            "decay_scales": 589824,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.09884509196854196,
+          "digital_max_error": null
+        },
+        "additive": {
+          "accuracy": {
+            "first": 0.9820963541666666,
+            "rewritten": 0.6393229166666666,
+            "untouched": 0.9377893518518519
+          },
+          "query_counts": [
+            9216,
+            2304,
+            6912
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 37748736,
+            "synapse_updates": 23592960,
+            "decay_scales": 24182784,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.23481846698268782,
+          "digital_max_error": null
+        },
+        "delta": {
+          "accuracy": {
+            "first": 0.6404079861111112,
+            "rewritten": 1.0,
+            "untouched": 0.44921875
+          },
+          "query_counts": [
+            9216,
+            2304,
+            6912
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 61341696,
+            "synapse_updates": 23592960,
+            "decay_scales": 24182784,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.28939791200537,
+          "digital_max_error": 1.7860880045179793e-15
+        }
+      },
+      "learned_16": {
+        "delta": {
+          "accuracy": {
+            "first": 0.16178385416666666,
+            "rewritten": 0.6267361111111112,
+            "untouched": 0.006655092592592593
+          },
+          "query_counts": [
+            9216,
+            2304,
+            6912
+          ],
+          "route_accuracy": 1.0,
+          "operations": {
+            "read_complex_mac": 15335424,
+            "synapse_updates": 5898240,
+            "decay_scales": 6488064,
+            "pilot_projections": 0,
+            "resonator_steps": 0
+          },
+          "field_seconds": 0.09215556405251846,
+          "digital_max_error": 1.7295671533279254e-15
+        }
+      }
+    }
+  },
+  "routing": {
+    "32_clean": {
+      "dense": {
+        "accuracy": {
+          "first": 0.9991319444444444,
+          "rewritten": 1.0,
+          "untouched": 0.9976851851851852
+        },
+        "query_counts": [
+          2304,
+          576,
+          1728
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 21823488,
+          "synapse_updates": 2949120,
+          "decay_scales": 3538944,
+          "pilot_projections": 33408,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.08645557901036227,
+        "digital_max_error": null
+      },
+      "stateless": {
+        "accuracy": {
+          "first": 1.0,
+          "rewritten": 1.0,
+          "untouched": 1.0
+        },
+        "query_counts": [
+          2304,
+          576,
+          1728
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 7667712,
+          "synapse_updates": 2949120,
+          "decay_scales": 3096576,
+          "pilot_projections": 33408,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.04754734398738947,
+        "digital_max_error": 1.8554763185194854e-15
+      },
+      "bistable": {
+        "accuracy": {
+          "first": 1.0,
+          "rewritten": 1.0,
+          "untouched": 1.0
+        },
+        "query_counts": [
+          2304,
+          576,
+          1728
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 7667712,
+          "synapse_updates": 2949120,
+          "decay_scales": 3096576,
+          "pilot_projections": 33408,
+          "resonator_steps": 33408
+        },
+        "field_seconds": 0.048291650993633084,
+        "digital_max_error": 1.8554763185194854e-15
+      },
+      "bistable_full": {
+        "accuracy": {
+          "first": 1.0,
+          "rewritten": 1.0,
+          "untouched": 1.0
+        },
+        "query_counts": [
+          2304,
+          576,
+          1728
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 21823488,
+          "synapse_updates": 2949120,
+          "decay_scales": 3538944,
+          "pilot_projections": 33408,
+          "resonator_steps": 33408
+        },
+        "field_seconds": 0.08325126999261556,
+        "digital_max_error": 1.8554763185194854e-15
+      },
+      "unpumped": {
+        "accuracy": {
+          "first": 1.0,
+          "rewritten": 1.0,
+          "untouched": 1.0
+        },
+        "query_counts": [
+          2304,
+          576,
+          1728
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 7667712,
+          "synapse_updates": 2949120,
+          "decay_scales": 3096576,
+          "pilot_projections": 33408,
+          "resonator_steps": 33408
+        },
+        "field_seconds": 0.049279853992629796,
+        "digital_max_error": 1.8554763185194854e-15
+      }
+    },
+    "32_noisy_pilot": {
+      "dense": {
+        "accuracy": {
+          "first": 0.9991319444444444,
+          "rewritten": 1.0,
+          "untouched": 0.9976851851851852
+        },
+        "query_counts": [
+          2304,
+          576,
+          1728
+        ],
+        "route_accuracy": 0.78125,
+        "operations": {
+          "read_complex_mac": 21823488,
+          "synapse_updates": 2949120,
+          "decay_scales": 3538944,
+          "pilot_projections": 33408,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.08614966400637059,
+        "digital_max_error": null
+      },
+      "stateless": {
+        "accuracy": {
+          "first": 1.0,
+          "rewritten": 0.5677083333333334,
+          "untouched": 0.5607638888888888
+        },
+        "query_counts": [
+          2304,
+          576,
+          1728
+        ],
+        "route_accuracy": 0.78125,
+        "operations": {
+          "read_complex_mac": 7667712,
+          "synapse_updates": 2949120,
+          "decay_scales": 3096576,
+          "pilot_projections": 33408,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.04988350702478783,
+        "digital_max_error": 1.809921059717315e-15
+      },
+      "bistable": {
+        "accuracy": {
+          "first": 1.0,
+          "rewritten": 1.0,
+          "untouched": 1.0
+        },
+        "query_counts": [
+          2304,
+          576,
+          1728
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 7667712,
+          "synapse_updates": 2949120,
+          "decay_scales": 3096576,
+          "pilot_projections": 33408,
+          "resonator_steps": 33408
+        },
+        "field_seconds": 0.05015868203918217,
+        "digital_max_error": 1.8421423837505906e-15
+      },
+      "bistable_full": {
+        "accuracy": {
+          "first": 1.0,
+          "rewritten": 1.0,
+          "untouched": 1.0
+        },
+        "query_counts": [
+          2304,
+          576,
+          1728
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 21823488,
+          "synapse_updates": 2949120,
+          "decay_scales": 3538944,
+          "pilot_projections": 33408,
+          "resonator_steps": 33408
+        },
+        "field_seconds": 0.08493363801972009,
+        "digital_max_error": 1.8421423837505906e-15
+      },
+      "unpumped": {
+        "accuracy": {
+          "first": 1.0,
+          "rewritten": 0.8697916666666666,
+          "untouched": 0.8697916666666666
+        },
+        "query_counts": [
+          2304,
+          576,
+          1728
+        ],
+        "route_accuracy": 0.9348958333333334,
+        "operations": {
+          "read_complex_mac": 7667712,
+          "synapse_updates": 2949120,
+          "decay_scales": 3096576,
+          "pilot_projections": 33408,
+          "resonator_steps": 33408
+        },
+        "field_seconds": 0.052595701010432094,
+        "digital_max_error": 1.8421423837505906e-15
+      }
+    },
+    "64_clean": {
+      "dense": {
+        "accuracy": {
+          "first": 0.9346788194444444,
+          "rewritten": 0.9956597222222222,
+          "untouched": 0.8897569444444444
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 43646976,
+          "synapse_updates": 5898240,
+          "decay_scales": 7077888,
+          "pilot_projections": 63360,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.15813337397412397,
+        "digital_max_error": null
+      },
+      "stateless": {
+        "accuracy": {
+          "first": 0.9995659722222222,
+          "rewritten": 1.0,
+          "untouched": 0.9968171296296297
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 15335424,
+          "synapse_updates": 5898240,
+          "decay_scales": 6193152,
+          "pilot_projections": 63360,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.08836514100403292,
+        "digital_max_error": 2.474024647463536e-15
+      },
+      "bistable": {
+        "accuracy": {
+          "first": 0.9995659722222222,
+          "rewritten": 1.0,
+          "untouched": 0.9968171296296297
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 15335424,
+          "synapse_updates": 5898240,
+          "decay_scales": 6193152,
+          "pilot_projections": 63360,
+          "resonator_steps": 63360
+        },
+        "field_seconds": 0.08952340798714431,
+        "digital_max_error": 2.474024647463536e-15
+      },
+      "bistable_full": {
+        "accuracy": {
+          "first": 0.9995659722222222,
+          "rewritten": 1.0,
+          "untouched": 0.9968171296296297
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 43646976,
+          "synapse_updates": 5898240,
+          "decay_scales": 7077888,
+          "pilot_projections": 63360,
+          "resonator_steps": 63360
+        },
+        "field_seconds": 0.156239458003256,
+        "digital_max_error": 2.474024647463536e-15
+      },
+      "unpumped": {
+        "accuracy": {
+          "first": 0.9995659722222222,
+          "rewritten": 1.0,
+          "untouched": 0.9968171296296297
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 15335424,
+          "synapse_updates": 5898240,
+          "decay_scales": 6193152,
+          "pilot_projections": 63360,
+          "resonator_steps": 63360
+        },
+        "field_seconds": 0.08872225000231992,
+        "digital_max_error": 2.474024647463536e-15
+      }
+    },
+    "64_noisy_pilot": {
+      "dense": {
+        "accuracy": {
+          "first": 0.9346788194444444,
+          "rewritten": 0.9956597222222222,
+          "untouched": 0.8897569444444444
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 0.7805989583333334,
+        "operations": {
+          "read_complex_mac": 43646976,
+          "synapse_updates": 5898240,
+          "decay_scales": 7077888,
+          "pilot_projections": 63360,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.16124751902680146,
+        "digital_max_error": null
+      },
+      "stateless": {
+        "accuracy": {
+          "first": 0.9995659722222222,
+          "rewritten": 0.6015625,
+          "untouched": 0.546875
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 0.7805989583333334,
+        "operations": {
+          "read_complex_mac": 15335424,
+          "synapse_updates": 5898240,
+          "decay_scales": 6193152,
+          "pilot_projections": 63360,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.08721650800725911,
+        "digital_max_error": 2.2617388278240567e-15
+      },
+      "bistable": {
+        "accuracy": {
+          "first": 0.9995659722222222,
+          "rewritten": 1.0,
+          "untouched": 0.9968171296296297
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 15335424,
+          "synapse_updates": 5898240,
+          "decay_scales": 6193152,
+          "pilot_projections": 63360,
+          "resonator_steps": 63360
+        },
+        "field_seconds": 0.08862976698583225,
+        "digital_max_error": 2.458562818082821e-15
+      },
+      "bistable_full": {
+        "accuracy": {
+          "first": 0.9995659722222222,
+          "rewritten": 1.0,
+          "untouched": 0.9968171296296297
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 43646976,
+          "synapse_updates": 5898240,
+          "decay_scales": 7077888,
+          "pilot_projections": 63360,
+          "resonator_steps": 63360
+        },
+        "field_seconds": 0.15890589998161886,
+        "digital_max_error": 2.458562818082821e-15
+      },
+      "unpumped": {
+        "accuracy": {
+          "first": 0.9995659722222222,
+          "rewritten": 0.9322916666666666,
+          "untouched": 0.9325810185185185
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 0.9671223958333334,
+        "operations": {
+          "read_complex_mac": 15335424,
+          "synapse_updates": 5898240,
+          "decay_scales": 6193152,
+          "pilot_projections": 63360,
+          "resonator_steps": 63360
+        },
+        "field_seconds": 0.08892115697381087,
+        "digital_max_error": 2.458562818082821e-15
+      }
+    },
+    "64_unannounced_switch": {
+      "dense": {
+        "accuracy": {
+          "first": 0.9346788194444444,
+          "rewritten": 0.9956597222222222,
+          "untouched": 0.8897569444444444
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 0.7454427083333334,
+        "operations": {
+          "read_complex_mac": 43646976,
+          "synapse_updates": 5898240,
+          "decay_scales": 7077888,
+          "pilot_projections": 63360,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.15943656802846817,
+        "digital_max_error": null
+      },
+      "stateless": {
+        "accuracy": {
+          "first": 0.9995659722222222,
+          "rewritten": 0.46875,
+          "untouched": 0.4976851851851852
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 0.7454427083333334,
+        "operations": {
+          "read_complex_mac": 15335424,
+          "synapse_updates": 5898240,
+          "decay_scales": 6193152,
+          "pilot_projections": 63360,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.08625254301296081,
+        "digital_max_error": 2.4224194408800202e-15
+      },
+      "bistable": {
+        "accuracy": {
+          "first": 0.9995659722222222,
+          "rewritten": 0.7630208333333334,
+          "untouched": 0.7178819444444444
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 0.865234375,
+        "operations": {
+          "read_complex_mac": 15335424,
+          "synapse_updates": 5898240,
+          "decay_scales": 6193152,
+          "pilot_projections": 63360,
+          "resonator_steps": 63360
+        },
+        "field_seconds": 0.08827469301468227,
+        "digital_max_error": 2.4285038241582417e-15
+      },
+      "bistable_full": {
+        "accuracy": {
+          "first": 0.9995659722222222,
+          "rewritten": 0.7630208333333334,
+          "untouched": 0.7178819444444444
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 0.865234375,
+        "operations": {
+          "read_complex_mac": 43646976,
+          "synapse_updates": 5898240,
+          "decay_scales": 7077888,
+          "pilot_projections": 63360,
+          "resonator_steps": 63360
+        },
+        "field_seconds": 0.1560441119945608,
+        "digital_max_error": 2.4285038241582417e-15
+      },
+      "unpumped": {
+        "accuracy": {
+          "first": 0.9995659722222222,
+          "rewritten": 0.7890625,
+          "untouched": 0.7690972222222222
+        },
+        "query_counts": [
+          4608,
+          1152,
+          3456
+        ],
+        "route_accuracy": 0.8876953125,
+        "operations": {
+          "read_complex_mac": 15335424,
+          "synapse_updates": 5898240,
+          "decay_scales": 6193152,
+          "pilot_projections": 63360,
+          "resonator_steps": 63360
+        },
+        "field_seconds": 0.08959311195940245,
+        "digital_max_error": 2.4285038241582417e-15
+      }
+    },
+    "128_clean": {
+      "dense": {
+        "accuracy": {
+          "first": 0.5822482638888888,
+          "rewritten": 0.9522569444444444,
+          "untouched": 0.3844039351851852
+        },
+        "query_counts": [
+          9216,
+          2304,
+          6912
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 87293952,
+          "synapse_updates": 11796480,
+          "decay_scales": 14155776,
+          "pilot_projections": 123264,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.3288055130033172,
+        "digital_max_error": null
+      },
+      "stateless": {
+        "accuracy": {
+          "first": 0.9575737847222222,
+          "rewritten": 1.0,
+          "untouched": 0.9000289351851852
+        },
+        "query_counts": [
+          9216,
+          2304,
+          6912
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 30670848,
+          "synapse_updates": 11796480,
+          "decay_scales": 12386304,
+          "pilot_projections": 123264,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.16982654899038607,
+        "digital_max_error": 3.0808688933348094e-15
+      },
+      "bistable": {
+        "accuracy": {
+          "first": 0.9575737847222222,
+          "rewritten": 1.0,
+          "untouched": 0.9000289351851852
+        },
+        "query_counts": [
+          9216,
+          2304,
+          6912
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 30670848,
+          "synapse_updates": 11796480,
+          "decay_scales": 12386304,
+          "pilot_projections": 123264,
+          "resonator_steps": 123264
+        },
+        "field_seconds": 0.1732028160331538,
+        "digital_max_error": 3.0808688933348094e-15
+      },
+      "bistable_full": {
+        "accuracy": {
+          "first": 0.9575737847222222,
+          "rewritten": 1.0,
+          "untouched": 0.9000289351851852
+        },
+        "query_counts": [
+          9216,
+          2304,
+          6912
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 87293952,
+          "synapse_updates": 11796480,
+          "decay_scales": 14155776,
+          "pilot_projections": 123264,
+          "resonator_steps": 123264
+        },
+        "field_seconds": 0.312983455020003,
+        "digital_max_error": 3.0808688933348094e-15
+      },
+      "unpumped": {
+        "accuracy": {
+          "first": 0.9575737847222222,
+          "rewritten": 1.0,
+          "untouched": 0.9000289351851852
+        },
+        "query_counts": [
+          9216,
+          2304,
+          6912
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 30670848,
+          "synapse_updates": 11796480,
+          "decay_scales": 12386304,
+          "pilot_projections": 123264,
+          "resonator_steps": 123264
+        },
+        "field_seconds": 0.17621701199823292,
+        "digital_max_error": 3.0808688933348094e-15
+      }
+    },
+    "128_noisy_pilot": {
+      "dense": {
+        "accuracy": {
+          "first": 0.5822482638888888,
+          "rewritten": 0.9522569444444444,
+          "untouched": 0.3844039351851852
+        },
+        "query_counts": [
+          9216,
+          2304,
+          6912
+        ],
+        "route_accuracy": 0.7755533854166666,
+        "operations": {
+          "read_complex_mac": 87293952,
+          "synapse_updates": 11796480,
+          "decay_scales": 14155776,
+          "pilot_projections": 123264,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.3012231590182637,
+        "digital_max_error": null
+      },
+      "stateless": {
+        "accuracy": {
+          "first": 0.9575737847222222,
+          "rewritten": 0.5438368055555556,
+          "untouched": 0.49927662037037035
+        },
+        "query_counts": [
+          9216,
+          2304,
+          6912
+        ],
+        "route_accuracy": 0.7755533854166666,
+        "operations": {
+          "read_complex_mac": 30670848,
+          "synapse_updates": 11796480,
+          "decay_scales": 12386304,
+          "pilot_projections": 123264,
+          "resonator_steps": 0
+        },
+        "field_seconds": 0.16298045105941128,
+        "digital_max_error": 3.102702181489483e-15
+      },
+      "bistable": {
+        "accuracy": {
+          "first": 0.9575737847222222,
+          "rewritten": 1.0,
+          "untouched": 0.9000289351851852
+        },
+        "query_counts": [
+          9216,
+          2304,
+          6912
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 30670848,
+          "synapse_updates": 11796480,
+          "decay_scales": 12386304,
+          "pilot_projections": 123264,
+          "resonator_steps": 123264
+        },
+        "field_seconds": 0.16228579301969148,
+        "digital_max_error": 3.102702181489483e-15
+      },
+      "bistable_full": {
+        "accuracy": {
+          "first": 0.9575737847222222,
+          "rewritten": 1.0,
+          "untouched": 0.9000289351851852
+        },
+        "query_counts": [
+          9216,
+          2304,
+          6912
+        ],
+        "route_accuracy": 1.0,
+        "operations": {
+          "read_complex_mac": 87293952,
+          "synapse_updates": 11796480,
+          "decay_scales": 14155776,
+          "pilot_projections": 123264,
+          "resonator_steps": 123264
+        },
+        "field_seconds": 0.29998478101333603,
+        "digital_max_error": 3.102702181489483e-15
+      },
+      "unpumped": {
+        "accuracy": {
+          "first": 0.9575737847222222,
+          "rewritten": 0.9765625,
+          "untouched": 0.8771701388888888
+        },
+        "query_counts": [
+          9216,
+          2304,
+          6912
+        ],
+        "route_accuracy": 0.9874674479166666,
+        "operations": {
+          "read_complex_mac": 30670848,
+          "synapse_updates": 11796480,
+          "decay_scales": 12386304,
+          "pilot_projections": 123264,
+          "resonator_steps": 123264
+        },
+        "field_seconds": 0.16453556100168498,
+        "digital_max_error": 3.102702181489483e-15
+      }
+    }
+  }
+}

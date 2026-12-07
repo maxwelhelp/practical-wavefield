@@ -1,0 +1,81 @@
+{
+  "ports": [
+    {
+      "seed": 11,
+      "parameters": 176,
+      "calibration_seconds": 4.268995897000423,
+      "regularization": 1e-08,
+      "val_nmse_db": -36.827875535802455,
+      "test_nmse_db": -37.1115597002906,
+      "peak_nmse_db": -36.44648134876541,
+      "test_samples": 98278,
+      "peak_samples": 12167,
+      "inference_seconds": 0.05147339800168993
+    },
+    {
+      "seed": 31,
+      "parameters": 176,
+      "calibration_seconds": 4.3834896229964215,
+      "regularization": 1e-08,
+      "val_nmse_db": -36.55079095639795,
+      "test_nmse_db": -36.80855379518265,
+      "peak_nmse_db": -35.889010197508135,
+      "test_samples": 98278,
+      "peak_samples": 12167,
+      "inference_seconds": 0.05110089300433174
+    },
+    {
+      "seed": 59,
+      "parameters": 176,
+      "calibration_seconds": 4.196596205001697,
+      "regularization": 1e-08,
+      "val_nmse_db": -35.74907319406642,
+      "test_nmse_db": -35.940220125141245,
+      "peak_nmse_db": -34.42961367761426,
+      "test_samples": 98278,
+      "peak_samples": 12167,
+      "inference_seconds": 0.04987107049964834
+    }
+  ],
+  "baselines": {
+    "linear": {
+      "real_parameters": 16,
+      "config": [
+        8,
+        0,
+        0
+      ],
+      "test_nmse_db": -28.934453728445384,
+      "peak_nmse_db": -26.075443767063394,
+      "test_samples": 98278,
+      "peak_samples": 12167,
+      "inference_seconds": 0.004609328494552756
+    },
+    "polynomial_matched": {
+      "real_parameters": 148,
+      "config": [
+        8,
+        3,
+        1
+      ],
+      "test_nmse_db": -38.76589999647709,
+      "peak_nmse_db": -41.5499968853203,
+      "test_samples": 98278,
+      "peak_samples": 12167,
+      "inference_seconds": 0.040041604999714764
+    },
+    "polynomial_full": {
+      "real_parameters": 832,
+      "config": [
+        16,
+        4,
+        3
+      ],
+      "test_nmse_db": -39.25901531877075,
+      "peak_nmse_db": -42.23960676677682,
+      "test_samples": 98278,
+      "peak_samples": 12167,
+      "inference_seconds": 0.22538549499950022
+    }
+  }
+}

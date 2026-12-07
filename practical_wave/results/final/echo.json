@@ -1,0 +1,126 @@
+{
+  "steps": 150,
+  "test_count": 768,
+  "rows": {
+    "11": {
+      "gradient_relative_error": 2.1523148355039544e-06,
+      "hidden_gradient_norm": 0.1973749517843925,
+      "forward_max_difference": 2.406123684184358e-06,
+      "trained_max_weight_difference": 1.8682621846788372e-06,
+      "comparisons": {
+        "cuda_echo": {
+          "held_out_accuracy": 1.0,
+          "shifted_accuracy": 0.9388020833333334,
+          "held_out_mean_true_port_power": 0.008337821811437607,
+          "mean_port_power_hidden_muted": 0.0,
+          "fit_seconds": 4.8135443640001085
+        },
+        "backprop": {
+          "held_out_accuracy": 1.0,
+          "shifted_accuracy": 0.9388020833333334,
+          "held_out_mean_true_port_power": 0.008337839506566525,
+          "mean_port_power_hidden_muted": 0.0,
+          "fit_seconds": 3.248918171999776
+        },
+        "cuda_echo_frozen_hidden": {
+          "held_out_accuracy": 1.0,
+          "shifted_accuracy": 0.9309895833333334,
+          "held_out_mean_true_port_power": 0.008076958358287811,
+          "mean_port_power_hidden_muted": 0.0,
+          "fit_seconds": 5.563073960000111
+        },
+        "untrained": {
+          "held_out_accuracy": 0.05859375,
+          "shifted_accuracy": 0.12760416666666666,
+          "held_out_mean_true_port_power": 0.007037804927676916,
+          "mean_port_power_hidden_muted": 0.0,
+          "fit_seconds": null
+        },
+        "fixed_matched": {
+          "held_out_accuracy": 1.0,
+          "shifted_accuracy": 0.9296875
+        }
+      }
+    },
+    "31": {
+      "gradient_relative_error": 1.7291177286658838e-06,
+      "hidden_gradient_norm": 0.1084070679234627,
+      "forward_max_difference": 3.4391942481670768e-06,
+      "trained_max_weight_difference": 3.862970439853786e-06,
+      "comparisons": {
+        "cuda_echo": {
+          "held_out_accuracy": 1.0,
+          "shifted_accuracy": 0.94140625,
+          "held_out_mean_true_port_power": 0.008448786102235317,
+          "mean_port_power_hidden_muted": 0.0,
+          "fit_seconds": 4.801722476999885
+        },
+        "backprop": {
+          "held_out_accuracy": 1.0,
+          "shifted_accuracy": 0.94140625,
+          "held_out_mean_true_port_power": 0.008448806591331959,
+          "mean_port_power_hidden_muted": 0.0,
+          "fit_seconds": 3.2974357830000827
+        },
+        "cuda_echo_frozen_hidden": {
+          "held_out_accuracy": 1.0,
+          "shifted_accuracy": 0.9401041666666666,
+          "held_out_mean_true_port_power": 0.008266166783869267,
+          "mean_port_power_hidden_muted": 0.0,
+          "fit_seconds": 4.879806642999938
+        },
+        "untrained": {
+          "held_out_accuracy": 0.25,
+          "shifted_accuracy": 0.25390625,
+          "held_out_mean_true_port_power": 0.009822458028793335,
+          "mean_port_power_hidden_muted": 0.0,
+          "fit_seconds": null
+        },
+        "fixed_matched": {
+          "held_out_accuracy": 1.0,
+          "shifted_accuracy": 0.9322916666666666
+        }
+      }
+    },
+    "59": {
+      "gradient_relative_error": 1.8507639425059245e-06,
+      "hidden_gradient_norm": 0.12919560023355725,
+      "forward_max_difference": 2.7450315152055538e-06,
+      "trained_max_weight_difference": 2.0981844711664976e-06,
+      "comparisons": {
+        "cuda_echo": {
+          "held_out_accuracy": 1.0,
+          "shifted_accuracy": 0.9322916666666666,
+          "held_out_mean_true_port_power": 0.00808652862906456,
+          "mean_port_power_hidden_muted": 0.0,
+          "fit_seconds": 4.825632069999983
+        },
+        "backprop": {
+          "held_out_accuracy": 1.0,
+          "shifted_accuracy": 0.9322916666666666,
+          "held_out_mean_true_port_power": 0.008086550049483776,
+          "mean_port_power_hidden_muted": 0.0,
+          "fit_seconds": 3.2238222349999432
+        },
+        "cuda_echo_frozen_hidden": {
+          "held_out_accuracy": 0.9583333333333334,
+          "shifted_accuracy": 0.9075520833333334,
+          "held_out_mean_true_port_power": 0.004791534040123224,
+          "mean_port_power_hidden_muted": 0.0,
+          "fit_seconds": 4.796746061000022
+        },
+        "untrained": {
+          "held_out_accuracy": 0.25,
+          "shifted_accuracy": 0.24739583333333334,
+          "held_out_mean_true_port_power": 0.010846517980098724,
+          "mean_port_power_hidden_muted": 0.0,
+          "fit_seconds": null
+        },
+        "fixed_matched": {
+          "held_out_accuracy": 1.0,
+          "shifted_accuracy": 0.91796875
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "16_1": {
+    "dense_us": 49.65800007994403,
+    "structured_us": 53.28999986886629,
+    "dense": {
+      "probe_complex_mac": 512
+    },
+    "structured": {
+      "probe_butterflies": 80
+    }
+  },
+  "16_16": {
+    "dense_us": 77.52500005153706,
+    "structured_us": 79.69050011524814,
+    "dense": {
+      "probe_complex_mac": 8192
+    },
+    "structured": {
+      "probe_butterflies": 1280
+    }
+  },
+  "16_256": {
+    "dense_us": 377.638500140165,
+    "structured_us": 353.8574999311095,
+    "dense": {
+      "probe_complex_mac": 131072
+    },
+    "structured": {
+      "probe_butterflies": 20480
+    }
+  },
+  "64_1": {
+    "dense_us": 110.3859997328982,
+    "structured_us": 87.12849989933602,
+    "dense": {
+      "probe_complex_mac": 8192
+    },
+    "structured": {
+      "probe_butterflies": 448
+    }
+  },
+  "64_16": {
+    "dense_us": 260.16349988822185,
+    "structured_us": 142.6889998583647,
+    "dense": {
+      "probe_complex_mac": 131072
+    },
+    "structured": {
+      "probe_butterflies": 7168
+    }
+  },
+  "64_256": {
+    "dense_us": 2525.1575000311277,
+    "structured_us": 1302.5285002186138,
+    "dense": {
+      "probe_complex_mac": 2097152
+    },
+    "structured": {
+      "probe_butterflies": 114688
+    }
+  }
+}

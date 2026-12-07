@@ -1,0 +1,346 @@
+{
+  "chosen": {
+    "field_fast": "matched_margin_normalized",
+    "field_echo": "route_margin"
+  },
+  "selection_scores": {
+    "matched_margin": 0.611693930817975,
+    "matched_margin_normalized": 0.622789634946893,
+    "matched_pump": 0.6124405649567781,
+    "matched_pump_normalized": 0.6124405649567781,
+    "route_margin": 0.5839115415784256,
+    "route_margin_normalized": 0.5478126518378209,
+    "route_pump": 0.5486379995046515,
+    "route_pump_normalized": 0.5467180035642993
+  },
+  "test": {
+    "field_fast": [
+      {
+        "condition": "nominal",
+        "seconds": 0.001630335000299965,
+        "events": 346,
+        "updates": 0.75,
+        "kept": 0.5694444444444444,
+        "wrong_writes": 7,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 54016,
+          "probe_complex_mac": 11072
+        }
+      },
+      {
+        "condition": "phase",
+        "seconds": 0.0016438150000794849,
+        "events": 332,
+        "updates": 0.5416666666666666,
+        "kept": 0.7361111111111112,
+        "wrong_writes": 7,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 50832,
+          "probe_complex_mac": 10624
+        }
+      },
+      {
+        "condition": "quiet",
+        "seconds": 0.002012512999954197,
+        "events": 334,
+        "updates": 0.625,
+        "kept": 0.5833333333333334,
+        "wrong_writes": 4,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 50528,
+          "probe_complex_mac": 10688
+        }
+      },
+      {
+        "condition": "nominal",
+        "seconds": 0.001604773000053683,
+        "events": 336,
+        "updates": 0.75,
+        "kept": 0.5277777777777778,
+        "wrong_writes": 9,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 53168,
+          "probe_complex_mac": 10752
+        }
+      },
+      {
+        "condition": "phase",
+        "seconds": 0.001599883999915619,
+        "events": 346,
+        "updates": 0.625,
+        "kept": 0.6111111111111112,
+        "wrong_writes": 10,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 52960,
+          "probe_complex_mac": 11072
+        }
+      },
+      {
+        "condition": "quiet",
+        "seconds": 0.0015846569999666826,
+        "events": 342,
+        "updates": 0.8333333333333334,
+        "kept": 0.5416666666666666,
+        "wrong_writes": 6,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 52704,
+          "probe_complex_mac": 10944
+        }
+      },
+      {
+        "condition": "nominal",
+        "seconds": 0.0015766259998599708,
+        "events": 328,
+        "updates": 0.5833333333333334,
+        "kept": 0.6527777777777778,
+        "wrong_writes": 2,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 51024,
+          "probe_complex_mac": 10496
+        }
+      },
+      {
+        "condition": "phase",
+        "seconds": 0.0016875350002010236,
+        "events": 344,
+        "updates": 0.7916666666666666,
+        "kept": 0.6388888888888888,
+        "wrong_writes": 4,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 51888,
+          "probe_complex_mac": 11008
+        }
+      },
+      {
+        "condition": "quiet",
+        "seconds": 0.0015456849996553501,
+        "events": 334,
+        "updates": 0.6666666666666666,
+        "kept": 0.6388888888888888,
+        "wrong_writes": 8,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 52384,
+          "probe_complex_mac": 10688
+        }
+      },
+      {
+        "condition": "nominal",
+        "seconds": 0.00162844899978154,
+        "events": 336,
+        "updates": 0.7083333333333334,
+        "kept": 0.6111111111111112,
+        "wrong_writes": 3,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 51328,
+          "probe_complex_mac": 10752
+        }
+      },
+      {
+        "condition": "phase",
+        "seconds": 0.002049600000191276,
+        "events": 338,
+        "updates": 0.7083333333333334,
+        "kept": 0.4583333333333333,
+        "wrong_writes": 9,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 52928,
+          "probe_complex_mac": 10816
+        }
+      },
+      {
+        "condition": "quiet",
+        "seconds": 0.0015502960000048915,
+        "events": 338,
+        "updates": 0.6666666666666666,
+        "kept": 0.5416666666666666,
+        "wrong_writes": 8,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 52176,
+          "probe_complex_mac": 10816
+        }
+      }
+    ],
+    "field_echo": [
+      {
+        "condition": "nominal",
+        "seconds": 0.07909927799983052,
+        "events": 346,
+        "updates": 0.7916666666666666,
+        "kept": 0.5138888888888888,
+        "wrong_writes": 10,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 54016,
+          "probe_hamiltonian_shears": 2712640,
+          "probe_modal_rotations": 406896
+        }
+      },
+      {
+        "condition": "phase",
+        "seconds": 0.07361028200011788,
+        "events": 332,
+        "updates": 0.5,
+        "kept": 0.6388888888888888,
+        "wrong_writes": 8,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 50848,
+          "probe_hamiltonian_shears": 2602880,
+          "probe_modal_rotations": 390432
+        }
+      },
+      {
+        "condition": "quiet",
+        "seconds": 0.0730984060000992,
+        "events": 334,
+        "updates": 0.5416666666666666,
+        "kept": 0.5277777777777778,
+        "wrong_writes": 5,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 50256,
+          "probe_hamiltonian_shears": 2618560,
+          "probe_modal_rotations": 392784
+        }
+      },
+      {
+        "condition": "nominal",
+        "seconds": 0.07172893300003125,
+        "events": 336,
+        "updates": 0.75,
+        "kept": 0.4166666666666667,
+        "wrong_writes": 9,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 52896,
+          "probe_hamiltonian_shears": 2634240,
+          "probe_modal_rotations": 395136
+        }
+      },
+      {
+        "condition": "phase",
+        "seconds": 0.0753838639998321,
+        "events": 346,
+        "updates": 0.625,
+        "kept": 0.5555555555555556,
+        "wrong_writes": 10,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 52144,
+          "probe_hamiltonian_shears": 2712640,
+          "probe_modal_rotations": 406896
+        }
+      },
+      {
+        "condition": "quiet",
+        "seconds": 0.07737828800009083,
+        "events": 342,
+        "updates": 0.6666666666666666,
+        "kept": 0.5138888888888888,
+        "wrong_writes": 6,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 52160,
+          "probe_hamiltonian_shears": 2681280,
+          "probe_modal_rotations": 402192
+        }
+      },
+      {
+        "condition": "nominal",
+        "seconds": 0.07223305699972116,
+        "events": 328,
+        "updates": 0.7083333333333334,
+        "kept": 0.5694444444444444,
+        "wrong_writes": 7,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 51840,
+          "probe_hamiltonian_shears": 2571520,
+          "probe_modal_rotations": 385728
+        }
+      },
+      {
+        "condition": "phase",
+        "seconds": 0.07504792100007762,
+        "events": 344,
+        "updates": 0.875,
+        "kept": 0.5555555555555556,
+        "wrong_writes": 3,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 51072,
+          "probe_hamiltonian_shears": 2696960,
+          "probe_modal_rotations": 404544
+        }
+      },
+      {
+        "condition": "quiet",
+        "seconds": 0.07425723400001516,
+        "events": 334,
+        "updates": 0.6666666666666666,
+        "kept": 0.5833333333333334,
+        "wrong_writes": 10,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 52928,
+          "probe_hamiltonian_shears": 2618560,
+          "probe_modal_rotations": 392784
+        }
+      },
+      {
+        "condition": "nominal",
+        "seconds": 0.07320421700023871,
+        "events": 336,
+        "updates": 0.75,
+        "kept": 0.4861111111111111,
+        "wrong_writes": 8,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 52144,
+          "probe_hamiltonian_shears": 2634240,
+          "probe_modal_rotations": 395136
+        }
+      },
+      {
+        "condition": "phase",
+        "seconds": 0.07505741899967688,
+        "events": 338,
+        "updates": 0.5416666666666666,
+        "kept": 0.4861111111111111,
+        "wrong_writes": 8,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 52368,
+          "probe_hamiltonian_shears": 2649920,
+          "probe_modal_rotations": 397488
+        }
+      },
+      {
+        "condition": "quiet",
+        "seconds": 0.0764684490000036,
+        "events": 338,
+        "updates": 0.75,
+        "kept": 0.5138888888888888,
+        "wrong_writes": 8,
+        "state_bytes": 33368,
+        "cost": {
+          "covariance_mac": 52176,
+          "probe_hamiltonian_shears": 2649920,
+          "probe_modal_rotations": 397488
+        }
+      }
+    ]
+  }
+}
