@@ -1,0 +1,210 @@
+{
+  "device": "Tesla P40",
+  "batch": 4,
+  "runs": {
+    "1000": {
+      "fp32": {
+        "seconds": 0.13292456499948457,
+        "extra_torch_peak_bytes": 2048,
+        "input_bytes": 16000,
+        "local_bytes_per_thread": 1792,
+        "reconstruction_max": 0.0003976017178501934,
+        "reconstruction_median": 0.00023523515847045928,
+        "worst_interval_relative": 0.0003976017178501934,
+        "gradient_norm": 2.7858903408050537,
+        "anchor_bytes": 0,
+        "finite": true,
+        "finite_difference_max": 0.0023668408393859863,
+        "gradient_error_against_fp64_anchor": 0.0014510575976825486
+      },
+      "fp64": {
+        "seconds": 0.19991349699921557,
+        "extra_torch_peak_bytes": 2048,
+        "input_bytes": 32000,
+        "local_bytes_per_thread": 3584,
+        "reconstruction_max": 6.892534900484862e-13,
+        "reconstruction_median": 2.519551820272542e-13,
+        "worst_interval_relative": 6.892534900484862e-13,
+        "gradient_norm": 2.783725978569652,
+        "anchor_bytes": 0,
+        "finite": true,
+        "finite_difference_max": 4.307712886397752e-08,
+        "gradient_error_against_fp64_anchor": 8.945818181667778e-13
+      },
+      "fp32_anchor512": {
+        "seconds": 0.1299890130003405,
+        "extra_torch_peak_bytes": 2560,
+        "input_bytes": 16000,
+        "local_bytes_per_thread": 1792,
+        "reconstruction_max": 0.0001339094014838338,
+        "reconstruction_median": 8.641038584755734e-05,
+        "worst_interval_relative": 0.0001339094014838338,
+        "gradient_norm": 2.7849738597869873,
+        "anchor_bytes": 448,
+        "finite": true,
+        "finite_difference_max": 0.0009974241256713867,
+        "gradient_error_against_fp64_anchor": 0.0007294852983738897
+      },
+      "fp64_anchor512": {
+        "seconds": 0.1854396030003045,
+        "extra_torch_peak_bytes": 3072,
+        "input_bytes": 32000,
+        "local_bytes_per_thread": 3584,
+        "reconstruction_max": 1.4156507990167774e-13,
+        "reconstruction_median": 9.109039799646514e-14,
+        "worst_interval_relative": 1.5231175416820664e-13,
+        "gradient_norm": 2.7837259785688464,
+        "anchor_bytes": 896,
+        "finite": true,
+        "finite_difference_max": 4.3078995148881916e-08,
+        "gradient_error_against_fp64_anchor": 0.0
+      },
+      "gru": {
+        "oom": true,
+        "error": "cuDNN error: CUDNN_STATUS_INTERNAL_ERROR_HOST_ALLOCATION_FAILED",
+        "input_bytes": 16000
+      },
+      "checkpointed_diagonal_ssm": {
+        "seconds": 0.13804109200009407,
+        "extra_torch_peak_bytes": 1483264,
+        "input_bytes": 16000
+      }
+    },
+    "10000": {
+      "fp32": {
+        "seconds": 1.459064252000644,
+        "extra_torch_peak_bytes": 2048,
+        "input_bytes": 160000,
+        "local_bytes_per_thread": 1792,
+        "reconstruction_max": 0.025646697729825974,
+        "reconstruction_median": 0.02277953177690506,
+        "worst_interval_relative": 0.025646697729825974,
+        "gradient_norm": 749.3311767578125,
+        "anchor_bytes": 0,
+        "finite": true,
+        "finite_difference_max": null,
+        "gradient_error_against_fp64_anchor": 0.0356600545328347
+      },
+      "fp64": {
+        "seconds": 1.903150961999927,
+        "extra_torch_peak_bytes": 2048,
+        "input_bytes": 320000,
+        "local_bytes_per_thread": 3584,
+        "reconstruction_max": 2.2714588866701403e-10,
+        "reconstruction_median": 3.3316591907724505e-11,
+        "worst_interval_relative": 2.2714588866701403e-10,
+        "gradient_norm": 750.343732430109,
+        "anchor_bytes": 0,
+        "finite": true,
+        "finite_difference_max": null,
+        "gradient_error_against_fp64_anchor": 3.5564237345954626e-10
+      },
+      "fp32_anchor512": {
+        "seconds": 1.3114228129998082,
+        "extra_torch_peak_bytes": 6656,
+        "input_bytes": 160000,
+        "local_bytes_per_thread": 1792,
+        "reconstruction_max": 7.133125473046675e-05,
+        "reconstruction_median": 4.9656529881758615e-05,
+        "worst_interval_relative": 0.00012062228779541329,
+        "gradient_norm": 742.9281005859375,
+        "anchor_bytes": 4480,
+        "finite": true,
+        "finite_difference_max": null,
+        "gradient_error_against_fp64_anchor": 0.01075835099773956
+      },
+      "fp64_anchor512": {
+        "seconds": 1.6863693020004575,
+        "extra_torch_peak_bytes": 11264,
+        "input_bytes": 320000,
+        "local_bytes_per_thread": 3584,
+        "reconstruction_max": 1.4133196988044405e-13,
+        "reconstruction_median": 4.944315154803087e-14,
+        "worst_interval_relative": 1.6298372431386795e-13,
+        "gradient_norm": 750.3437322706293,
+        "anchor_bytes": 8960,
+        "finite": true,
+        "finite_difference_max": null,
+        "gradient_error_against_fp64_anchor": 0.0
+      },
+      "gru": {
+        "oom": true,
+        "error": "cuDNN error: CUDNN_STATUS_INTERNAL_ERROR_HOST_ALLOCATION_FAILED",
+        "input_bytes": 160000
+      },
+      "checkpointed_diagonal_ssm": {
+        "seconds": 0.1702948740003194,
+        "extra_torch_peak_bytes": 1540096,
+        "input_bytes": 160000
+      }
+    },
+    "100000": {
+      "fp32": {
+        "seconds": 12.473686102000102,
+        "extra_torch_peak_bytes": 2048,
+        "input_bytes": 1600000,
+        "local_bytes_per_thread": 1792,
+        "reconstruction_max": 1.688660740852356,
+        "reconstruction_median": 1.6115093231201172,
+        "worst_interval_relative": 1.688660740852356,
+        "gradient_norm": 6995046805012480.0,
+        "anchor_bytes": 0,
+        "finite": true,
+        "finite_difference_max": null,
+        "gradient_error_against_fp64_anchor": 1.0000003107284763
+      },
+      "fp64": {
+        "seconds": 17.94743334800023,
+        "extra_torch_peak_bytes": 2048,
+        "input_bytes": 3200000,
+        "local_bytes_per_thread": 3584,
+        "reconstruction_max": 1.7827864148915131,
+        "reconstruction_median": 0.004860564550460592,
+        "worst_interval_relative": 1.7827864148915131,
+        "gradient_norm": 3.649894035194193e+17,
+        "anchor_bytes": 0,
+        "finite": true,
+        "finite_difference_max": null,
+        "gradient_error_against_fp64_anchor": 0.9999954363887276
+      },
+      "fp32_anchor512": {
+        "seconds": 12.196740734999366,
+        "extra_torch_peak_bytes": 46080,
+        "input_bytes": 1600000,
+        "local_bytes_per_thread": 1792,
+        "reconstruction_max": 0.00020253087859600782,
+        "reconstruction_median": 6.755944923497736e-05,
+        "worst_interval_relative": 0.0002942135324701667,
+        "gradient_norm": Infinity,
+        "anchor_bytes": 43904,
+        "finite": true,
+        "finite_difference_max": null,
+        "gradient_error_against_fp64_anchor": 5.447965532231768
+      },
+      "fp64_anchor512": {
+        "seconds": 17.425836485000218,
+        "extra_torch_peak_bytes": 90112,
+        "input_bytes": 3200000,
+        "local_bytes_per_thread": 3584,
+        "reconstruction_max": 1.779667661872542e-13,
+        "reconstruction_median": 6.628955988480917e-14,
+        "worst_interval_relative": 5.543982015200601e-13,
+        "gradient_norm": 1.0689006774950124e+20,
+        "anchor_bytes": 87808,
+        "finite": true,
+        "finite_difference_max": null,
+        "gradient_error_against_fp64_anchor": 0.0
+      },
+      "gru": {
+        "oom": true,
+        "error": "cuDNN error: CUDNN_STATUS_INTERNAL_ERROR_HOST_ALLOCATION_FAILED",
+        "input_bytes": 1600000
+      },
+      "checkpointed_diagonal_ssm": {
+        "seconds": 1.0543403199999375,
+        "extra_torch_peak_bytes": 1630208,
+        "input_bytes": 1600000
+      }
+    }
+  }
+}

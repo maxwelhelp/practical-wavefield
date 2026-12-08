@@ -43,6 +43,12 @@ python -m unittest discover -s tests
 
 Также доступны исследования [волновой памяти](practical_wave/reports/MEMORY.md), [маршрутизации по контексту](practical_wave/reports/CONTENT_ROUTING.md), [фазовых линз](practical_wave/reports/PHASE_LENS.md), [ёмкости и защищённой записи](practical_wave/reports/RESIDUAL_MEMORY.md), [гамильтонова эха](WAVE_ECHO_REPORT.md) и [моделирования RF-усилителей](practical_wave/README.md).
 
+## Последние результаты на GPU
+
+На перезаписи 128 пар при бюджете до 3 984 байт суперпозиция HRR дала 28,52% по последним значениям и 19,19% по нетронутым. Независимые гейты записи и забывания дали 41,47% и 13,85%, Gated DeltaNet — 70,02% и 12,58%. Проверены пять сидов на 12 операторах. В отдельном тесте с наблюдаемым контекстом адресная таблица вернула 100% значений при 1 040 байтах. [Результаты перезаписи и команды](practical_wave/wavefield_release/REBINDING.md)
+
+На SHD обучаемые дробные задержки подняли точность с 71,60% до 73,41% на трёх сидах. Чистое FP32-эхо прошло проверку восстановления траектории на 1 000 шагов и вышло за допуск на 10 000. [HRR, CUDA-эхо и задержки](practical_wave/wavefield_release/RESEARCH.md) · [Гид по проекту](practical_wave/HANDOFF.md)
+
 ## Структура репозитория
 
 - [`practical_wave/wavefield_release/`](practical_wave/wavefield_release) содержит устанавливаемый пакет, тесты, последние чекпойнты и сырые результаты. [Документация пакета](practical_wave/wavefield_release/README.ru.md) содержит команды воспроизведения.

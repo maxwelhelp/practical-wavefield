@@ -12,6 +12,7 @@ dependencies = ["numpy>=1.26,<3", "numba>=0.59"]
 
 [project.optional-dependencies]
 spatial = ["scipy>=1.11", "torch>=2.2"]
+spiking = ["h5py>=3.9", "torch>=2.2"]
 
 [tool.setuptools.packages.find]
 include = ["wavefield*"]

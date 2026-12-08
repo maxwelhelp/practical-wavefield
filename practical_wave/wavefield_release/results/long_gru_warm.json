@@ -1,0 +1,20 @@
+{
+  "device": "Tesla P40",
+  "precision": "float32",
+  "batch": 4,
+  "checkpoint_interval": 512,
+  "cudnn": false,
+  "warmed_up": true,
+  "rows": {
+    "1000": {
+      "seconds": 1.262304703999689,
+      "extra_torch_peak_bytes": 2106880,
+      "input_bytes": 16000
+    },
+    "10000": {
+      "seconds": 13.361752384999818,
+      "extra_torch_peak_bytes": 2116096,
+      "input_bytes": 160000
+    }
+  }
+}

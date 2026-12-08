@@ -67,3 +67,9 @@ python -m wavefield.mqar_fla --device cuda:0 --mamba
 - [Historical hybrid memory and routing experiments](MEMORY.md)
 
 The [Russian documentation](README.ru.md) has the complete protocols, additional commands, and checkpoint usage examples.
+
+## Holographic memory, long echo, and trainable waveguides
+
+A single complex vector is used for additive holographic recall. The overwrite benchmark separates latest-value accuracy from retention of untouched pairs. At 128 pairs and 3,984 bytes, independent write and forget gates reached 41.47% and 13.85%. Gated DeltaNet reached 70.02% and 12.58%. The same study tests 32 and 64 pairs, phase binding with observable contexts, and a capacity model against random-phase simulations. [Overwrite results and commands](REBINDING.md)
+
+The long-horizon CUDA study measures trajectory and gradient error separately. The trainable waveguide study compares fractional delays against frozen delays and a compact spiking network on SHD and SSC. Install the `spiking` extra for those experiments. [Results and commands](RESEARCH.md) · [Project guide in Russian](../HANDOFF.md)

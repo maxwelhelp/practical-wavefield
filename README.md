@@ -43,6 +43,12 @@ The test suite includes CPU checks. Set `WAVEFIELD_TEST_CUDA=1` to enable CUDA t
 
 There are additional studies on [wave memory](practical_wave/reports/MEMORY.md), [context routing](practical_wave/reports/CONTENT_ROUTING.md), [phase lenses](practical_wave/reports/PHASE_LENS.md), [capacity and protected writes](practical_wave/reports/RESIDUAL_MEMORY.md), [Hamiltonian echo](WAVE_ECHO_REPORT.md), and [RF amplifier modeling](practical_wave/README.md).
 
+## Latest GPU results
+
+The overwrite benchmark trained 12 memory operators across five seeds at up to 3,984 bytes of recurrent state. On 128 pairs, additive holographic memory retrieved 28.52% of new values and retained 19.19% of untouched values. Independent write and forget gates raised latest-value recall to 41.47% and retained 13.85%. Gated DeltaNet reached 70.02% and 12.58%. In a separate experiment with observed context IDs, an indexed table achieved 100% at 1,040 bytes. [Overwrite results and reproduction](practical_wave/wavefield_release/REBINDING.md)
+
+The waveguide experiment found that learning fractional causal delays raised SHD accuracy from 71.60% to 73.41% across three seeds. The pure FP32 echo passed trajectory reconstruction at 1,000 steps and exceeded the error tolerance at 10,000. [Holographic recall, CUDA echo, and delays](practical_wave/wavefield_release/RESEARCH.md) · [Project guide in Russian](practical_wave/HANDOFF.md)
+
 ## Repository layout
 
 - [`practical_wave/wavefield_release/`](practical_wave/wavefield_release) contains the installable package, tests, recent checkpoints, and raw results. Its [English README](practical_wave/wavefield_release/README.md) includes reproduction commands.
